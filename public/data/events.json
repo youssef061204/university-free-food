@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T21:26:02.567937-05:00",
+ "generated_at": "2026-12-04T21:27:06.720377-05:00",
  "timezone": "America/Toronto",
  "counts": {
   "free_food": 0,
@@ -7,6 +7,76 @@
   "recurring": 5
  },
  "sources": [
+  {
+   "id": "queens_calendar",
+   "label": "Queen's Events Calendar",
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "error": "RuntimeError: https://www.queensu.ca/eventscalendar/rss/weekly/all: not well-formed (invalid token): line 11, column 42",
+   "skipped": "",
+   "notes": []
+  },
+  {
+   "id": "queens_calendar_pages",
+   "label": "Queen's Events Calendar (daily pages)",
+   "ok": true,
+   "fetched": 0,
+   "kept": 0,
+   "error": "",
+   "skipped": "",
+   "notes": []
+  },
+  {
+   "id": "ams",
+   "label": "AMS clubs & events",
+   "ok": true,
+   "fetched": 0,
+   "kept": 0,
+   "error": "",
+   "skipped": "",
+   "notes": []
+  },
+  {
+   "id": "quic",
+   "label": "QUIC (International Centre)",
+   "ok": true,
+   "fetched": 0,
+   "kept": 0,
+   "error": "",
+   "skipped": "",
+   "notes": []
+  },
+  {
+   "id": "reddit",
+   "label": "Reddit",
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "error": "HTTPError: 403 Client Error: Blocked for url: https://www.reddit.com/r/queensuniversity/search.json?q=free+AND+%28food+OR+pizza+OR+lunch+OR+snacks+OR+bbq+OR+breakfast+OR+coffee+OR+donuts%29+OR+%22food+provided%22+OR+%22refreshments%22&restrict_sr=1&sort=new&t=week&limit=50",
+   "skipped": "",
+   "notes": []
+  },
+  {
+   "id": "instagram",
+   "label": "Instagram",
+   "ok": true,
+   "fetched": 0,
+   "kept": 0,
+   "error": "",
+   "skipped": "IG_ACCESS_TOKEN / IG_USER_ID not set",
+   "notes": []
+  },
+  {
+   "id": "google",
+   "label": "Google",
+   "ok": true,
+   "fetched": 0,
+   "kept": 0,
+   "error": "",
+   "skipped": "GOOGLE_API_KEY / GOOGLE_CSE_ID not set",
+   "notes": []
+  },
   {
    "id": "deals",
    "label": "Hand-checked deals",
