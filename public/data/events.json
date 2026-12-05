@@ -1,0 +1,140 @@
+{
+ "generated_at": "2026-12-04T21:26:02.567937-05:00",
+ "timezone": "America/Toronto",
+ "counts": {
+  "free_food": 0,
+  "deal": 0,
+  "recurring": 5
+ },
+ "sources": [
+  {
+   "id": "deals",
+   "label": "Hand-checked deals",
+   "ok": true,
+   "fetched": 5,
+   "kept": 5,
+   "error": "",
+   "skipped": "",
+   "notes": []
+  }
+ ],
+ "listings": [
+  {
+   "id": "3a91341433e8",
+   "kind": "free_food",
+   "title": "AMS Food Bank",
+   "summary": "Free weekly access to fruits, vegetables, grains and proteins for undergraduate, graduate and professional Queen's students. The Good Food Box is also offered through it.",
+   "url": "https://www.queensu.ca/studentaffairs/resources/food-access",
+   "source": "deals",
+   "source_label": "Hand-checked deals",
+   "start": null,
+   "end": null,
+   "all_day": true,
+   "location": "John Deutsch University Centre (JDUC)",
+   "on_campus": true,
+   "organizer": "Alma Mater Society",
+   "foods": [],
+   "score": 10.0,
+   "reasons": [
+    "hand-checked 2026-12"
+   ],
+   "recurring": "Weekly — check AMS for current hours",
+   "image": "",
+   "posted_at": null
+  },
+  {
+   "id": "4f1c6a0fee16",
+   "kind": "deal",
+   "title": "Bulk Barn — 10% student discount",
+   "summary": "10% off on Wednesdays with a student card. Confirm at checkout.",
+   "url": "https://www.queensu.ca/studentaffairs/resources/food-access",
+   "source": "deals",
+   "source_label": "Hand-checked deals",
+   "start": null,
+   "end": null,
+   "all_day": true,
+   "location": "",
+   "on_campus": false,
+   "organizer": "Bulk Barn (145 Princess St, 1201 Division St, 830 Norwest Rd)",
+   "foods": [],
+   "score": 10.0,
+   "reasons": [
+    "hand-checked 2026-12"
+   ],
+   "recurring": "Every Wednesday",
+   "image": "",
+   "posted_at": null
+  },
+  {
+   "id": "c441943015e1",
+   "kind": "deal",
+   "title": "Loblaws Princess St — Tuesday PC Optimum bonus",
+   "summary": "10% back in PC Optimum points on Tuesdays with a valid student card and PC Optimum card.",
+   "url": "https://www.queensu.ca/studentaffairs/resources/food-access",
+   "source": "deals",
+   "source_label": "Hand-checked deals",
+   "start": null,
+   "end": null,
+   "all_day": true,
+   "location": "",
+   "on_campus": false,
+   "organizer": "Loblaws (Princess St)",
+   "foods": [],
+   "score": 10.0,
+   "reasons": [
+    "hand-checked 2026-12"
+   ],
+   "recurring": "Every Tuesday",
+   "image": "",
+   "posted_at": null
+  },
+  {
+   "id": "0ce5a059c06b",
+   "kind": "deal",
+   "title": "Metro — 10% student discount",
+   "summary": "10% off groceries with a valid Queen's student card. Confirm at checkout.",
+   "url": "https://www.queensu.ca/studentaffairs/resources/food-access",
+   "source": "deals",
+   "source_label": "Hand-checked deals",
+   "start": null,
+   "end": null,
+   "all_day": true,
+   "location": "",
+   "on_campus": false,
+   "organizer": "Metro (all Kingston locations)",
+   "foods": [],
+   "score": 10.0,
+   "reasons": [
+    "hand-checked 2026-12"
+   ],
+   "recurring": "Every day",
+   "image": "",
+   "posted_at": null
+  },
+  {
+   "id": "feb9702fdfaf",
+   "kind": "free_food",
+   "title": "QUIC community lunches & soup lunches",
+   "summary": "Free community lunches and soup lunches (soup, bread rolls and conversation) open to Queen's students, staff and faculty.",
+   "url": "https://quic.queensu.ca/",
+   "source": "deals",
+   "source_label": "Hand-checked deals",
+   "start": null,
+   "end": null,
+   "all_day": true,
+   "location": "QUIC, John Deutsch University Centre",
+   "on_campus": true,
+   "organizer": "Queen's University International Centre",
+   "foods": [
+    "soup"
+   ],
+   "score": 10.0,
+   "reasons": [
+    "hand-checked 2026-12"
+   ],
+   "recurring": "Recurring during term — see QUIC events",
+   "image": "",
+   "posted_at": null
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+{"events":[
+ {"id":1,"title":"Engineering Society Exam Kickoff &#8211; Free Pizza!","description":"<p>Come destress before exams. <strong>Free pizza</strong> for the first 100 students, while supplies last.</p>","url":"https://www.myams.org/event/exam-kickoff/","start_date":"2026-12-08 12:00:00","end_date":"2026-12-08 14:00:00","all_day":false,"cost":"","venue":{"venue":"Beamish-Munro Hall","address":"45 Union St"},"organizer":[{"organizer":"EngSoc"}],"categories":[{"name":"Clubs"}]},
+ {"id":2,"title":"Annual Food Drive","description":"Donate non-perishable food items to the AMS Food Bank.","url":"https://www.myams.org/event/food-drive/","start_date":"2026-12-09 09:00:00","end_date":"2026-12-09 17:00:00","venue":[],"organizer":[]},
+ {"id":3,"title":"Chess Club Weekly Meeting","description":"Casual games, all levels welcome.","url":"https://www.myams.org/event/chess/","start_date":"2026-12-07 18:00:00","end_date":"2026-12-07 20:00:00","venue":{"venue":"JDUC"},"organizer":[]},
+ {"id":4,"title":"Last Week's Pancake Social","description":"Free pancakes!","url":"https://www.myams.org/event/old/","start_date":"2026-11-20 10:00:00","end_date":"2026-11-20 12:00:00","venue":{},"organizer":[]}
+],"total":4,"total_pages":1}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kingston Free Food — free eats for Queen's students</title>
+<meta name="description" content="Free food on and around Queen's campus in Kingston, collected every few hours from club events, the Queen's calendar, Reddit, Instagram and more.">
+<meta name="theme-color" content="#c8102e">
+<meta name="repo" content="https://github.com/youssef061204/kingston-free-food">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍕</text></svg>">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1><span class="logo" aria-hidden="true">🍕</span> Kingston Free Food</h1>
+    <p class="tag">Free eats for Queen's students, collected every few hours from club events, campus calendars, Reddit and Instagram.</p>
+    <p class="stat" id="stat" aria-live="polite">Loading…</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="controls" aria-label="Filters">
+    <div class="seg" role="radiogroup" aria-label="Show">
+      <button role="radio" aria-checked="true" data-kind="all">All</button>
+      <button role="radio" aria-checked="false" data-kind="free_food">Free food</button>
+      <button role="radio" aria-checked="false" data-kind="deal">Deals</button>
+    </div>
+    <label class="toggle"><input type="checkbox" id="campus"> On campus only</label>
+    <input type="search" id="q" placeholder="Search pizza, JDUC, EngSoc…" aria-label="Search listings">
+  </section>
+
+  <div id="list"></div>
+
+  <section class="about" id="about">
+    <h2>How this works</h2>
+    <p>A collector runs every 3 hours. It reads the Queen's Events Calendar, AMS club events, QUIC, Reddit
+      (r/queensuniversity and r/KingstonOntario), club Instagram accounts and Google results. It keeps posts that
+      mention free food ("free pizza", "lunch provided", "refreshments will be served"…) and drops look-alikes such as
+      food drives, bake sales and "gluten-free". Each card's <em>Why it's listed</em> line shows the reasoning.</p>
+    <p><strong>Always check the original post:</strong> plans change and food runs out.</p>
+    <h3>Sources</h3>
+    <ul id="sources" class="sources"></ul>
+    <p class="fine">Independent student project, not affiliated with Queen's University or the AMS.
+      <span id="updated"></span> <a id="tip" href="#" hidden>Know about free food? Send a tip.</a></p>
+  </section>
+</main>
+
+<template id="card">
+  <article class="card">
+    <div class="when"></div>
+    <div class="body">
+      <h3><a target="_blank" rel="noopener"></a></h3>
+      <p class="meta"></p>
+      <p class="summary"></p>
+      <div class="chips"></div>
+      <details class="why"><summary>Why it's listed</summary><p></p></details>
+    </div>
+  </article>
+</template>
+
+<script src="app.js"></script>
+</body>
+</html>

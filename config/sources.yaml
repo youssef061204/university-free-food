@@ -1,0 +1,64 @@
+# Every source is independent: if one fails, the rest still publish.
+# type -> adapter in freefood/sources/__init__.py
+request_delay_seconds: 1.0
+
+sources:
+  - id: queens_calendar
+    label: Queen's Events Calendar
+    type: rss
+    # Official RSS feed (format documented at queensu.ca/eventscalendar/calendar/rss).
+    # If Queen's changes the URL, the webpage source below still covers the calendar.
+    urls:
+      - https://www.queensu.ca/eventscalendar/rss/weekly/all
+
+  - id: queens_calendar_pages
+    label: Queen's Events Calendar (daily pages)
+    type: webpage
+    days_ahead: 7
+    urls:
+      - https://www.queensu.ca/eventscalendar/calendar/daily/{date}
+
+  - id: ams
+    label: AMS clubs & events
+    type: tribe_events
+    days_ahead: 21
+    urls:
+      - https://www.myams.org
+
+  - id: quic
+    label: QUIC (International Centre)
+    type: webpage
+    location: QUIC, John Deutsch University Centre
+    urls:
+      - https://quic.queensu.ca/events
+
+  - id: reddit
+    label: Reddit
+    type: reddit
+    subreddits: [queensuniversity, KingstonOntario]
+    query: 'free AND (food OR pizza OR lunch OR snacks OR bbq OR breakfast OR coffee OR donuts) OR "food provided" OR "refreshments"'
+    window: week
+
+  - id: instagram
+    label: Instagram
+    type: instagram
+    api_version: v21.0
+    posts_per_account: 12
+    # Club / society / faculty accounts to watch (professional accounts only).
+    # Add handles here, e.g. the AMS, your faculty society, residence society, clubs.
+    handles: []
+
+  - id: google
+    label: Google
+    type: google_cse
+    date_restrict: w1
+    queries:
+      - '"free pizza" Queen''s University Kingston'
+      - '"free food" Queen''s students Kingston'
+      - '"food provided" Queen''s University club'
+      - 'Kingston Ontario student deal food this week'
+
+  - id: deals
+    label: Hand-checked deals
+    type: deals
+    file: config/deals.yaml

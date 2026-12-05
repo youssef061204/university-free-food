@@ -1,0 +1,44 @@
+# Standing deals and free-food resources for Queen's students.
+# Only add entries with a source URL you have checked. Put the date you
+# checked it in `verified`; entries older than a term should be rechecked.
+- title: AMS Food Bank
+  kind: free_food
+  business: Alma Mater Society
+  when: Weekly — check AMS for current hours
+  details: Free weekly access to fruits, vegetables, grains and proteins for undergraduate, graduate and professional Queen's students. The Good Food Box is also offered through it.
+  location: John Deutsch University Centre (JDUC)
+  url: https://www.queensu.ca/studentaffairs/resources/food-access
+  verified: "2026-12"
+
+- title: QUIC community lunches & soup lunches
+  kind: free_food
+  business: Queen's University International Centre
+  when: Recurring during term — see QUIC events
+  details: Free community lunches and soup lunches (soup, bread rolls and conversation) open to Queen's students, staff and faculty.
+  location: QUIC, John Deutsch University Centre
+  url: https://quic.queensu.ca/
+  verified: "2026-12"
+
+- title: Metro — 10% student discount
+  kind: deal
+  business: Metro (all Kingston locations)
+  when: Every day
+  details: 10% off groceries with a valid Queen's student card. Confirm at checkout.
+  url: https://www.queensu.ca/studentaffairs/resources/food-access
+  verified: "2026-12"
+
+- title: Bulk Barn — 10% student discount
+  kind: deal
+  business: Bulk Barn (145 Princess St, 1201 Division St, 830 Norwest Rd)
+  when: Every Wednesday
+  details: 10% off on Wednesdays with a student card. Confirm at checkout.
+  url: https://www.queensu.ca/studentaffairs/resources/food-access
+  verified: "2026-12"
+
+- title: Loblaws Princess St — Tuesday PC Optimum bonus
+  kind: deal
+  business: Loblaws (Princess St)
+  when: Every Tuesday
+  details: 10% back in PC Optimum points on Tuesdays with a valid student card and PC Optimum card.
+  url: https://www.queensu.ca/studentaffairs/resources/food-access
+  verified: "2026-12"
