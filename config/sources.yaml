@@ -6,10 +6,11 @@ sources:
   - id: queens_calendar
     label: Queen's Events Calendar
     type: rss
-    # Official RSS feed (format documented at queensu.ca/eventscalendar/calendar/rss).
-    # If Queen's changes the URL, the webpage source below still covers the calendar.
+    # Official RSS feeds. If a URL is a web page, the adapter follows the RSS
+    # links on it. The daily-pages source below covers the calendar as well.
     urls:
-      - https://www.queensu.ca/eventscalendar/rss/weekly/all
+      - https://www.queensu.ca/eventscalendar/calendar/rss
+      - https://www.queensu.ca/eventscalendar
 
   - id: queens_calendar_pages
     label: Queen's Events Calendar (daily pages)

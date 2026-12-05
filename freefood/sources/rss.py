@@ -1,6 +1,7 @@
 """Generic RSS 2.0 / Atom adapter (used for the Queen's Events Calendar feed)."""
 from __future__ import annotations
 
+import re
 import xml.etree.ElementTree as ET
 
 from ..dates import parse_structured
@@ -47,12 +48,45 @@ def parse_feed(xml_text: str, source_id: str) -> list[RawItem]:
     return items
 
 
+def discover_feeds(html_text: str, base_url: str) -> list[str]:
+    """If a URL turned out to be a web page, find the RSS/Atom feeds it links to."""
+    from urllib.parse import urljoin
+
+    from bs4 import BeautifulSoup
+
+    soup = BeautifulSoup(html_text, "html.parser")
+    found = [l.get("href") for l in soup.find_all("link", rel="alternate")
+             if "rss" in (l.get("type") or "") or "atom" in (l.get("type") or "")]
+    found += [a["href"] for a in soup.find_all("a", href=True)
+              if re.search(r"(?:/rss|\.rss|/feed)(?:[/?]|$)", a["href"], re.I)]
+    return list(dict.fromkeys(urljoin(base_url, f) for f in found if f))[:5]
+
+
+def _looks_like_html(text: str) -> bool:
+    head = text.lstrip()[:200].lower()
+    return head.startswith("<!doctype html") or head.startswith("<html") or "<head" in head
+
+
 def collect(cfg: dict, http: Http, report: SourceReport) -> list[RawItem]:
     out: list[RawItem] = []
     errors = []
-    for url in cfg["urls"]:
+    queue = list(cfg["urls"])
+    tried: set[str] = set()
+    while queue:
+        url = queue.pop(0)
+        if url in tried:
+            continue
+        tried.add(url)
         try:
-            out += parse_feed(http.get(url).text, cfg["id"])
+            body = http.get(url).text
+            if _looks_like_html(body):
+                feeds = [f for f in discover_feeds(body, url) if f not in tried]
+                if not feeds:
+                    raise ValueError("got a web page, not a feed, and it links to no feed")
+                report.notes.append(f"{url} is a web page; using feeds {feeds}")
+                queue += feeds
+                continue
+            out += parse_feed(body, cfg["id"])
         except Exception as e:  # one bad feed shouldn't sink the others
             errors.append(f"{url}: {e}")
     if errors and not out:

@@ -16,7 +16,7 @@ The full build spec is in [SPEC.md](SPEC.md).
 | Queen's Events Calendar | Official RSS feed + daily calendar pages | No |
 | AMS clubs & events (myams.org) | WordPress *The Events Calendar* JSON API | No |
 | QUIC community lunches | Events page | No |
-| Reddit (r/queensuniversity, r/KingstonOntario) | Public search JSON | No |
+| Reddit (r/queensuniversity, r/KingstonOntario) | Official OAuth API | Yes on GitHub Actions: `REDDIT_CLIENT_ID`, `REDDIT_CLIENT_SECRET` (Reddit blocks anonymous requests from cloud servers; works without keys from a home connection) |
 | Instagram club accounts | **Official Instagram Graph API** (Business Discovery) | Yes: `IG_ACCESS_TOKEN`, `IG_USER_ID`, and handles in `config/sources.yaml` |
 | Google | **Programmable Search JSON API** (100 free queries/day) | Yes: `GOOGLE_API_KEY`, `GOOGLE_CSE_ID` |
 | Standing deals | `config/deals.yaml`, hand-checked with source links | Edit the file |
@@ -32,6 +32,11 @@ gets blocked within days. A source without keys is shown as "not configured" on 
 3. Add the repo secrets `IG_ACCESS_TOKEN` and `IG_USER_ID` (the IG business account id).
 4. List club handles under `instagram.handles` in `config/sources.yaml`. Business Discovery can only read
    **professional** accounts. Personal accounts are listed as notes in the run log.
+
+### Turning on Reddit
+
+At reddit.com/prefs/apps create a **script** app (redirect URI can be `http://localhost`), then add the repo secrets
+`REDDIT_CLIENT_ID` (the id under the app name) and `REDDIT_CLIENT_SECRET`.
 
 ### Turning on Google
 
@@ -56,7 +61,7 @@ from the text ("tomorrow at 1pm", "Tues 5-7pm", "Dec 10 at noon"), read relative
 
 ```bash
 pip install -r requirements.txt pytest
-python -m pytest -q                 # 35 tests, offline (fixtures)
+python -m pytest -q                 # 37 tests, offline (fixtures)
 python -m freefood                  # collect -> public/data/events.json
 python -m freefood --only ams,reddit
 python -m http.server -d public 8000

@@ -22,7 +22,8 @@ BLOCK_SELECTORS = [
 ]
 
 
-def parse_page(html_text: str, base_url: str, source_id: str, location: str = "") -> list[RawItem]:
+def parse_page(html_text: str, base_url: str, source_id: str, location: str = "",
+               stats: dict | None = None) -> list[RawItem]:
     soup = BeautifulSoup(html_text, "html.parser")
     for bad in soup(["script", "style", "nav", "footer", "header", "form"]):
         bad.decompose()
@@ -33,6 +34,8 @@ def parse_page(html_text: str, base_url: str, source_id: str, location: str = ""
             break
     if not blocks:
         blocks = [h.parent for h in soup.find_all(["h2", "h3"]) if h.parent]
+    if stats is not None:
+        stats["blocks"] = stats.get("blocks", 0) + len(blocks)
     out, seen = [], set()
     for b in blocks:
         text = strip_html(b.get_text(" "))
@@ -63,11 +66,15 @@ def expand_urls(cfg: dict) -> list[str]:
 def collect(cfg: dict, http: Http, report: SourceReport) -> list[RawItem]:
     out: list[RawItem] = []
     errors = []
-    for url in expand_urls(cfg):
+    stats: dict = {}
+    urls = expand_urls(cfg)
+    for url in urls:
         try:
-            out += parse_page(http.get(url).text, url, cfg["id"], cfg.get("location", ""))
+            out += parse_page(http.get(url).text, url, cfg["id"], cfg.get("location", ""), stats)
         except Exception as e:
             errors.append(f"{url}: {e}")
+    report.notes.append(f"{len(urls) - len(errors)} page(s), {stats.get('blocks', 0)} blocks scanned, "
+                        f"{len(out)} mention food")
     if errors and not out:
         raise RuntimeError("; ".join(errors[:3]))
     report.notes += errors[:5]

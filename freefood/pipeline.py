@@ -13,7 +13,7 @@ from .classify import classify, looks_on_campus
 from .dates import TZ, extract_when
 from .models import Listing, RawItem, make_id
 from .sources import ADAPTERS
-from .sources.base import Http, SourceReport
+from .sources.base import Http, SourceReport  # noqa: F401 (re-exported for tests)
 
 log = logging.getLogger("freefood")
 ROOT = Path(__file__).resolve().parent.parent

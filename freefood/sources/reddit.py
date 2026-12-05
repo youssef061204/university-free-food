@@ -1,6 +1,13 @@
-"""Reddit search via the public JSON endpoints (read-only, low volume)."""
+"""Reddit search.
+
+Reddit blocks anonymous requests from cloud servers such as GitHub Actions. With
+REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET set (a free "script" app at
+reddit.com/prefs/apps), this uses the official OAuth API. Without them it falls
+back to the public JSON endpoint, which works from home connections.
+"""
 from __future__ import annotations
 
+import os
 from datetime import datetime
 
 from ..dates import TZ
@@ -25,13 +32,34 @@ def parse_listing(payload: dict, source_id: str) -> list[RawItem]:
     return out
 
 
+def _oauth_token(http: Http) -> str | None:
+    cid, secret = os.getenv("REDDIT_CLIENT_ID"), os.getenv("REDDIT_CLIENT_SECRET")
+    if not (cid and secret):
+        return None
+    r = http.s.post("https://www.reddit.com/api/v1/access_token", auth=(cid, secret),
+                    data={"grant_type": "client_credentials"}, timeout=http.timeout)
+    r.raise_for_status()
+    return r.json()["access_token"]
+
+
 def collect(cfg: dict, http: Http, report: SourceReport) -> list[RawItem]:
+    token = _oauth_token(http)
+    base = "https://oauth.reddit.com" if token else "https://www.reddit.com"
+    headers = {"Authorization": f"bearer {token}"} if token else {}
     out: list[RawItem] = []
     seen = set()
     for sub in cfg["subreddits"]:
-        url = f"https://www.reddit.com/r/{sub}/search.json"
-        params = {"q": cfg["query"], "restrict_sr": 1, "sort": "new", "t": cfg.get("window", "week"), "limit": 50}
-        for item in parse_listing(http.get(url, params=params).json(), cfg["id"]):
+        url = f"{base}/r/{sub}/search" + ("" if token else ".json")
+        params = {"q": cfg["query"], "restrict_sr": 1, "sort": "new", "t": cfg.get("window", "week"),
+                  "limit": 50, "raw_json": 1}
+        try:
+            data = http.get(url, params=params, headers=headers).json()
+        except Exception as e:
+            if not token and "403" in str(e):
+                raise RuntimeError("Reddit blocks anonymous requests from this server; "
+                                   "set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET") from None
+            raise
+        for item in parse_listing(data, cfg["id"]):
             if item.url not in seen:
                 seen.add(item.url)
                 out.append(item)

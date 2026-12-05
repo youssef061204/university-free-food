@@ -59,7 +59,10 @@ class FakeHttp:
             return FakeResp((FIX / "ams_events.json").read_text())
         if "reddit.com" in url:
             return FakeResp((FIX / "reddit.json").read_text())
-        if url.endswith("/rss/weekly/all"):
+        if url.endswith("/eventscalendar/calendar/rss"):
+            return FakeResp('<!DOCTYPE html><html><head><link rel="alternate" type="application/rss+xml" '
+                            'href="/eventscalendar/rss/feed.xml"></head><body>RSS info</body></html>')
+        if url.endswith("/rss/feed.xml"):
             return FakeResp((FIX / "queens.rss").read_text())
         if "quic.queensu.ca" in url:
             return FakeResp((FIX / "quic.html").read_text())
@@ -96,6 +99,8 @@ def test_end_to_end(tmp_path, monkeypatch):
     assert status["instagram"]["skipped"] and status["google"]["skipped"]
     assert not status["queens_calendar_pages"]["ok"]     # offline in the fake -> reported, not fatal
     assert status["ams"]["ok"] and status["ams"]["kept"] == 1
+    assert status["queens_calendar"]["ok"] and status["queens_calendar"]["kept"] == 1
+    assert any("blocks scanned" in n for n in status["quic"]["notes"])
 
 
 def test_dedupe_keeps_best():
@@ -106,3 +111,24 @@ def test_dedupe_keeps_best():
                             "source_label": "AMS", "score": 5, "reasons": []})
     out = pipeline.dedupe([a, b])
     assert len(out) == 1 and out[0].source == "ams" and "also on Reddit" in out[0].reasons
+
+
+def test_rss_discovers_feed_from_web_page():
+    html = '<html><head></head><body><a href="/eventscalendar/rss/weekly/all">RSS</a></body></html>'
+    assert rss.discover_feeds(html, "https://www.queensu.ca/eventscalendar/calendar/rss") == [
+        "https://www.queensu.ca/eventscalendar/rss/weekly/all"]
+
+
+def test_reddit_403_explains_fix(monkeypatch):
+    import pytest
+    import requests
+
+    monkeypatch.delenv("REDDIT_CLIENT_ID", raising=False)
+
+    class Blocked:
+        def get(self, url, **kw):
+            raise requests.HTTPError("403 Client Error: Blocked")
+
+    rep = pipeline.SourceReport(id="reddit", label="Reddit")
+    with pytest.raises(RuntimeError, match="REDDIT_CLIENT_ID"):
+        reddit.collect({"id": "reddit", "subreddits": ["x"], "query": "free"}, Blocked(), rep)
