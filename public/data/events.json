@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T21:27:06.720377-05:00",
+ "generated_at": "2026-12-04T21:28:56.284384-05:00",
  "timezone": "America/Toronto",
  "counts": {
   "free_food": 0,
@@ -13,7 +13,7 @@
    "ok": false,
    "fetched": 0,
    "kept": 0,
-   "error": "RuntimeError: https://www.queensu.ca/eventscalendar/rss/weekly/all: not well-formed (invalid token): line 11, column 42",
+   "error": "RuntimeError: https://www.queensu.ca/eventscalendar/calendar/rss: got a web page, not a feed, and it links to no feed; https://www.queensu.ca/eventscalendar: got a web page, not a feed, and it links to no feed",
    "skipped": "",
    "notes": []
   },
@@ -25,7 +25,9 @@
    "kept": 0,
    "error": "",
    "skipped": "",
-   "notes": []
+   "notes": [
+    "7 page(s), 0 blocks scanned, 0 mention food"
+   ]
   },
   {
    "id": "ams",
@@ -45,7 +47,9 @@
    "kept": 0,
    "error": "",
    "skipped": "",
-   "notes": []
+   "notes": [
+    "1 page(s), 1 blocks scanned, 0 mention food"
+   ]
   },
   {
    "id": "reddit",
@@ -53,7 +57,7 @@
    "ok": false,
    "fetched": 0,
    "kept": 0,
-   "error": "HTTPError: 403 Client Error: Blocked for url: https://www.reddit.com/r/queensuniversity/search.json?q=free+AND+%28food+OR+pizza+OR+lunch+OR+snacks+OR+bbq+OR+breakfast+OR+coffee+OR+donuts%29+OR+%22food+provided%22+OR+%22refreshments%22&restrict_sr=1&sort=new&t=week&limit=50",
+   "error": "RuntimeError: Reddit blocks anonymous requests from this server; set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET",
    "skipped": "",
    "notes": []
   },
