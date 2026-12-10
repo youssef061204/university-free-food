@@ -71,7 +71,10 @@ def parse_detail(html_text: str) -> str:
         return ""
     for bad in art(["script", "style", "nav", "form"]):
         bad.decompose()
-    return strip_html(art.get_text(" "))
+    # Prefer the description paragraphs; the labels ("Date", "Location") are short <p>s too.
+    paras = [strip_html(p.get_text(" ")) for p in art.find_all("p")]
+    body = " ".join(t for t in paras if len(t) > 25)
+    return body or strip_html(art.get_text(" "))
 
 
 def collect(cfg: dict, http: Http, report: SourceReport) -> list[RawItem]:

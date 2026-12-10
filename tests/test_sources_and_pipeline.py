@@ -59,7 +59,8 @@ def test_quic_listing_parser():
     assert len(items) == 12
     assert items[0].title == "Drop-in Advising with the ISAs" and items[0].start.hour == 10
     assert items[0].url == "https://quic.queensu.ca/drop-advising-isas-905"
-    assert "hot chocolate" in quic.parse_detail((FIX / "quic_detail.html").read_text())
+    detail = quic.parse_detail((FIX / "quic_detail.html").read_text())
+    assert "hot chocolate" in detail and detail.startswith("Get into the holiday spirit")
 
 
 class FakeResp:
