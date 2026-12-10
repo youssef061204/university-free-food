@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-09T16:18:56.172304-05:00",
+ "generated_at": "2026-12-10T00:34:10.271476-05:00",
  "timezone": "America/Toronto",
  "counts": {
-  "free_food": 0,
+  "free_food": 2,
   "deal": 0,
   "recurring": 5
  },
@@ -10,31 +10,9 @@
   {
    "id": "queens_calendar",
    "label": "Queen's Events Calendar",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "RuntimeError: https://www.queensu.ca/eventscalendar/calendar/rss: got a web page, not a feed, and it links to no feed; https://www.queensu.ca/eventscalendar: got a web page, not a feed, and it links to no feed",
-   "skipped": "",
-   "notes": []
-  },
-  {
-   "id": "queens_calendar_pages",
-   "label": "Queen's Events Calendar (daily pages)",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
-   "error": "",
-   "skipped": "",
-   "notes": [
-    "7 page(s), 0 blocks scanned, 0 mention food"
-   ]
-  },
-  {
-   "id": "ams",
-   "label": "AMS clubs & events",
-   "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 19,
+   "kept": 1,
    "error": "",
    "skipped": "",
    "notes": []
@@ -43,13 +21,23 @@
    "id": "quic",
    "label": "QUIC (International Centre)",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 12,
+   "kept": 1,
    "error": "",
    "skipped": "",
    "notes": [
-    "1 page(s), 1 blocks scanned, 0 mention food"
+    "12 events listed, 4 event pages read"
    ]
+  },
+  {
+   "id": "ams_news",
+   "label": "AMS news",
+   "ok": true,
+   "fetched": 18,
+   "kept": 0,
+   "error": "",
+   "skipped": "",
+   "notes": []
   },
   {
    "id": "reddit",
@@ -93,6 +81,58 @@
   }
  ],
  "listings": [
+  {
+   "id": "bfe6f647861a",
+   "kind": "free_food",
+   "title": "Wrap, Craft and Celebrate!",
+   "summary": "Date Thursday December 10, 2026 5:30 pm - 7:30 pm Location Event Category Social Events Get into the holiday spirit at QUIC on Thursday, December 10th, from 5:30–7:30 PM ! Bring along your gifts and get a head start on your holiday wrapping — all wrapping materials will be provided! You can also get creative by making your own holiday cards for friends and family. Enjoy some delicious hot chocolat…",
+   "url": "https://quic.queensu.ca/wrap-craft-and-celebrate",
+   "source": "quic",
+   "source_label": "QUIC (International Centre)",
+   "start": "2026-12-10T17:30:00-05:00",
+   "end": "2026-12-10T19:30:00-05:00",
+   "all_day": false,
+   "location": "QUIC, John Deutsch University Centre",
+   "on_campus": true,
+   "organizer": "",
+   "foods": [
+    "hot chocolate"
+   ],
+   "score": 2.75,
+   "reasons": [
+    "food offered at the event"
+   ],
+   "recurring": "",
+   "image": "",
+   "posted_at": null
+  },
+  {
+   "id": "ef830e9e5759",
+   "kind": "free_food",
+   "title": "Queen's Canterbury Club Free Student Dinner",
+   "summary": "All post-secondary students are invited to this free, buffet-style dinner during the exam period. No money to buy groceries? No time to cook? We've got you covered. Relax and enjoy a hot home cooked meal at this community event! Invite your friends. #food_security #stress_relief #student_wellness Cost: Dinner is free of charge. No registration required.",
+   "url": "https://www.queensu.ca/eventscalendar/events/queen-s-canterbury-club-free-student-dinner",
+   "source": "queens_calendar",
+   "source_label": "Queen's Events Calendar",
+   "start": "2026-12-15T17:00:00-05:00",
+   "end": "2026-12-15T19:00:00-05:00",
+   "all_day": false,
+   "location": "St. James' Anglican Church; 10 Union St. Kingston, ON - Parish Hall",
+   "on_campus": true,
+   "organizer": "",
+   "foods": [
+    "dinner"
+   ],
+   "score": 9.5,
+   "reasons": [
+    "says 'free <food>'",
+    "food at no cost",
+    "food offered at the event"
+   ],
+   "recurring": "",
+   "image": "",
+   "posted_at": null
+  },
   {
    "id": "3a91341433e8",
    "kind": "free_food",
