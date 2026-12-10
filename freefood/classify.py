@@ -40,6 +40,10 @@ STRONG_PHRASES = [
     (r"\b(?:%s)\b[^.]{0,30}\b(?:free of charge|on the house|at no cost|no cost)\b" % _FOOD_ALT,
      3.0, "food at no cost"),
     (r"\bcommunity (?:lunch|dinner|breakfast|meal|soup)\b", 2.5, "community meal"),
+    (r"\b(?:providing|serving|supplying|offering)\s+(?:the\s+|some\s+|a\s+|free\s+)?(?:%s)\b" % _FOOD_ALT,
+     2.5, "food is being provided"),
+    (r"\b(?:enjoy|grab|join us for|there will be|we'?ll have|we will have|come (?:for|get)|stop by for)\s+"
+     r"(?:some\s+|a\s+|an\s+)?(?:[\w-]+\s+){0,3}(?:%s)\b" % _FOOD_ALT, 2.5, "food offered at the event"),
     (r"\b(?:soup lunch|pancake breakfast|free bbq|freebies?)\b", 1.5, "classic giveaway event"),
     (r"\bwhile (?:supplies|quantities) last\b", 1.0, "'while supplies last'"),
     (r"\bfirst \d+\s+(?:people|students|attendees)\b", 1.0, "'first N people'"),
@@ -53,6 +57,8 @@ NEGATIVE_PHRASES = [
     (r"\bpotluck\b", -1.5, "potluck"),
     (r"\bbake sale\b|\bfor sale\b|\bfundraiser\b", -2.0, "selling food"),
     (r"\b(?:tickets?|admission|cover|entry)\b[^.]{0,25}\$\s?\d", -2.0, "paid ticket"),
+    (r"\b(?:for|open to)\s+(?:all\s+)?(?:queen'?s\s+)?(?:staff and faculty|faculty and staff|employees)\b|"
+     r"\bemployee (?:holiday |appreciation )?(?:reception|party|lunch|event)\b", -4.0, "staff-only event"),
     (r"\bhiring\b|\bjob posting\b|\bnow hiring\b|\bline cook\b", -3.0, "job posting"),
     (r"\b(?:recipe|recipes)\b", -1.0, "recipe content"),
     (r"\bfood (?:insecurity|bank)\b", -0.5, "food access resource"),

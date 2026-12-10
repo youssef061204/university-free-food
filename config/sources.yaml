@@ -2,36 +2,43 @@
 # type -> adapter in freefood/sources/__init__.py
 request_delay_seconds: 1.0
 
+# Crawl-delay values from each site's robots.txt (seconds between requests).
+crawl_delays:
+  www.queensu.ca: 10
+  www.myams.org: 600     # so AMS gets exactly one request per run
+
 sources:
   - id: queens_calendar
     label: Queen's Events Calendar
-    type: rss
-    # Official RSS feeds. If a URL is a web page, the adapter follows the RSS
-    # links on it. The daily-pages source below covers the calendar as well.
+    type: jsonfeed
+    # Official feed from queensu.ca/eventscalendar/feed (the calendar's "Build a calendar feed" page).
     urls:
-      - https://www.queensu.ca/eventscalendar/calendar/rss
-      - https://www.queensu.ca/eventscalendar
-
-  - id: queens_calendar_pages
-    label: Queen's Events Calendar (daily pages)
-    type: webpage
-    days_ahead: 7
-    urls:
-      - https://www.queensu.ca/eventscalendar/calendar/daily/{date}
-
-  - id: ams
-    label: AMS clubs & events
-    type: tribe_events
-    days_ahead: 21
-    urls:
-      - https://www.myams.org
+      - https://www.queensu.ca/eventscalendar/feed/json/monthly/all
 
   - id: quic
     label: QUIC (International Centre)
-    type: webpage
+    type: quic
     location: QUIC, John Deutsch University Centre
+    max_detail_pages: 12
     urls:
-      - https://quic.queensu.ca/events
+      - https://quic.queensu.ca/upcoming-events
+
+  - id: ams_news
+    label: AMS news
+    type: rss
+    urls:
+      - https://www.myams.org/feed/
+
+  - id: ams
+    label: AMS events calendar
+    type: tribe_events
+    # The AMS stopped using this calendar (0 events in fall 2026) and robots.txt allows
+    # one request per 10 min, which the news feed above already uses. Re-enable if
+    # AMS starts posting events here again.
+    enabled: false
+    days_ahead: 21
+    urls:
+      - https://www.myams.org
 
   - id: reddit
     label: Reddit
@@ -44,10 +51,49 @@ sources:
     label: Instagram
     type: instagram
     api_version: v21.0
-    posts_per_account: 12
-    # Club / society / faculty accounts to watch (professional accounts only).
-    # Add handles here, e.g. the AMS, your faculty society, residence society, clubs.
-    handles: []
+    posts_per_account: 8
+    every_hours: 12          # twice a day; results are cached between runs
+    # Club accounts linked from the AMS club directory (myams.org/clubs/club-directory),
+    # Queen's Faith & Spiritual Life club list, and Queen's/QUIC pages. Checked 2026-12.
+    # Business Discovery can only read professional (business/creator) accounts;
+    # personal ones are reported as notes and skipped.
+    handles:
+      # AMS & campus-wide
+      - queens_ams
+      - amsquclubs
+      - campuslifequeensu
+      - quic.queensu
+      - queensucampuswellness
+      - queensfaithandspirituallife
+      # Clubs (AMS directory)
+      - adc.queensu
+      - aiesecinqu
+      - alsqueens
+      - atqm_acappella
+      - baderlaneproductions
+      - beyondyourmothertongue
+      - carrm_queensu
+      - cbna.queens
+      - queensbestbuddies
+      - bipoctalk
+      # Faith & cultural clubs (many host free community dinners)
+      - queenscanterburyclub
+      - chabadkingston
+      - hillel.queens
+      - kingstonacf
+      - newmanhousequeens
+      - ocsaqueens
+      - p2cqueens
+      - qimsagram
+      - qu.india
+      - qublcc
+      - queens.hsc
+      - queensgenevahouse
+      - queenssikhstudentassociation
+      - queensthomisticinstitute
+      - qulivingwater
+      - qumsa
+      - solace_acf
 
   - id: google
     label: Google

@@ -1,0 +1,465 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "Events Calendar",
+ "home_page_url": "https://www.queensu.ca/eventscalendar",
+ "feed_url": "https://www.queensu.ca/eventscalendar/feed/json/monthly/all",
+ "description": "Upcoming events from our calendar",
+ "language": "en-ca",
+ "items": [
+  {
+   "id": "1526",
+   "url": "https://www.queensu.ca/eventscalendar/events/research-ethics-education-nexus-qiesr-gathering-0",
+   "title": "Research Ethics Education Nexus - QIESR Gathering",
+   "content_text": "Facilitators: Dr. Rachel Zand, Assistant Professor, Faculty of Health Sciences; Denise Stockley, Director, QIESRHave you ever wondered how research ethics education can move beyond compliance to become meaningful scholarship? Are you interested in strengthening ethics education, sharing innovative practices, or collaborating with others to advance ethical research across disciplines?&nbsp;The QIESR Research Ethics Education Nexus brings together researchers, educators, Research Ethics Board members, administrators, students, and practitioners who are committed to advancing educational scholarship in research ethics. Through collaborative dialogue, shared inquiry, and evidence-informed practice, participants will explore emerging issues in research ethics education while building scholarly capacity and fostering interdisciplinary collaboration. Whether you are involved in research ethics review, teach research ethics, support researchers, or are interested in advancing ethics education through scholarship, this Nexus offers a welcoming interdisciplinary community dedicated to learning together.&nbsp;Together we will:&nbsp;Explore emerging issues in research ethics education&nbsp;Share innovative approaches to ethics teaching and training&nbsp;Advance educational scholarship in research ethics&nbsp;Strengthen interdisciplinary collaborations&nbsp;Develop competitive grant and research opportunities&nbsp;Exchange resources, ideas, and best practices&nbsp;Foster ethical research cultures across disciplines and institutions&nbsp;This event is open to all. No registration is required. To join the gathering, please email qiesr@queenu.ca.Please feel free to share this invitation with colleagues, students, and community partners who may be interested in becoming part of this growing scholarly community.We look forward to welcoming you to this gathering.",
+   "date_published": "2026-12-10T12:00:00-05:00",
+   "tags": [
+    "Lecture, seminar, academic presentation",
+    "Workshop, training, professional development",
+    "Support services and resources",
+    "Equity, diversity, human rights, accessibility, social justice, inclusivity",
+    "Research",
+    "Educational development"
+   ],
+   "_qvents": {
+    "start_datetime": "2026-12-10T12:00:00-05:00",
+    "end_datetime": "2026-12-10T13:00:00-05:00",
+    "all_day": false,
+    "location": "ONLINE",
+    "cost": null,
+    "contact_name": null,
+    "contact_email": null,
+    "contact_phone": null
+   },
+   "date_modified": "2026-10-09T11:57:46-04:00"
+  },
+  {
+   "id": "1611",
+   "url": "https://www.queensu.ca/eventscalendar/events/2026-queen-s-health-sciences-qhs-equity-diversity-inclusion-indigeneity-accessibility-ediia-general-assembly",
+   "title": "2026 Queen's Health Sciences (QHS) Equity, Diversity, Inclusion, Indigeneity and Accessibility (EDIIA) General Assembly",
+   "content_text": "Join&nbsp;our gathering of passionate minds and advocates dedicated to fostering a more inclusive and equitable environment across the Queen's Health Sciences.&nbsp;It is a significant milestone for QHS as we conclude the final year of our current 5-year EDIIA Action Plan. Over the past five years, we have made substantial progress toward achieving our goals and advancing equity, diversity, inclusion, Indigeneity, and accessibility across the faculty. As part of this year's event, we will reflect on the achievements of the EDIIA Action Plan, celebrate the many individuals who have contributed to this work, and begin looking ahead to the future. Guided by the needs of our Faculty and the development of a new QHS Action Plan, we will explore opportunities for continued growth and impact.Keynote Speaker&nbsp;Stephanie Simpson, Vice-Principal (Culture, Equity, and Inclusion) will be our keynote speaker and will discuss how VPCEI and Queen\u2019s University work towards addressing I-EDIAA goals, followed by a panel discussion on I-EDIAA integration into the QHS Action Plan.&nbsp;Panelists:Lisa Tannock, Dean, Queen\u2019s Health SciencesStephanie Nixon: Executive Lead, drive educational excellence for the futurePat Legresley: Executive Lead, enhance administrative efficiency, governance and collaborationStephen Scott: Executive Lead, drive research excellenceModerated by&nbsp;Stephanie Simpson, Vice-Principal (Culture, Equity, and Inclusion)Poster Presentations and ReceptionSnacks and beverages will be made available to the attendees!Why Attend:Gain valuable insights into the importance of EDIIA in health sciences.Learn from experts and peers who are leading the charge for change.Discover innovative solutions and initiatives that are shaping the landscape of EDIIA across QHS.Network with like-minded individuals who are passionate about fostering inclusivity and equity in healthcare and academia.Learn how you can get more involved.",
+   "date_published": "2026-12-10T12:30:00-05:00",
+   "tags": [
+    "Health Sciences",
+    "Equity, diversity, human rights, accessibility, social justice, inclusivity",
+    "Indigenous"
+   ],
+   "_qvents": {
+    "start_datetime": "2026-12-10T12:30:00-05:00",
+    "end_datetime": "2026-12-10T16:00:00-05:00",
+    "all_day": false,
+    "location": "Hybrid",
+    "cost": null,
+    "contact_name": null,
+    "contact_email": null,
+    "contact_phone": null
+   },
+   "date_modified": "2026-11-02T12:26:32-05:00"
+  },
+  {
+   "id": "1520",
+   "url": "https://www.queensu.ca/eventscalendar/events/pedagogy-peace-nexus-qiesr-gathering-1",
+   "title": "Pedagogy of Peace Nexus - QIESR Gathering",
+   "content_text": "The Pedagogy of Peace Nexus is an interdisciplinary research community exploring how peace is learned, practiced, and sustained in the context of environmental change, systemic and policy transitions, and Indigenous sovereignty. Grounded in Indigenous knowledge systems and justice-centred approaches, it brings together scholars, students, and community partners to examine education as a pathway to more peaceful and sustainable futures.The Nexus seeks to cultivate an open, national community dedicated to advancing the pedagogy of peace through scholarship, collaboration, and knowledge sharing. We welcome educators, researchers, students, and community partners from across disciplines who are interested in exploring how teaching and learning can contribute to reconciliation, environmental responsibility, collective wellbeing, and just transitions.This event is open to all. No registration is required. To join the gathering, please email qiesr@queenu.ca.Please feel free to share this invitation with colleagues, students, and community partners who may be interested in becoming part of this growing scholarly community.We look forward to welcoming you to this gathering.",
+   "date_published": "2026-12-10T13:00:00-05:00",
+   "tags": [
+    "Lecture, seminar, academic presentation",
+    "Workshop, training, professional development",
+    "Support services and resources",
+    "Equity, diversity, human rights, accessibility, social justice, inclusivity",
+    "Indigenous",
+    "Research",
+    "Educational development"
+   ],
+   "_qvents": {
+    "start_datetime": "2026-12-10T13:00:00-05:00",
+    "end_datetime": "2026-12-10T14:00:00-05:00",
+    "all_day": false,
+    "location": "ONLINE",
+    "cost": null,
+    "contact_name": null,
+    "contact_email": null,
+    "contact_phone": null
+   },
+   "date_modified": "2026-10-09T11:54:23-04:00"
+  },
+  {
+   "id": "1663",
+   "url": "https://www.queensu.ca/eventscalendar/events/house-guest-iii-3",
+   "title": "House Guest III",
+   "content_text": "House Guest 3 is back at Macpherson House this Holiday Season!In a 200-year old&nbsp;house, you never know who may come to visit!Returning for a third year in a row but with an entirely new cast and story, House Guest&nbsp;is an immersive room-by-room play set during the holiday season in the historic Macpherson House. As famous and forgotten characters from three eras in the Macpherson House&nbsp;history are faced with changing times and family transitions, they find ways to look to their community to celebrate the holidays. House Guest&nbsp;explores how the places we share can hold us together\u2014and help us imagine new ways of being a family. House Guest&nbsp;invites its audience to enjoy playful historical fiction from inside the beautiful Macpherson House surrounded by candlelight and dressed for the holiday season.House Guest is created by and starring Kingston-based emerging artists and Queen\u2019s University DAN School of Drama and Music students Jonathan Greene, Julia Samer Hanna, Atia Ahmed, Ava&nbsp;D\u2019Apollonio, Marie Raftery, Charlise Varrette, and&nbsp;Temperence&nbsp;Lynch supervised by DAN School professor and Cellar Door Project artistic director Dr Mariah (Mo) Horner. Candle-lit performances of House Guest take place on November 26, December 3, and December 10 at the Macpherson House in Napanee.Cost:&nbsp;$10/person&nbsp;(All sales are final. No refunds. Tickets can be transfered to a friend; please call the Museum to arrange this if necessary).&nbsp;&nbsp;Advanced tickets sales only. Please arrive no more than 15 minutes before your scheduled tour time. Recommended Audience: Ages 8+, performances are set in a historic setting, audience will move from room to room, including upstairs. Accessibility is limited and the house visible in dim lighting only.",
+   "date_published": "2026-12-10T17:00:00-05:00",
+   "tags": [
+    "Arts and culture",
+    "Arts and Science",
+    "DAN School of Drama and Music",
+    "Community engagement"
+   ],
+   "_qvents": {
+    "start_datetime": "2026-12-10T17:00:00-05:00",
+    "end_datetime": "2026-12-10T18:00:00-05:00",
+    "all_day": false,
+    "location": "Macpherson House, Napanee, Ontario",
+    "cost": "$10",
+    "contact_name": null,
+    "contact_email": null,
+    "contact_phone": null
+   },
+   "date_modified": "2026-11-20T15:46:21-05:00"
+  },
+  {
+   "id": "1664",
+   "url": "https://www.queensu.ca/eventscalendar/events/house-guest-iii-4",
+   "title": "House Guest III",
+   "content_text": "House Guest 3 is back at Macpherson House this Holiday Season!In a 200-year old&nbsp;house, you never know who may come to visit!Returning for a third year in a row but with an entirely new cast and story, House Guest&nbsp;is an immersive room-by-room play set during the holiday season in the historic Macpherson House. As famous and forgotten characters from three eras in the Macpherson House&nbsp;history are faced with changing times and family transitions, they find ways to look to their community to celebrate the holidays. House Guest&nbsp;explores how the places we share can hold us together\u2014and help us imagine new ways of being a family. House Guest&nbsp;invites its audience to enjoy playful historical fiction from inside the beautiful Macpherson House surrounded by candlelight and dressed for the holiday season.House Guest is created by and starring Kingston-based emerging artists and Queen\u2019s University DAN School of Drama and Music students Jonathan Greene, Julia Samer Hanna, Atia Ahmed, Ava&nbsp;D\u2019Apollonio, Marie Raftery, Charlise Varrette, and&nbsp;Temperence&nbsp;Lynch supervised by DAN School professor and Cellar Door Project artistic director Dr Mariah (Mo) Horner. Candle-lit performances of House Guest take place on November 26, December 3, and December 10 at the Macpherson House in Napanee.Cost:&nbsp;$10/person&nbsp;(All sales are final. No refunds. Tickets can be transfered to a friend; please call the Museum to arrange this if necessary).&nbsp;&nbsp;Advanced tickets sales only. Please arrive no more than 15 minutes before your scheduled tour time. Recommended Audience: Ages 8+, performances are set in a historic setting, audience will move from room to room, including upstairs. Accessibility is limited and the house visible in dim lighting only.",
+   "date_published": "2026-12-10T18:30:00-05:00",
+   "tags": [
+    "Arts and culture",
+    "Arts and Science",
+    "DAN School of Drama and Music",
+    "Community engagement"
+   ],
+   "_qvents": {
+    "start_datetime": "2026-12-10T18:30:00-05:00",
+    "end_datetime": "2026-12-10T19:30:00-05:00",
+    "all_day": false,
+    "location": "Macpherson House, Napanee, Ontario",
+    "cost": "$10",
+    "contact_name": null,
+    "contact_email": null,
+    "contact_phone": null
+   },
+   "date_modified": "2026-11-20T15:47:11-05:00"
+  },
+  {
+   "id": "1665",
+   "url": "https://www.queensu.ca/eventscalendar/events/house-guest-iii-5",
+   "title": "House Guest III",
+   "content_text": "House Guest 3 is back at Macpherson House this Holiday Season!In a 200-year old&nbsp;house, you never know who may come to visit!Returning for a third year in a row but with an entirely new cast and story, House Guest&nbsp;is an immersive room-by-room play set during the holiday season in the historic Macpherson House. As famous and forgotten characters from three eras in the Macpherson House&nbsp;history are faced with changing times and family transitions, they find ways to look to their community to celebrate the holidays. House Guest&nbsp;explores how the places we share can hold us together\u2014and help us imagine new ways of being a family. House Guest&nbsp;invites its audience to enjoy playful historical fiction from inside the beautiful Macpherson House surrounded by candlelight and dressed for the holiday season.House Guest is created by and starring Kingston-based emerging artists and Queen\u2019s University DAN School of Drama and Music students Jonathan Greene, Julia Samer Hanna, Atia Ahmed, Ava&nbsp;D\u2019Apollonio, Marie Raftery, Charlise Varrette, and&nbsp;Temperence&nbsp;Lynch supervised by DAN School professor and Cellar Door Project artistic director Dr Mariah (Mo) Horner. Candle-lit performances of House Guest take place on November 26, December 3, and December 10 at the Macpherson House in Napanee.Cost:&nbsp;$10/person&nbsp;(All sales are final. No refunds. Tickets can be transfered to a friend; please call the Museum to arrange this if necessary).&nbsp;&nbsp;Advanced tickets sales only. Please arrive no more than 15 minutes before your scheduled tour time. Recommended Audience: Ages 8+, performances are set in a historic setting, audience will move from room to room, including upstairs. Accessibility is limited and the house visible in dim lighting only.",
+   "date_published": "2026-12-11T20:00:00-05:00",
+   "tags": [
+    "Arts and culture",
+    "Arts and Science",
+    "DAN School of Drama and Music",
+    "Community engagement"
+   ],
+   "_qvents": {
+    "start_datetime": "2026-12-11T20:00:00-05:00",
+    "end_datetime": "2026-12-11T21:00:00-05:00",
+    "all_day": false,
+    "location": "Macpherson House, Napanee, Ontario",
+    "cost": "$10",
+    "contact_name": null,
+    "contact_email": null,
+    "contact_phone": null
+   },
+   "date_modified": "2026-11-20T15:47:43-05:00"
+  },
+  {
+   "id": "144",
+   "url": "https://www.queensu.ca/eventscalendar/events/finding-balance-ewpb-2",
+   "title": "Finding Balance (EWPB)",
+   "content_text": "There are many hurdles to achieving work and life balance. Please join us to learn some strategies to create balance in your life, helping employees to manage their workload, and even make work enjoyable again!\r\n\r\nThis is one of the five core courses required for the Enhancing Wellbeing and Preventing Burnout (EWPB) Certificate.\r\n&nbsp;\r\n\r\nLearning Outcomes: Participants will be able to:\r\n\r\n\r\n\tHelp overwhelmed employees manage their workload and evidence-based strategies leaders can leverage to improve workload management\r\n\tCreate boundaries that allow employees to disconnect from work\r\n\tExplore how leaders model work and life balance for their employees and evidence-based strategies they can leverage to improve balance\r\n\tEmpower employees to incorporate activities that support their wellbeing at work\r\n\tIdentify ways they can engage their team to come up with ideas to make work enjoyable, especially during busy times of the year\r\n\r\n\r\nPlease NOTE:&nbsp; In order to receive credit for this session, you must attend the entire session.&nbsp;&nbsp;\r\n\r\nThis program is offered only to managers with direct reports.&nbsp; Confirmation that you manage staff will be required upon registration.&nbsp;\r\n\r\n&nbsp;\r\n\r\n&nbsp;",
+   "date_published": "2026-12-14T10:00:00-05:00",
+   "tags": [
+    "Health and wellness"
+   ],
+   "_qvents": {
+    "start_datetime": "2026-12-14T10:00:00-05:00",
+    "end_datetime": "2026-12-14T12:00:00-05:00",
+    "all_day": false,
+    "location": "ONLINE",
+    "cost": "FREE",
+    "contact_name": null,
+    "contact_email": null,
+    "contact_phone": null
+   },
+   "date_modified": "2026-06-03T14:54:35-04:00"
+  },
+  {
+   "id": "1638",
+   "url": "https://www.queensu.ca/eventscalendar/events/queen-s-employee-holiday-reception-2026",
+   "title": "Queen\u2019s Employee Holiday Reception 2026",
+   "content_text": "The annual holiday gathering for Queen's staff and faculty will be held on Monday, December 14, 2026 at the Athletics and Recreation Centre (ARC) main gym from 11:30 am \u2013 1 pm.Hospitality Services will be providing the meal and parking restrictions on main campus surface lots will not be enforced during business hours on December 14.At the reception, there will be an Employee Resource Groups information table.There will be two giveaways for $100 Flex $. Complete the feedback survey by December 17 with your thoughts about the reception. QR codes to access the survey will be available to scan at the event.Attendees are welcome to bring a non-perishable food item for the AMS Food Bank or, if preferred, make a cash or electronic donation at the welcome table. Online donations are also accepted.New this year: a festive photo booth to capture a holiday memory with colleagues!",
+   "date_published": "2026-12-14T11:30:00-05:00",
+   "tags": [
+    "Ceremony, celebration"
+   ],
+   "_qvents": {
+    "start_datetime": "2026-12-14T11:30:00-05:00",
+    "end_datetime": "2026-12-14T13:00:00-05:00",
+    "all_day": false,
+    "location": "Athletics and Recreation Centre (ARC) - Main Gym",
+    "cost": null,
+    "contact_name": null,
+    "contact_email": null,
+    "contact_phone": null
+   },
+   "date_modified": "2026-11-20T10:58:37-05:00"
+  },
+  {
+   "id": "1572",
+   "url": "https://www.queensu.ca/eventscalendar/events/sgspa-dissertation-boot-camp",
+   "title": "SGSPA: Dissertation Boot Camp",
+   "content_text": "In-Person and OnlineThe primary aim of Dissertation Boot Camp (DBC) is for you to write and to make substantial headway on your thesis. To achieve this goal, you\u2019ll spend the majority of your time writing, with breaks for snacks, lunch, and structured group discussions about topics relevant to thesis writers. All this in a distraction free environment (if in-person) or in your own home.It is important to meet with your supervisor prior to the DBC to plan your goals for the time period of the camp.Due to limited available spaces for the in-person event, The School of Graduate Studies and Postdoctoral Affairs (SGSPA) will contact successful participants once the selection committee has reviewed all applications. Priority will be given to doctoral and master\u2019s students nearing completion. Others will be placed on a waitlist for an in-person spot, but are still encouraged to participate online.The deadline to apply is Monday, November 30, 2026. This event is for Graduate students only.",
+   "date_published": "2026-12-15T09:00:00-05:00",
+   "tags": [
+    "Workshop, training, professional development",
+    "Arts and Science",
+    "Smith Engineering",
+    "Education",
+    "Health Sciences",
+    "Law",
+    "Graduate Studies and Postdoctoral Affairs",
+    "Smith Business"
+   ],
+   "_qvents": {
+    "start_datetime": "2026-12-15T09:00:00-05:00",
+    "end_datetime": "2026-12-18T16:00:00-05:00",
+    "all_day": false,
+    "location": "Ellis Hall",
+    "cost": null,
+    "contact_name": null,
+    "contact_email": null,
+    "contact_phone": null
+   },
+   "date_modified": "2026-10-21T10:40:56-04:00"
+  },
+  {
+   "id": "1678",
+   "url": "https://www.queensu.ca/eventscalendar/events/lunchtime-meditation-wellbeing-thrive-365",
+   "title": "Lunchtime Meditation for Wellbeing (Thrive 365)",
+   "content_text": "These 30-minute, in-person sessions will introduce participants to an active form of meditation practice that incorporates the repetition of a mantra, followed by a brief period of reflection.&nbsp;Whether you are new to meditation, have an established practice, or are simply curious about different approaches to personal wellbeing, you are welcome to participate. No previous meditation experience is required.&nbsp;During this session, participants will:Explore an active, mantra-based approach to meditation.Take an intentional break from the demands of the workday.Explore a practice that may support stress management and emotional wellbeing.Engage in a brief period of personal reflection.Discover a practice they may choose to incorporate into their everyday wellbeing routine.&nbsp;Session formatEach 30-minute session will include:Approximately 25 minutes of active, mantra-based meditation.Five minutes of reflection.&nbsp;Sessions will initially be offered on selected Tuesdays, providing employees with an opportunity to establish a regular wellbeing practice. Participants are welcome to attend individual sessions or return throughout the series.&nbsp;Future SessionsTuesday, January 12, 2027Tuesday, January 26, 2027Participants are welcome to attend as many sessions as their schedules allow.&nbsp;RegistrationDrop-ins are welcome; however, registration is encouraged.Registering helps to understand participation and community interest and can help inform the development of future wellbeing opportunities.&nbsp;Please noteThis is a free, peer-led group activity, rather than a formally instructed meditation class.Sessions draw on meditation practices shared by the presenters through their personal experience.Employees of all backgrounds, faiths and beliefs are welcome.Participation is entirely voluntary.Participants are encouraged to arrive a few minutes before the session begins.Drop-ins are welcome, but registration is encouraged to help us better understand interest and plan future opportunities.",
+   "date_published": "2026-12-15T12:30:00-05:00",
+   "tags": [
+    "Health and wellness",
+    "Workshop, training, professional development",
+    "University administration"
+   ],
+   "_qvents": {
+    "start_datetime": "2026-12-15T12:30:00-05:00",
+    "end_datetime": "2026-12-15T13:00:00-05:00",
+    "all_day": false,
+    "location": "Mackintosh-Corry Hall - FSLF B176 - Seminar Room B130",
+    "cost": null,
+    "contact_name": null,
+    "contact_email": null,
+    "contact_phone": null
+   },
+   "date_modified": "2026-11-30T08:29:05-05:00"
+  },
+  {
+   "id": "1706",
+   "url": "https://www.queensu.ca/eventscalendar/events/queen-s-canterbury-club-free-student-dinner",
+   "title": "Queen's Canterbury Club Free Student Dinner",
+   "content_text": "All post-secondary students are invited to this free, buffet-style dinner during the exam period. No money to buy groceries? No time to cook? We've got you covered. Relax and enjoy a hot home cooked meal at this community event! Invite your friends. #food_security #stress_relief #student_wellness",
+   "date_published": "2026-12-15T17:00:00-05:00",
+   "tags": [
+    "Health and wellness",
+    "Arts and Science",
+    "Smith Engineering",
+    "Education",
+    "Health Sciences",
+    "Law",
+    "Graduate Studies and Postdoctoral Affairs",
+    "Smith Business",
+    "Community engagement"
+   ],
+   "_qvents": {
+    "start_datetime": "2026-12-15T17:00:00-05:00",
+    "end_datetime": "2026-12-15T19:00:00-05:00",
+    "all_day": false,
+    "location": "St. James' Anglican Church; 10 Union St. Kingston, ON - Parish Hall",
+    "cost": "Dinner is free of charge. No registration required.",
+    "contact_name": null,
+    "contact_email": null,
+    "contact_phone": null
+   },
+   "date_modified": "2026-12-04T15:52:27-05:00"
+  },
+  {
+   "id": "1607",
+   "url": "https://www.queensu.ca/eventscalendar/events/cultural-studies-drop-info-session-online-0",
+   "title": "Cultural Studies Drop-In Info Session (online)",
+   "content_text": "Visit Cultural Studies at our online/in person Drop-in Session to learn more about our interdisciplinary programs. Cultural Studies accepts students from all disciplines and it\u2019s your opportunity to explore our flexible 1- and 2-year MA programs and/or our PhD program. Meet our students and instructors to hear firsthand about why you should choose Cultural Studies and to learn about the application process, choosing a supervisor from over 150+ members, financing your studies and paid professional development.",
+   "date_published": "2026-12-16T12:00:00-05:00",
+   "tags": [
+    "Town hall, fair, showcase",
+    "Arts and Science",
+    "DAN School of Drama and Music",
+    "Art History",
+    "Art Conservation",
+    "Fine Art",
+    "Cultural Studies"
+   ],
+   "_qvents": {
+    "start_datetime": "2026-12-16T12:00:00-05:00",
+    "end_datetime": "2026-12-16T13:00:00-05:00",
+    "all_day": false,
+    "location": "online - link will be provided upon registration",
+    "cost": null,
+    "contact_name": null,
+    "contact_email": null,
+    "contact_phone": null
+   },
+   "date_modified": "2026-11-02T10:31:38-05:00"
+  },
+  {
+   "id": "1386",
+   "url": "https://www.queensu.ca/eventscalendar/events/family-winter-bird-count-2026",
+   "title": "Family Winter Bird Count 2026",
+   "content_text": "Learn about winter birds and join a guided hike with our Outreach staff! Bring a picnic lunch and enjoy some hot cocoa as we tally what we found and see if you can help us top our previous record. All sightings will be reported to Bird Studies Canada as part of the CBC4Kids project. All ages are welcome!Bring your binoculars and snowshoes (if we have snow) or borrow a pair of ours! Please note that registration is required to attend this event.If you want to extend your stay at Elbow Lake, you are also welcome to rent one of our cabins to stay overnight, on both Friday Dec 18th and Saturday Dec 19th. Cabins will be booked on a first-come, first-served basis.",
+   "date_published": "2026-12-19T10:00:00-05:00",
+   "tags": [
+    "Casual recreation",
+    "Educational development",
+    "Environment / sustainability",
+    "Community engagement"
+   ],
+   "_qvents": {
+    "start_datetime": "2026-12-19T10:00:00-05:00",
+    "end_datetime": "2026-12-19T14:00:00-05:00",
+    "all_day": false,
+    "location": "Elbow Lake Environmental Education Centre, 1500 Hewlett-Packard Lane, Perth Road, ON",
+    "cost": "Free",
+    "contact_name": null,
+    "contact_email": null,
+    "contact_phone": null
+   },
+   "date_modified": "2026-09-08T16:53:55-04:00"
+  },
+  {
+   "id": "16",
+   "url": "https://www.queensu.ca/eventscalendar/events/christmas-day-9",
+   "title": "Christmas Day",
+   "content_text": "A university observed holiday.",
+   "date_published": "2026-12-25T00:00:00-05:00",
+   "tags": [
+    " University closures and statutory holidays"
+   ],
+   "_qvents": {
+    "start_datetime": "2026-12-25T00:00:00-05:00",
+    "end_datetime": "2026-12-25T23:59:59-05:00",
+    "all_day": true,
+    "location": "n/a",
+    "cost": null,
+    "contact_name": null,
+    "contact_email": null,
+    "contact_phone": null
+   },
+   "date_modified": "2026-08-18T15:16:19-04:00"
+  },
+  {
+   "id": "14",
+   "url": "https://www.queensu.ca/eventscalendar/events/boxing-day-9",
+   "title": "Boxing Day",
+   "content_text": "A university observed holiday.",
+   "date_published": "2026-12-26T00:00:00-05:00",
+   "tags": [
+    " University closures and statutory holidays"
+   ],
+   "_qvents": {
+    "start_datetime": "2026-12-26T00:00:00-05:00",
+    "end_datetime": "2026-12-26T23:59:59-05:00",
+    "all_day": true,
+    "location": "n/a",
+    "cost": null,
+    "contact_name": null,
+    "contact_email": null,
+    "contact_phone": null
+   },
+   "date_modified": "2026-08-18T15:18:00-04:00"
+  },
+  {
+   "id": "12",
+   "url": "https://www.queensu.ca/eventscalendar/events/winter-closing-0",
+   "title": "Winter Closing",
+   "content_text": "A university observed holiday.",
+   "date_published": "2026-12-28T00:00:00-05:00",
+   "tags": [
+    " University closures and statutory holidays"
+   ],
+   "_qvents": {
+    "start_datetime": "2026-12-28T00:00:00-05:00",
+    "end_datetime": "2026-12-31T23:59:59-05:00",
+    "all_day": true,
+    "location": "n/a",
+    "cost": null,
+    "contact_name": null,
+    "contact_email": null,
+    "contact_phone": null
+   },
+   "date_modified": "2026-08-18T15:19:35-04:00"
+  },
+  {
+   "id": "11",
+   "url": "https://www.queensu.ca/eventscalendar/events/new-years-day-9",
+   "title": "New Year's Day",
+   "content_text": "A university observed holiday.",
+   "date_published": "2027-01-01T00:00:00-05:00",
+   "tags": [
+    " University closures and statutory holidays"
+   ],
+   "_qvents": {
+    "start_datetime": "2027-01-01T00:00:00-05:00",
+    "end_datetime": "2027-01-01T23:59:59-05:00",
+    "all_day": true,
+    "location": "n/a",
+    "cost": null,
+    "contact_name": null,
+    "contact_email": null,
+    "contact_phone": null
+   },
+   "date_modified": "2026-08-18T15:20:39-04:00"
+  },
+  {
+   "id": "1646",
+   "url": "https://www.queensu.ca/eventscalendar/events/new-graduate-student-welcome-reception",
+   "title": "New Graduate Student Welcome Reception",
+   "content_text": "Are you a new Graduate student or Postdoc starting at Queen's in January 2027? Please join us for an informal welcome where you will have the opportunity to meet other graduate students and postdocs. Various Queen's support services will be in attendance to share valuable resources to support your graduate journey.Registration is not required but appreciated, but completing the registration form ensures you will receive all updates and reminders for the event.Light refreshments and beverages will be provided.We hope you will be able to join us and we are looking forward to meeting you.",
+   "date_published": "2027-01-05T09:30:00-05:00",
+   "tags": [
+    "Arts and Science",
+    "Smith Engineering",
+    "Education",
+    "Health Sciences",
+    "Law",
+    "Graduate Studies and Postdoctoral Affairs",
+    "Smith Business"
+   ],
+   "_qvents": {
+    "start_datetime": "2027-01-05T09:30:00-05:00",
+    "end_datetime": "2027-01-05T11:00:00-05:00",
+    "all_day": false,
+    "location": "Mitchell Hall - Rose Event Commons",
+    "cost": null,
+    "contact_name": null,
+    "contact_email": null,
+    "contact_phone": null
+   },
+   "date_modified": "2026-11-18T14:07:41-05:00"
+  },
+  {
+   "id": "1695",
+   "url": "https://www.queensu.ca/eventscalendar/events/canada-crossroads-shifting-priorities-energy-environment",
+   "title": "Canada at a Crossroads: Shifting priorities for energy and environment",
+   "content_text": "Since their election in 2025, the Carney-led Liberal Party has made significant changes to Canadian policy, particularly in the areas of energy development and climate protection. How will this impact our future energy landscape? This presentation will take a look at how different policy drivers will affect our energy transition and our ability to meet our Paris Agreement commitments.Dr. Warren Mabee (Ph.D. 2001, Toronto) is a Professor in the Department of Geography and Planning at Queen's University. He held a Canada Research Chair (Tier 2) in Renewable Energy Development and Implementation (2012-2022), as well as the Stauffer-Dunning Chair in Public Policy at Queen\u2019s. He is cross-appointed to the School of Policy Studies and to the School of Environmental Studies at Queen's. His international research program focuses on the interface between policy and technology in the area of renewable energy and fuels, addressing issues that bridge the gap between researchers and decision-makers using tools such as life cycle assessment, geographic information systems and agent-based logistical models. His past work experiences include stints at the University of British Columbia and the University of Toronto, as well as the Food and Agriculture Organization of the United Nations and the International Energy Agency.",
+   "date_published": "2027-01-07T12:00:00-05:00",
+   "tags": [
+    "Lecture, seminar, academic presentation",
+    "Arts and Science",
+    "Policy Studies"
+   ],
+   "_qvents": {
+    "start_datetime": "2027-01-07T12:00:00-05:00",
+    "end_datetime": "2027-01-07T13:15:00-05:00",
+    "all_day": false,
+    "location": "Robert Sutherland Hall - 202",
+    "cost": null,
+    "contact_name": null,
+    "contact_email": null,
+    "contact_phone": null
+   },
+   "date_modified": "2026-12-01T13:22:05-05:00"
+  }
+ ]
+}

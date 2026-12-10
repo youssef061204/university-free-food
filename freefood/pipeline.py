@@ -99,11 +99,45 @@ def sort_key(l: Listing):
     return (1, l.posted_at or "")
 
 
+def _raw_to_json(it: RawItem) -> dict:
+    d = dict(it.__dict__)
+    for k in ("start", "end", "posted_at"):
+        d[k] = d[k].isoformat() if d[k] else None
+    return d
+
+
+def _raw_from_json(d: dict) -> RawItem:
+    d = dict(d)
+    for k in ("start", "end", "posted_at"):
+        d[k] = datetime.fromisoformat(d[k]) if d.get(k) else None
+    return RawItem(**d)
+
+
+def collect_source(src: dict, http: Http, rep: SourceReport, now: datetime, cache_dir: Path) -> list[RawItem]:
+    """Run an adapter, or reuse its cached results if it ran recently (``every_hours``)."""
+    every = src.get("every_hours")
+    cache = cache_dir / f"{src['id']}.json"
+    if every and cache.exists():
+        saved = json.loads(cache.read_text())
+        fetched_at = datetime.fromisoformat(saved["fetched_at"])
+        # Small grace so a 12h schedule isn't skipped by a run that starts a few minutes early.
+        if now - fetched_at < timedelta(hours=every) - timedelta(minutes=30):
+            rep.notes.append(f"checked {fetched_at:%b %d %H:%M}; next check after {every}h")
+            return [_raw_from_json(d) for d in saved["items"]]
+    raw = ADAPTERS[src["type"]](src, http, rep)
+    if every and not rep.skipped:
+        cache_dir.mkdir(parents=True, exist_ok=True)
+        cache.write_text(json.dumps({"fetched_at": now.isoformat(), "items": [_raw_to_json(i) for i in raw]},
+                                    ensure_ascii=False))
+    return raw
+
+
 def run(config_path: Path, out_path: Path, now: datetime | None = None,
-        http: Http | None = None, only: set[str] | None = None) -> dict:
+        http: Http | None = None, only: set[str] | None = None, cache_dir: Path | None = None) -> dict:
     now = now or datetime.now(TZ)
     cfg = yaml.safe_load(config_path.read_text())
-    http = http or Http(delay=cfg.get("request_delay_seconds", 1.0))
+    http = http or Http(delay=cfg.get("request_delay_seconds", 1.0), host_delays=cfg.get("crawl_delays"))
+    cache_dir = cache_dir or ROOT / "data" / "cache"
     listings: list[Listing] = []
     reports: list[SourceReport] = []
 
@@ -117,7 +151,7 @@ def run(config_path: Path, out_path: Path, now: datetime | None = None,
         if "file" in src and not Path(src["file"]).is_absolute():
             src = {**src, "file": str(config_path.parent.parent / src["file"])}
         try:
-            raw = ADAPTERS[src["type"]](src, http, rep)
+            raw = collect_source(src, http, rep, now, cache_dir)
         except Exception as e:
             rep.ok, rep.error = False, f"{type(e).__name__}: {str(e)[:300]}"
             log.warning("source %s failed: %s", src["id"], rep.error)

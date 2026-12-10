@@ -13,11 +13,11 @@ The full build spec is in [SPEC.md](SPEC.md).
 
 | Source | How it's collected | Needs setup? |
 |---|---|---|
-| Queen's Events Calendar | Official RSS feed + daily calendar pages | No |
-| AMS clubs & events (myams.org) | WordPress *The Events Calendar* JSON API | No |
-| QUIC community lunches | Events page | No |
+| Queen's Events Calendar | Official JSON feed (`/eventscalendar/feed/json/monthly/all`) | No |
+| QUIC events & community lunches | Upcoming-events page + each event's page | No |
+| AMS news | WordPress RSS feed (the AMS events calendar is unused this year, so it's disabled) | No |
 | Reddit (r/queensuniversity, r/KingstonOntario) | Official OAuth API | Yes on GitHub Actions: `REDDIT_CLIENT_ID`, `REDDIT_CLIENT_SECRET` (Reddit blocks anonymous requests from cloud servers; works without keys from a home connection) |
-| Instagram club accounts | **Official Instagram Graph API** (Business Discovery) | Yes: `IG_ACCESS_TOKEN`, `IG_USER_ID`, and handles in `config/sources.yaml` |
+| Instagram: 33 club accounts, checked **twice a day** | **Official Instagram Graph API** (Business Discovery) | Yes: `IG_ACCESS_TOKEN`, `IG_USER_ID` (handles are already listed in `config/sources.yaml`) |
 | Google | **Programmable Search JSON API** (100 free queries/day) | Yes: `GOOGLE_API_KEY`, `GOOGLE_CSE_ID` |
 | Standing deals | `config/deals.yaml`, hand-checked with source links | Edit the file |
 
@@ -30,8 +30,11 @@ gets blocked within days. A source without keys is shown as "not configured" on 
 2. Create a Meta app with *Instagram Graph API* access and generate a long-lived token
    (`instagram_basic`, `pages_show_list`, `pages_read_engagement`).
 3. Add the repo secrets `IG_ACCESS_TOKEN` and `IG_USER_ID` (the IG business account id).
-4. List club handles under `instagram.handles` in `config/sources.yaml`. Business Discovery can only read
-   **professional** accounts. Personal accounts are listed as notes in the run log.
+4. The club handles live under `instagram.handles` in `config/sources.yaml`. They came from the AMS club directory,
+   the Faith & Spiritual Life club list and Queen's/QUIC pages. Business Discovery can only read **professional**
+   accounts. Personal accounts are listed as notes in the run log.
+5. `every_hours: 12` makes Instagram run twice a day. Between checks, the 3-hourly runs reuse the cached posts in
+   `data/cache/instagram.json`. Adding handles costs about 2 API calls per account per day, well under Meta's limits.
 
 ### Turning on Reddit
 
@@ -61,7 +64,7 @@ from the text ("tomorrow at 1pm", "Tues 5-7pm", "Dec 10 at noon"), read relative
 
 ```bash
 pip install -r requirements.txt pytest
-python -m pytest -q                 # 37 tests, offline (fixtures)
+python -m pytest -q                 # 47 tests, offline (fixtures)
 python -m freefood                  # collect -> public/data/events.json
 python -m freefood --only ams,reddit
 python -m http.server -d public 8000
@@ -75,7 +78,8 @@ python -m http.server -d public 8000
 
 ## Etiquette
 
-The collector identifies itself, waits 1 second between requests, retries politely, and only reads public pages
-and official APIs. If a site owner asks for their source to be removed, set `enabled: false` on that source.
+The collector identifies itself, follows each site's robots.txt `Crawl-delay` (`crawl_delays` in the config:
+10 s for queensu.ca, 600 s for myams.org, so AMS gets one request per run), retries politely, and only reads
+public pages, published feeds and official APIs. If a site owner asks for their source to be removed, set `enabled: false` on that source.
 
 *Independent student project. Not affiliated with Queen's University or the AMS.*
