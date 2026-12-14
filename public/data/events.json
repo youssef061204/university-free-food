@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-13T20:05:35.625242-05:00",
+ "generated_at": "2026-12-14T14:35:59.676834-05:00",
  "timezone": "America/Toronto",
  "counts": {
-  "free_food": 1,
+  "free_food": 2,
   "deal": 0,
   "recurring": 5
  },
@@ -11,8 +11,8 @@
    "id": "queens_calendar",
    "label": "Queen's Events Calendar",
    "ok": true,
-   "fetched": 21,
-   "kept": 1,
+   "fetched": 23,
+   "kept": 2,
    "error": "",
    "skipped": "",
    "notes": []
@@ -103,6 +103,31 @@
     "says 'free <food>'",
     "food at no cost",
     "food offered at the event"
+   ],
+   "recurring": "",
+   "image": "",
+   "posted_at": null
+  },
+  {
+   "id": "c59ca0f2cc59",
+   "kind": "free_food",
+   "title": "Information Session for Prospective MPA Students",
+   "summary": "Learn why the School of Policy Studies' Master of Public Administration (MPA) program is the right choice for you.This is an in-person information session. Pizza will be provided!RSVPs are appreciated but not required.The MPA program prepares future policy leaders by building strong skills in analysis and application. Our 1-year course-based program focuses on public policy and the social, economi…",
+   "url": "https://www.queensu.ca/eventscalendar/events/information-session-prospective-mpa-students",
+   "source": "queens_calendar",
+   "source_label": "Queen's Events Calendar",
+   "start": "2027-01-13T14:00:00-05:00",
+   "end": "2027-01-13T15:00:00-05:00",
+   "all_day": false,
+   "location": "Robert Sutherland Hall - 202",
+   "on_campus": true,
+   "organizer": "",
+   "foods": [
+    "pizza"
+   ],
+   "score": 3.25,
+   "reasons": [
+    "says food is provided/served"
    ],
    "recurring": "",
    "image": "",
