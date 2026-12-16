@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T10:29:33.909726-05:00",
+ "generated_at": "2026-12-16T03:41:12.713556-05:00",
  "timezone": "America/Toronto",
  "counts": {
-  "free_food": 2,
+  "free_food": 1,
   "deal": 0,
   "recurring": 5
  },
@@ -11,8 +11,8 @@
    "id": "queens_calendar",
    "label": "Queen's Events Calendar",
    "ok": true,
-   "fetched": 24,
-   "kept": 2,
+   "fetched": 23,
+   "kept": 1,
    "error": "",
    "skipped": "",
    "notes": []
@@ -81,33 +81,6 @@
   }
  ],
  "listings": [
-  {
-   "id": "ef830e9e5759",
-   "kind": "free_food",
-   "title": "Queen's Canterbury Club Free Student Dinner",
-   "summary": "All post-secondary students are invited to this free, buffet-style dinner during the exam period. No money to buy groceries? No time to cook? We've got you covered. Relax and enjoy a hot home cooked meal at this community event! Invite your friends. #food_security #stress_relief #student_wellness Cost: Dinner is free of charge. No registration required.",
-   "url": "https://www.queensu.ca/eventscalendar/events/queen-s-canterbury-club-free-student-dinner",
-   "source": "queens_calendar",
-   "source_label": "Queen's Events Calendar",
-   "start": "2026-12-15T17:00:00-05:00",
-   "end": "2026-12-15T19:00:00-05:00",
-   "all_day": false,
-   "location": "St. James' Anglican Church; 10 Union St. Kingston, ON - Parish Hall",
-   "on_campus": true,
-   "organizer": "",
-   "foods": [
-    "dinner"
-   ],
-   "score": 9.5,
-   "reasons": [
-    "says 'free <food>'",
-    "food at no cost",
-    "food offered at the event"
-   ],
-   "recurring": "",
-   "image": "",
-   "posted_at": null
-  },
   {
    "id": "c59ca0f2cc59",
    "kind": "free_food",
