@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T12:57:28.705867-05:00",
+ "generated_at": "2026-12-17T17:13:53.286171-05:00",
  "timezone": "America/Toronto",
  "counts": {
   "free_food": 1,
@@ -82,11 +82,11 @@
  ],
  "listings": [
   {
-   "id": "c59ca0f2cc59",
+   "id": "1d37fbf5b906",
    "kind": "free_food",
-   "title": "Information Session for Prospective MPA Students",
+   "title": "Master of Public Administration (MPA) Information Session",
    "summary": "Learn why the School of Policy Studies' Master of Public Administration (MPA) program is the right choice for you.This is an in-person information session. Pizza will be provided!RSVPs are appreciated but not required.The MPA program prepares future policy leaders by building strong skills in analysis and application. Our 1-year course-based program focuses on public policy and the social, economi…",
-   "url": "https://www.queensu.ca/eventscalendar/events/information-session-prospective-mpa-students",
+   "url": "https://www.queensu.ca/eventscalendar/events/master-public-administration-mpa-information-session-0",
    "source": "queens_calendar",
    "source_label": "Queen's Events Calendar",
    "start": "2027-01-13T14:00:00-05:00",
