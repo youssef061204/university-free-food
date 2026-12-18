@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T00:35:40.731344-05:00",
+ "generated_at": "2026-12-18T07:58:30.789828-05:00",
  "timezone": "America/Toronto",
  "counts": {
-  "free_food": 1,
+  "free_food": 3,
   "deal": 0,
   "recurring": 5
  },
@@ -22,7 +22,7 @@
    "label": "QUIC (International Centre)",
    "ok": true,
    "fetched": 12,
-   "kept": 0,
+   "kept": 2,
    "error": "",
    "skipped": "",
    "notes": [
@@ -81,6 +81,58 @@
   }
  ],
  "listings": [
+  {
+   "id": "80b1b74eb290",
+   "kind": "free_food",
+   "title": "Downtown Coffee Shop Meet Up",
+   "summary": "Join the QUIC student staff for a social meet up during the winter closure. Happening 2:00-4:00pm on December 28th and January 3rd. Treats provided and location sent upon registration. All students welcome. Registration for December 28th",
+   "url": "https://quic.queensu.ca/downtown-coffee-shop-meet-5",
+   "source": "quic",
+   "source_label": "QUIC (International Centre)",
+   "start": "2026-12-28T14:00:00-05:00",
+   "end": "2026-12-28T16:00:00-05:00",
+   "all_day": false,
+   "location": "TBD",
+   "on_campus": true,
+   "organizer": "",
+   "foods": [
+    "coffee",
+    "treats"
+   ],
+   "score": 3.5,
+   "reasons": [
+    "says food is provided/served"
+   ],
+   "recurring": "",
+   "image": "",
+   "posted_at": null
+  },
+  {
+   "id": "e5dc449bf2cb",
+   "kind": "free_food",
+   "title": "Downtown Coffee Shop Meet Up",
+   "summary": "Join the QUIC student staff for a social meet up during the winter closure. Happening 2:00-4:00pm on December 28th and January 3rd. Treats provided and location sent upon registration. All students welcome. Registration for December 28th",
+   "url": "https://quic.queensu.ca/downtown-coffee-shop-meet-6",
+   "source": "quic",
+   "source_label": "QUIC (International Centre)",
+   "start": "2027-01-03T14:00:00-05:00",
+   "end": "2027-01-03T16:00:00-05:00",
+   "all_day": false,
+   "location": "TBD",
+   "on_campus": true,
+   "organizer": "",
+   "foods": [
+    "coffee",
+    "treats"
+   ],
+   "score": 3.5,
+   "reasons": [
+    "says food is provided/served"
+   ],
+   "recurring": "",
+   "image": "",
+   "posted_at": null
+  },
   {
    "id": "1d37fbf5b906",
    "kind": "free_food",
