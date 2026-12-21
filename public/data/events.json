@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-21T05:50:59.510298-05:00",
+ "generated_at": "2026-12-21T16:09:25.401935-05:00",
  "timezone": "America/Toronto",
  "counts": {
-  "free_food": 3,
+  "free_food": 4,
   "deal": 0,
   "recurring": 5
  },
@@ -11,8 +11,8 @@
    "id": "queens_calendar",
    "label": "Queen's Events Calendar",
    "ok": true,
-   "fetched": 33,
-   "kept": 1,
+   "fetched": 38,
+   "kept": 2,
    "error": "",
    "skipped": "",
    "notes": []
@@ -126,6 +126,31 @@
     "treats"
    ],
    "score": 3.5,
+   "reasons": [
+    "says food is provided/served"
+   ],
+   "recurring": "",
+   "image": "",
+   "posted_at": null
+  },
+  {
+   "id": "9f0ef19dc02a",
+   "kind": "free_food",
+   "title": "Tenant Rights Panel",
+   "summary": "Got questions about renting in Kingston? Join the AMS Housing Resource Centre and OCLA for the Tenant Rights Panel, a cozy talk show style evening where legal, City and campus housing experts share what every student tenant should know. We'll see you Tuesday, January 12, from 6 to 8 P.M. in Grant Hall! It's a formal evening, and light refreshments will be provided. Seats are limited, so be sure to…",
+   "url": "https://www.queensu.ca/eventscalendar/events/tenant-rights-panel",
+   "source": "queens_calendar",
+   "source_label": "Queen's Events Calendar",
+   "start": "2027-01-12T18:00:00-05:00",
+   "end": "2027-01-12T20:00:00-05:00",
+   "all_day": false,
+   "location": "Grant Hall",
+   "on_campus": true,
+   "organizer": "",
+   "foods": [
+    "refreshments"
+   ],
+   "score": 3.25,
    "reasons": [
     "says food is provided/served"
    ],
