@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22T05:27:21.531630-05:00",
+ "generated_at": "2026-12-22T14:26:08.170054-05:00",
  "timezone": "America/Toronto",
  "counts": {
-  "free_food": 4,
+  "free_food": 5,
   "deal": 0,
   "recurring": 5
  },
@@ -12,7 +12,7 @@
    "label": "Queen's Events Calendar",
    "ok": true,
    "fetched": 39,
-   "kept": 2,
+   "kept": 3,
    "error": "",
    "skipped": "",
    "notes": []
@@ -178,6 +178,31 @@
    "score": 3.25,
    "reasons": [
     "says food is provided/served"
+   ],
+   "recurring": "",
+   "image": "",
+   "posted_at": null
+  },
+  {
+   "id": "3a0152f126ee",
+   "kind": "free_food",
+   "title": "Book Club: Teaching Between the Lines",
+   "summary": "Join the Centre for Teaching and Learning for Teaching Between the Lines, an interdisciplinary instructor book club that brings educational scholarship into conversation with the everyday experiences of teaching in higher education.Through shared readings and collegial discussions, we will explore contemporary educational challenges, question assumptions, consider new perspectives, and imagine pos…",
+   "url": "https://www.queensu.ca/eventscalendar/events/book-club-teaching-between-lines",
+   "source": "queens_calendar",
+   "source_label": "Queen's Events Calendar",
+   "start": "2027-01-21T13:00:00-05:00",
+   "end": "2027-01-21T14:30:00-05:00",
+   "all_day": false,
+   "location": "Mackintosh-Corry Hall - F200",
+   "on_campus": true,
+   "organizer": "",
+   "foods": [
+    "snacks"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "food offered at the event"
    ],
    "recurring": "",
    "image": "",
