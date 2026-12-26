@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T20:18:51.625593-05:00",
+ "generated_at": "2026-12-26T05:16:04.418730-05:00",
  "timezone": "America/Toronto",
  "counts": {
   "free_food": 5,
@@ -11,7 +11,7 @@
    "id": "queens_calendar",
    "label": "Queen's Events Calendar",
    "ok": true,
-   "fetched": 39,
+   "fetched": 38,
    "kept": 3,
    "error": "",
    "skipped": "",
