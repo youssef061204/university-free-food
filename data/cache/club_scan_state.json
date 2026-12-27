@@ -67,51 +67,63 @@
     },
     "waterloo:https://wusa.ca/event/wusa-elections-nominations-open/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/event/wusa-elections-nominations-open/"
+      "url": "https://wusa.ca/event/wusa-elections-nominations-open/",
+      "checked": "2026-12-27T00:52:23.913305-05:00"
     },
     "waterloo:https://wusa.ca/events/list/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/events/list/"
+      "url": "https://wusa.ca/events/list/",
+      "checked": "2026-12-27T00:52:23.913305-05:00"
     },
     "waterloo:https://wusa.ca/events/month/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/events/month/"
+      "url": "https://wusa.ca/events/month/",
+      "checked": "2026-12-27T00:52:23.913305-05:00"
     },
     "waterloo:https://wusa.ca/events/photo/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/events/photo/"
+      "url": "https://wusa.ca/events/photo/",
+      "checked": "2026-12-27T00:52:23.913305-05:00"
     },
     "waterloo:https://wusa.ca/events/photo/page/2/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/events/photo/page/2/"
+      "url": "https://wusa.ca/events/photo/page/2/",
+      "checked": "2026-12-27T00:52:23.913305-05:00"
     },
     "waterloo:https://wusa.ca/events/today/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/events/today/"
+      "url": "https://wusa.ca/events/today/",
+      "checked": "2026-12-27T00:52:23.913305-05:00"
     },
     "waterloo:https://wusa.ca/news/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/news/"
+      "url": "https://wusa.ca/news/",
+      "checked": "2026-12-27T00:52:23.913305-05:00"
     },
     "mcmaster:https://msumcmaster.ca/clubs/bridges/": {
       "campus": "mcmaster",
-      "url": "https://msumcmaster.ca/clubs/bridges/"
+      "url": "https://msumcmaster.ca/clubs/bridges/",
+      "checked": "2026-12-27T00:52:23.913305-05:00"
     },
     "mcmaster:https://msumcmaster.ca/clubs/clubs-advisory-council-2/": {
       "campus": "mcmaster",
-      "url": "https://msumcmaster.ca/clubs/clubs-advisory-council-2/"
+      "url": "https://msumcmaster.ca/clubs/clubs-advisory-council-2/",
+      "checked": "2026-12-27T00:52:23.913305-05:00"
     },
     "mcmaster:https://msumcmaster.ca/clubs/events-calendar/": {
       "campus": "mcmaster",
-      "url": "https://msumcmaster.ca/clubs/events-calendar/"
+      "url": "https://msumcmaster.ca/clubs/events-calendar/",
+      "checked": "2026-12-27T00:52:23.913305-05:00"
     },
     "mcmaster:https://msumcmaster.ca/clubs/merchandise/": {
       "campus": "mcmaster",
-      "url": "https://msumcmaster.ca/clubs/merchandise/"
+      "url": "https://msumcmaster.ca/clubs/merchandise/",
+      "checked": "2026-12-27T00:52:23.913305-05:00"
     },
     "mcmaster:https://msumcmaster.ca/clubs/resources/": {
       "campus": "mcmaster",
-      "url": "https://msumcmaster.ca/clubs/resources/"
+      "url": "https://msumcmaster.ca/clubs/resources/",
+      "checked": "2026-12-27T00:52:23.913305-05:00"
     },
     "mcmaster:https://macwelcomeweek.ca/events/": {
       "campus": "mcmaster",
@@ -416,8 +428,568 @@
     "waterloo:https://wusa.ca/events/category/clubs-events/": {
       "campus": "waterloo",
       "url": "https://wusa.ca/events/category/clubs-events/"
+    },
+    "mcmaster:https://amya.ca/": {
+      "campus": "mcmaster",
+      "url": "https://amya.ca/"
+    },
+    "mcmaster:https://anthropology.mcmaster.ca/": {
+      "campus": "mcmaster",
+      "url": "https://anthropology.mcmaster.ca/"
+    },
+    "mcmaster:https://bhscprocrastinator.com/": {
+      "campus": "mcmaster",
+      "url": "https://bhscprocrastinator.com/"
+    },
+    "mcmaster:https://canfar.com/awareness/canfar-clubs/": {
+      "campus": "mcmaster",
+      "url": "https://canfar.com/awareness/canfar-clubs/"
+    },
+    "mcmaster:https://cbna-mcmaster.wixsite.com/askcbnamac": {
+      "campus": "mcmaster",
+      "url": "https://cbna-mcmaster.wixsite.com/askcbnamac"
+    },
+    "mcmaster:https://christianstudentsoncampus.ca/": {
+      "campus": "mcmaster",
+      "url": "https://christianstudentsoncampus.ca/"
+    },
+    "mcmaster:https://fliphtml5.com/bookcase/cwsbn/": {
+      "campus": "mcmaster",
+      "url": "https://fliphtml5.com/bookcase/cwsbn/"
+    },
+    "mcmaster:https://fundraise.globalbrigades.org/empowered/chapter/mcmaster-university-medical-brigades-chapter": {
+      "campus": "mcmaster",
+      "url": "https://fundraise.globalbrigades.org/empowered/chapter/mcmaster-university-medical-brigades-chapter"
+    },
+    "mcmaster:https://futuresocsci.mcmaster.ca/events/": {
+      "campus": "mcmaster",
+      "url": "https://futuresocsci.mcmaster.ca/events/"
+    },
+    "mcmaster:https://glamourgals.org/": {
+      "campus": "mcmaster",
+      "url": "https://glamourgals.org/"
+    },
+    "mcmaster:https://healthagingandsociety.mcmaster.ca/": {
+      "campus": "mcmaster",
+      "url": "https://healthagingandsociety.mcmaster.ca/"
+    },
+    "mcmaster:https://instyle2324.wixsite.com/macinstyle": {
+      "campus": "mcmaster",
+      "url": "https://instyle2324.wixsite.com/macinstyle"
+    },
+    "mcmaster:https://ivcf.ca/": {
+      "campus": "mcmaster",
+      "url": "https://ivcf.ca/"
+    },
+    "mcmaster:https://journals.mcmaster.ca/mujpnb": {
+      "campus": "mcmaster",
+      "url": "https://journals.mcmaster.ca/mujpnb"
+    },
+    "mcmaster:https://knitters5.wixsite.com/macprocrastiknitters": {
+      "campus": "mcmaster",
+      "url": "https://knitters5.wixsite.com/macprocrastiknitters"
+    },
+    "mcmaster:https://labourstudies.mcmaster.ca/": {
+      "campus": "mcmaster",
+      "url": "https://labourstudies.mcmaster.ca/"
+    },
+    "mcmaster:https://laplumemcmaster.wixsite.com/laplume": {
+      "campus": "mcmaster",
+      "url": "https://laplumemcmaster.wixsite.com/laplume"
+    },
+    "mcmaster:https://maccrafters.carrd.co/": {
+      "campus": "mcmaster",
+      "url": "https://maccrafters.carrd.co/"
+    },
+    "mcmaster:https://macihc.wixsite.com/mcmasterihm": {
+      "campus": "mcmaster",
+      "url": "https://macihc.wixsite.com/mcmasterihm"
+    },
+    "mcmaster:https://macmmc.wixsite.com/mcmastermindfulness": {
+      "campus": "mcmaster",
+      "url": "https://macmmc.wixsite.com/mcmastermindfulness"
+    },
+    "mcmaster:https://macrehabclub.com/": {
+      "campus": "mcmaster",
+      "url": "https://macrehabclub.com/"
+    },
+    "mcmaster:https://macsports.wixsite.com/mcmastersc": {
+      "campus": "mcmaster",
+      "url": "https://macsports.wixsite.com/mcmastersc"
+    },
+    "mcmaster:https://macwistem.weebly.com/": {
+      "campus": "mcmaster",
+      "url": "https://macwistem.weebly.com/"
+    },
+    "mcmaster:https://mcmastergeeks.ca/": {
+      "campus": "mcmaster",
+      "url": "https://mcmastergeeks.ca/"
+    },
+    "mcmaster:https://mcmastermuaac.weebly.com/": {
+      "campus": "mcmaster",
+      "url": "https://mcmastermuaac.weebly.com/"
+    },
+    "mcmaster:https://mcmastersla.wixsite.com/msla": {
+      "campus": "mcmaster",
+      "url": "https://mcmastersla.wixsite.com/msla"
+    },
+    "mcmaster:https://mcmastersphr.substack.com/": {
+      "campus": "mcmaster",
+      "url": "https://mcmastersphr.substack.com/"
+    },
+    "mcmaster:https://medlifemcmaster.com/": {
+      "campus": "mcmaster",
+      "url": "https://medlifemcmaster.com/"
+    },
+    "mcmaster:https://mpha84.wixsite.com/mcmasterpublichealth": {
+      "campus": "mcmaster",
+      "url": "https://mpha84.wixsite.com/mcmasterpublichealth"
+    },
+    "mcmaster:https://multipolarmarauder.wixsite.com/website": {
+      "campus": "mcmaster",
+      "url": "https://multipolarmarauder.wixsite.com/website"
+    },
+    "mcmaster:https://musicboxcc.com/": {
+      "campus": "mcmaster",
+      "url": "https://musicboxcc.com/"
+    },
+    "mcmaster:https://olasmac.wixsite.com/olasmcmaster": {
+      "campus": "mcmaster",
+      "url": "https://olasmac.wixsite.com/olasmcmaster"
+    },
+    "mcmaster:https://opencircle.mcmaster.ca/": {
+      "campus": "mcmaster",
+      "url": "https://opencircle.mcmaster.ca/"
+    },
+    "mcmaster:https://operationsmile.ca/": {
+      "campus": "mcmaster",
+      "url": "https://operationsmile.ca/"
+    },
+    "mcmaster:https://opioidcrisiscollective.ca/": {
+      "campus": "mcmaster",
+      "url": "https://opioidcrisiscollective.ca/"
+    },
+    "mcmaster:https://politicalscience.mcmaster.ca/": {
+      "campus": "mcmaster",
+      "url": "https://politicalscience.mcmaster.ca/"
+    },
+    "mcmaster:https://religiousstudies.mcmaster.ca/": {
+      "campus": "mcmaster",
+      "url": "https://religiousstudies.mcmaster.ca/"
+    },
+    "mcmaster:https://sarahkvandijken.wixsite.com/mcmaster-nutrition-c": {
+      "campus": "mcmaster",
+      "url": "https://sarahkvandijken.wixsite.com/mcmaster-nutrition-c"
+    },
+    "mcmaster:https://sites.google.com/view/naygn-mcmaster/home": {
+      "campus": "mcmaster",
+      "url": "https://sites.google.com/view/naygn-mcmaster/home"
+    },
+    "mcmaster:https://socialpsychology.mcmaster.ca/": {
+      "campus": "mcmaster",
+      "url": "https://socialpsychology.mcmaster.ca/"
+    },
+    "mcmaster:https://socialsciences.mcmaster.ca/future/environmentandsociety": {
+      "campus": "mcmaster",
+      "url": "https://socialsciences.mcmaster.ca/future/environmentandsociety"
+    },
+    "mcmaster:https://socialwork.mcmaster.ca/": {
+      "campus": "mcmaster",
+      "url": "https://socialwork.mcmaster.ca/"
+    },
+    "mcmaster:https://sociology.mcmaster.ca/": {
+      "campus": "mcmaster",
+      "url": "https://sociology.mcmaster.ca/"
+    },
+    "mcmaster:https://support.cancer.ca/site/TR/RelayForLife/": {
+      "campus": "mcmaster",
+      "url": "https://support.cancer.ca/site/TR/RelayForLife/"
+    },
+    "mcmaster:https://thehopeinitiative.ca/": {
+      "campus": "mcmaster",
+      "url": "https://thehopeinitiative.ca/"
+    },
+    "mcmaster:https://themeducator.org/": {
+      "campus": "mcmaster",
+      "url": "https://themeducator.org/"
+    },
+    "mcmaster:https://thevaultpublication.com/": {
+      "campus": "mcmaster",
+      "url": "https://thevaultpublication.com/"
+    },
+    "mcmaster:https://tidalwaveshamilton.wixsite.com/tidalwaves": {
+      "campus": "mcmaster",
+      "url": "https://tidalwaveshamilton.wixsite.com/tidalwaves"
+    },
+    "mcmaster:https://tjthl5.wixsite.com/tjthlmcmaster": {
+      "campus": "mcmaster",
+      "url": "https://tjthl5.wixsite.com/tjthlmcmaster"
+    },
+    "mcmaster:https://unicefmcmaster.square.site/": {
+      "campus": "mcmaster",
+      "url": "https://unicefmcmaster.square.site/"
+    },
+    "mcmaster:https://watsi.org/company/mcmaster": {
+      "campus": "mcmaster",
+      "url": "https://watsi.org/company/mcmaster"
+    },
+    "mcmaster:https://www.acfontario.ca/chapters/cornerstone-acf": {
+      "campus": "mcmaster",
+      "url": "https://www.acfontario.ca/chapters/cornerstone-acf"
+    },
+    "mcmaster:https://www.acssu.ca/": {
+      "campus": "mcmaster",
+      "url": "https://www.acssu.ca/"
+    },
+    "mcmaster:https://www.alphaeducation.org/": {
+      "campus": "mcmaster",
+      "url": "https://www.alphaeducation.org/"
+    },
+    "mcmaster:https://www.doctorswithoutborders.ca/about-msf/": {
+      "campus": "mcmaster",
+      "url": "https://www.doctorswithoutborders.ca/about-msf/"
+    },
+    "mcmaster:https://www.economics.mcmaster.ca/": {
+      "campus": "mcmaster",
+      "url": "https://www.economics.mcmaster.ca/"
+    },
+    "mcmaster:https://www.goldenkey.org/": {
+      "campus": "mcmaster",
+      "url": "https://www.goldenkey.org/"
+    },
+    "mcmaster:https://www.hamilton.on.swamcanada.ca/": {
+      "campus": "mcmaster",
+      "url": "https://www.hamilton.on.swamcanada.ca/"
+    },
+    "mcmaster:https://www.hanvoice.ca/": {
+      "campus": "mcmaster",
+      "url": "https://www.hanvoice.ca/"
+    },
+    "mcmaster:https://www.jack.org/": {
+      "campus": "mcmaster",
+      "url": "https://www.jack.org/"
+    },
+    "mcmaster:https://www.macmun.org/": {
+      "campus": "mcmaster",
+      "url": "https://www.macmun.org/"
+    },
+    "mcmaster:https://www.mcmastersynbio.ca/": {
+      "campus": "mcmaster",
+      "url": "https://www.mcmastersynbio.ca/"
+    },
+    "mcmaster:https://www.musemcmaster.ca/": {
+      "campus": "mcmaster",
+      "url": "https://www.musemcmaster.ca/"
+    },
+    "mcmaster:https://www.newspringhamilton.ca/mcmaster": {
+      "campus": "mcmaster",
+      "url": "https://www.newspringhamilton.ca/mcmaster"
+    },
+    "mcmaster:https://www.notion.so/McMaster-Students-Cooking-on-a-Budget-63e41b159a3b4da5ab353448756f3324": {
+      "campus": "mcmaster",
+      "url": "https://www.notion.so/McMaster-Students-Cooking-on-a-Budget-63e41b159a3b4da5ab353448756f3324"
+    },
+    "mcmaster:https://www.pencilsforkids.com/": {
+      "campus": "mcmaster",
+      "url": "https://www.pencilsforkids.com/"
+    },
+    "mcmaster:https://www.pennydrops.org/": {
+      "campus": "mcmaster",
+      "url": "https://www.pennydrops.org/"
+    },
+    "mcmaster:https://www.sciencefundamentals.org/hamilton-mcmaster": {
+      "campus": "mcmaster",
+      "url": "https://www.sciencefundamentals.org/hamilton-mcmaster"
+    },
+    "mcmaster:https://www.unitedforliteracy.ca/": {
+      "campus": "mcmaster",
+      "url": "https://www.unitedforliteracy.ca/"
+    },
+    "mcmaster:https://www.unloadcanada.org/": {
+      "campus": "mcmaster",
+      "url": "https://www.unloadcanada.org/"
+    },
+    "waterloo:https://wusa.ca/event/uw-pre-pa-club-x-mcmaster-physician-assistant-program-pathway-night/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/event/uw-pre-pa-club-x-mcmaster-physician-assistant-program-pathway-night/"
+    },
+    "waterloo:https://wusa.ca/events/category/elections/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/category/elections/"
+    },
+    "waterloo:https://wusa.ca/events/tag/elections/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/elections/"
+    },
+    "waterloo:https://wusa.ca/events/tag/governance/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/governance/"
+    },
+    "waterloo:https://wusa.ca/events/tag/board-of-directors/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/board-of-directors/"
+    },
+    "waterloo:https://wusa.ca/event/wlpa-aaja-nachiye/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/event/wlpa-aaja-nachiye/"
+    },
+    "waterloo:https://wusa.ca/events/category/governance/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/category/governance/"
+    },
+    "waterloo:https://wusa.ca/events/list/page/2/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/list/page/2/"
+    },
+    "waterloo:https://wusa.ca/event/fall-chess-lessons/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/event/fall-chess-lessons/"
+    },
+    "waterloo:https://wusa.ca/events/2026-12-18/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/2026-12-18/"
+    },
+    "waterloo:https://wusa.ca/events/2026-11-30/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/2026-11-30/"
+    },
+    "waterloo:https://wusa.ca/events/2026-12-20/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/2026-12-20/"
+    },
+    "waterloo:https://wusa.ca/events/2026-12-16/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/2026-12-16/"
+    },
+    "waterloo:https://wusa.ca/events/2026-12-27/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/2026-12-27/"
+    },
+    "waterloo:https://wusa.ca/events/2026-12-30/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/2026-12-30/"
+    },
+    "waterloo:https://wusa.ca/events/2027-01-03/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/2027-01-03/"
+    },
+    "waterloo:https://wusa.ca/events/2026-12-19/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/2026-12-19/"
+    },
+    "waterloo:https://wusa.ca/events/2026-12-04/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/2026-12-04/"
+    },
+    "waterloo:https://wusa.ca/event/hksa-end-of-term-mahjong-tournament/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/event/hksa-end-of-term-mahjong-tournament/"
+    },
+    "waterloo:https://wusa.ca/events/2026-12-14/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/2026-12-14/"
+    },
+    "waterloo:https://wusa.ca/events/2026-12-26/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/2026-12-26/"
+    },
+    "waterloo:https://wusa.ca/events/2026-12-21/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/2026-12-21/"
+    },
+    "waterloo:https://wusa.ca/events/2026-12-24/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/2026-12-24/"
+    },
+    "waterloo:https://wusa.ca/event/crafts4charity-decoden-event/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/event/crafts4charity-decoden-event/"
+    },
+    "waterloo:https://wusa.ca/events/2026-12-17/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/2026-12-17/"
+    },
+    "waterloo:https://wusa.ca/events/2026-12-25/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/2026-12-25/"
+    },
+    "waterloo:https://wusa.ca/events/2026-12-13/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/2026-12-13/"
+    },
+    "waterloo:https://wusa.ca/event/stock-the-bank/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/event/stock-the-bank/"
+    },
+    "waterloo:https://wusa.ca/events/2026-12-01/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/2026-12-01/"
+    },
+    "waterloo:https://wusa.ca/events/2026-12-05/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/2026-12-05/"
+    },
+    "waterloo:https://wusa.ca/events/2026-12-23/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/2026-12-23/"
+    },
+    "waterloo:https://wusa.ca/events/2026-12-07/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/2026-12-07/"
+    },
+    "waterloo:https://wusa.ca/events/2026-12-09/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/2026-12-09/"
+    },
+    "waterloo:https://wusa.ca/event/uwmsa-where-cultures-meet-an-end-of-term-gala/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/event/uwmsa-where-cultures-meet-an-end-of-term-gala/"
+    },
+    "waterloo:https://wusa.ca/event/esa-x-wasa-christmas-social/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/event/esa-x-wasa-christmas-social/"
+    },
+    "waterloo:https://wusa.ca/events/2026-12-11/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/2026-12-11/"
+    },
+    "waterloo:https://wusa.ca/events/2026-12-29/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/2026-12-29/"
+    },
+    "waterloo:https://wusa.ca/events/2026-12-22/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/2026-12-22/"
+    },
+    "waterloo:https://wusa.ca/events/2027-01-02/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/2027-01-02/"
+    },
+    "waterloo:https://wusa.ca/events/2026-12-02/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/2026-12-02/"
+    },
+    "waterloo:https://wusa.ca/events/2026-12-06/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/2026-12-06/"
+    },
+    "waterloo:https://wusa.ca/event/winter-warm-up-2/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/event/winter-warm-up-2/"
+    },
+    "waterloo:https://wusa.ca/events/month/2026-11/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/month/2026-11/"
+    },
+    "waterloo:https://wusa.ca/events/2026-12-10/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/2026-12-10/"
+    },
+    "waterloo:https://wusa.ca/events/2027-01-01/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/2027-01-01/"
+    },
+    "waterloo:https://wusa.ca/event/school-of-accounting-finance-gradball/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/event/school-of-accounting-finance-gradball/"
+    },
+    "waterloo:https://wusa.ca/events/month/2027-01/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/month/2027-01/"
+    },
+    "waterloo:https://wusa.ca/events/2026-12-08/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/2026-12-08/"
+    },
+    "waterloo:https://wusa.ca/event/holiday-dinner/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/event/holiday-dinner/"
+    },
+    "waterloo:https://wusa.ca/events/2026-12-12/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/2026-12-12/"
+    },
+    "waterloo:https://wusa.ca/events/2026-12-31/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/2026-12-31/"
+    },
+    "waterloo:https://wusa.ca/events/2026-12-03/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/2026-12-03/"
+    },
+    "waterloo:https://wusa.ca/event/glamourgals-retirement-visit/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/event/glamourgals-retirement-visit/"
+    },
+    "waterloo:https://wusa.ca/event/uwp2c-winter-banquet/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/event/uwp2c-winter-banquet/"
+    },
+    "waterloo:https://wusa.ca/events/2026-12-15/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/2026-12-15/"
+    },
+    "waterloo:https://wusa.ca/events/2026-12-28/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/2026-12-28/"
+    },
+    "waterloo:https://wusa.ca/event/last-day-to-run-for-wusa/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/event/last-day-to-run-for-wusa/"
+    },
+    "waterloo:https://wusa.ca/event/trivia-night/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/event/trivia-night/"
+    },
+    "waterloo:https://wusa.ca/event/hedge-financial-services-conference-2027/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/event/hedge-financial-services-conference-2027/"
+    },
+    "waterloo:https://wusa.ca/event/fruit-and-veggie-market-february-24/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/event/fruit-and-veggie-market-february-24/"
+    },
+    "waterloo:https://wusa.ca/event/wusa-elections-2027-imprint-officer-debate/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/event/wusa-elections-2027-imprint-officer-debate/"
+    },
+    "waterloo:https://wusa.ca/event/taco-tuesday/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/event/taco-tuesday/"
+    },
+    "waterloo:https://wusa.ca/event/clubs-societies-fair-2/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/event/clubs-societies-fair-2/"
+    },
+    "waterloo:https://wusa.ca/event/clubs-societies-fair/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/event/clubs-societies-fair/"
+    },
+    "waterloo:https://wusa.ca/events/photo/page/3/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/photo/page/3/"
+    },
+    "waterloo:https://wusa.ca/event/winter-warm-up/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/event/winter-warm-up/"
+    },
+    "waterloo:https://wusa.ca/event/wusa-elections-2027-reddit-ask-me-anything-ama/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/event/wusa-elections-2027-reddit-ask-me-anything-ama/"
+    },
+    "waterloo:https://wusa.ca/event/uw-mock-trial-3rd-black-and-gold-invitations/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/event/uw-mock-trial-3rd-black-and-gold-invitations/"
+    },
+    "waterloo:https://wusa.ca/news/page/2/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/news/page/2/"
+    },
+    "waterloo:https://wusa.ca/news/all-wusa-in-the-news/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/news/all-wusa-in-the-news/"
     }
   },
-  "directory_cursor": 6,
+  "directory_cursor": 12,
   "seen_posts": {}
 }

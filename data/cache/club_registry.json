@@ -3293,5 +3293,1085 @@
     "campus": "york",
     "handle": "cbna.yorku",
     "discovered_from": "https://students.yorku.ca/be-yu/support"
+  },
+  "mcmaster:mac_fomsf": {
+    "campus": "mcmaster",
+    "handle": "mac_fomsf",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmasterscda": {
+    "campus": "mcmaster",
+    "handle": "mcmasterscda",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmasterasa": {
+    "campus": "mcmaster",
+    "handle": "mcmasterasa",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:wuscmcmaster": {
+    "campus": "mcmaster",
+    "handle": "wuscmcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macprepharm": {
+    "campus": "mcmaster",
+    "handle": "macprepharm",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:tothe9smac": {
+    "campus": "mcmaster",
+    "handle": "tothe9smac",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:bhscprocrastinator": {
+    "campus": "mcmaster",
+    "handle": "bhscprocrastinator",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:scinapsemcmaster": {
+    "campus": "mcmaster",
+    "handle": "scinapsemcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:milkbagsforchange": {
+    "campus": "mcmaster",
+    "handle": "milkbagsforchange",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmastermindfulnessclub": {
+    "campus": "mcmaster",
+    "handle": "mcmastermindfulnessclub",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:sickkidsmcmaster": {
+    "campus": "mcmaster",
+    "handle": "sickkidsmcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macveggieclub": {
+    "campus": "mcmaster",
+    "handle": "macveggieclub",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:ssuhn_mcmaster": {
+    "campus": "mcmaster",
+    "handle": "ssuhn_mcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmastermocktrial": {
+    "campus": "mcmaster",
+    "handle": "mcmastermocktrial",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:opencirclemcmaster": {
+    "campus": "mcmaster",
+    "handle": "opencirclemcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmasterihm": {
+    "campus": "mcmaster",
+    "handle": "mcmasterihm",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmasterheas": {
+    "campus": "mcmaster",
+    "handle": "mcmasterheas",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:machopeforhearts": {
+    "campus": "mcmaster",
+    "handle": "machopeforhearts",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:hosamcmaster": {
+    "campus": "mcmaster",
+    "handle": "hosamcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macproducers": {
+    "campus": "mcmaster",
+    "handle": "macproducers",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmaster.mursa": {
+    "campus": "mcmaster",
+    "handle": "mcmaster.mursa",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmasterbrainresearchsociety": {
+    "campus": "mcmaster",
+    "handle": "mcmasterbrainresearchsociety",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:swamhamilton": {
+    "campus": "mcmaster",
+    "handle": "swamhamilton",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macugsurgerysoc": {
+    "campus": "mcmaster",
+    "handle": "macugsurgerysoc",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmastersynbio": {
+    "campus": "mcmaster",
+    "handle": "mcmastersynbio",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:olasmcmaster": {
+    "campus": "mcmaster",
+    "handle": "olasmcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmasterpsa": {
+    "campus": "mcmaster",
+    "handle": "mcmasterpsa",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:students4wishesmac": {
+    "campus": "mcmaster",
+    "handle": "students4wishesmac",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmaster.alz": {
+    "campus": "mcmaster",
+    "handle": "mcmaster.alz",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macimprovteam": {
+    "campus": "mcmaster",
+    "handle": "macimprovteam",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macpopsorchestra": {
+    "campus": "mcmaster",
+    "handle": "macpopsorchestra",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:rarediseasereviewmac": {
+    "campus": "mcmaster",
+    "handle": "rarediseasereviewmac",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:maccrafters": {
+    "campus": "mcmaster",
+    "handle": "maccrafters",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:maccanfar": {
+    "campus": "mcmaster",
+    "handle": "maccanfar",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmasterunspoken": {
+    "campus": "mcmaster",
+    "handle": "mcmasterunspoken",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmasterpolishsociety": {
+    "campus": "mcmaster",
+    "handle": "mcmasterpolishsociety",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:championsofchangemac": {
+    "campus": "mcmaster",
+    "handle": "championsofchangemac",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macmisa": {
+    "campus": "mcmaster",
+    "handle": "macmisa",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:cbna.mcmaster": {
+    "campus": "mcmaster",
+    "handle": "cbna.mcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:indusmcmaster": {
+    "campus": "mcmaster",
+    "handle": "indusmcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macitalianclub": {
+    "campus": "mcmaster",
+    "handle": "macitalianclub",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:livercanada_mac": {
+    "campus": "mcmaster",
+    "handle": "livercanada_mac",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:jack.org.mcmaster": {
+    "campus": "mcmaster",
+    "handle": "jack.org.mcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:musa_hamilton18": {
+    "campus": "mcmaster",
+    "handle": "musa_hamilton18",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macsihi": {
+    "campus": "mcmaster",
+    "handle": "macsihi",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:newspringclubmcmaster": {
+    "campus": "mcmaster",
+    "handle": "newspringclubmcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mac.kcf": {
+    "campus": "mcmaster",
+    "handle": "mac.kcf",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmasterslc": {
+    "campus": "mcmaster",
+    "handle": "mcmasterslc",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmastermesa": {
+    "campus": "mcmaster",
+    "handle": "mcmastermesa",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:multipolar_marauder": {
+    "campus": "mcmaster",
+    "handle": "multipolar_marauder",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:isamcmaster": {
+    "campus": "mcmaster",
+    "handle": "isamcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmaster_debate": {
+    "campus": "mcmaster",
+    "handle": "mcmaster_debate",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:odosmcmaster": {
+    "campus": "mcmaster",
+    "handle": "odosmcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:igemmcmaster": {
+    "campus": "mcmaster",
+    "handle": "igemmcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmasteryfa": {
+    "campus": "mcmaster",
+    "handle": "mcmasteryfa",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmaster_cape": {
+    "campus": "mcmaster",
+    "handle": "mcmaster_cape",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:hillelmcmaster": {
+    "campus": "mcmaster",
+    "handle": "hillelmcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmasternutritionclub": {
+    "campus": "mcmaster",
+    "handle": "mcmasternutritionclub",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:sosmcmaster": {
+    "campus": "mcmaster",
+    "handle": "sosmcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmastertelsa": {
+    "campus": "mcmaster",
+    "handle": "mcmastertelsa",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:copemcmaster": {
+    "campus": "mcmaster",
+    "handle": "copemcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmastergeeks": {
+    "campus": "mcmaster",
+    "handle": "mcmastergeeks",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmasterjapaneseclub": {
+    "campus": "mcmaster",
+    "handle": "mcmasterjapaneseclub",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:musicbox_mcmaster": {
+    "campus": "mcmaster",
+    "handle": "musicbox_mcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:lift.church": {
+    "campus": "mcmaster",
+    "handle": "lift.church",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macgeet": {
+    "campus": "mcmaster",
+    "handle": "macgeet",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:tjthlmcmaster": {
+    "campus": "mcmaster",
+    "handle": "tjthlmcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:bsamcm": {
+    "campus": "mcmaster",
+    "handle": "bsamcm",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macbudgetcooking": {
+    "campus": "mcmaster",
+    "handle": "macbudgetcooking",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macsoupkitchen": {
+    "campus": "mcmaster",
+    "handle": "macsoupkitchen",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macgenetics": {
+    "campus": "mcmaster",
+    "handle": "macgenetics",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmastercancersociety": {
+    "campus": "mcmaster",
+    "handle": "mcmastercancersociety",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmasterkpc": {
+    "campus": "mcmaster",
+    "handle": "mcmasterkpc",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:naygn_mcmaster": {
+    "campus": "mcmaster",
+    "handle": "naygn_mcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mmhs.mac": {
+    "campus": "mcmaster",
+    "handle": "mmhs.mac",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:unitedforliteracy": {
+    "campus": "mcmaster",
+    "handle": "unitedforliteracy",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:gmma.mcmaster": {
+    "campus": "mcmaster",
+    "handle": "gmma.mcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmaster.sws": {
+    "campus": "mcmaster",
+    "handle": "mcmaster.sws",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:asa.mcmaster": {
+    "campus": "mcmaster",
+    "handle": "asa.mcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmaster35mil": {
+    "campus": "mcmaster",
+    "handle": "mcmaster35mil",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macf1club": {
+    "campus": "mcmaster",
+    "handle": "macf1club",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mpa_mcmasteru": {
+    "campus": "mcmaster",
+    "handle": "mpa_mcmasteru",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:absolutepitches": {
+    "campus": "mcmaster",
+    "handle": "absolutepitches",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:visionbeyondbarriers": {
+    "campus": "mcmaster",
+    "handle": "visionbeyondbarriers",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:maconeact": {
+    "campus": "mcmaster",
+    "handle": "maconeact",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmaster_hope": {
+    "campus": "mcmaster",
+    "handle": "mcmaster_hope",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmasternsa": {
+    "campus": "mcmaster",
+    "handle": "mcmasternsa",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:unload.mcmaster": {
+    "campus": "mcmaster",
+    "handle": "unload.mcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:akcseatmcmaster": {
+    "campus": "mcmaster",
+    "handle": "akcseatmcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmastermais": {
+    "campus": "mcmaster",
+    "handle": "mcmastermais",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macswsc": {
+    "campus": "mcmaster",
+    "handle": "macswsc",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmaster.occ": {
+    "campus": "mcmaster",
+    "handle": "mcmaster.occ",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmastermoot": {
+    "campus": "mcmaster",
+    "handle": "mcmastermoot",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:scifunmcmaster": {
+    "campus": "mcmaster",
+    "handle": "scifunmcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macoutofprovince": {
+    "campus": "mcmaster",
+    "handle": "macoutofprovince",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:blackspace.mcmaster": {
+    "campus": "mcmaster",
+    "handle": "blackspace.mcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:p4k_mac": {
+    "campus": "mcmaster",
+    "handle": "p4k_mac",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mssunhcr_": {
+    "campus": "mcmaster",
+    "handle": "mssunhcr_",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:hamilton.ccf": {
+    "campus": "mcmaster",
+    "handle": "hamilton.ccf",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmasterhsa": {
+    "campus": "mcmaster",
+    "handle": "mcmasterhsa",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmasterssa": {
+    "campus": "mcmaster",
+    "handle": "mcmasterssa",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmastereasa": {
+    "campus": "mcmaster",
+    "handle": "mcmastereasa",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:hanvoicemcmaster": {
+    "campus": "mcmaster",
+    "handle": "hanvoicemcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmastertsa": {
+    "campus": "mcmaster",
+    "handle": "mcmastertsa",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macgoldenz": {
+    "campus": "mcmaster",
+    "handle": "macgoldenz",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mactriviaclub": {
+    "campus": "mcmaster",
+    "handle": "mactriviaclub",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:rise.mcmaster": {
+    "campus": "mcmaster",
+    "handle": "rise.mcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:qtcc_mac": {
+    "campus": "mcmaster",
+    "handle": "qtcc_mac",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:artistsatmac": {
+    "campus": "mcmaster",
+    "handle": "artistsatmac",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmasr_": {
+    "campus": "mcmaster",
+    "handle": "mcmasr_",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:sochmcmaster": {
+    "campus": "mcmaster",
+    "handle": "sochmcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:acssu": {
+    "campus": "mcmaster",
+    "handle": "acssu",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macbhangra": {
+    "campus": "mcmaster",
+    "handle": "macbhangra",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmasterlssa": {
+    "campus": "mcmaster",
+    "handle": "mcmasterlssa",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:consnpmcmaster": {
+    "campus": "mcmaster",
+    "handle": "consnpmcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macwistem": {
+    "campus": "mcmaster",
+    "handle": "macwistem",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:pcwsmcmaster": {
+    "campus": "mcmaster",
+    "handle": "pcwsmcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macbreak_": {
+    "campus": "mcmaster",
+    "handle": "macbreak_",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:maccroatianclub": {
+    "campus": "mcmaster",
+    "handle": "maccroatianclub",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmasterecon": {
+    "campus": "mcmaster",
+    "handle": "mcmasterecon",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mac_shieldinitiative": {
+    "campus": "mcmaster",
+    "handle": "mac_shieldinitiative",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:savy_at_mac": {
+    "campus": "mcmaster",
+    "handle": "savy_at_mac",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:islamicreliefmcmaster": {
+    "campus": "mcmaster",
+    "handle": "islamicreliefmcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macmodelun": {
+    "campus": "mcmaster",
+    "handle": "macmodelun",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macwomenprelawsociety": {
+    "campus": "mcmaster",
+    "handle": "macwomenprelawsociety",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmasteracappella": {
+    "campus": "mcmaster",
+    "handle": "mcmasteracappella",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmastercsa": {
+    "campus": "mcmaster",
+    "handle": "mcmastercsa",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:bycmcmaster": {
+    "campus": "mcmaster",
+    "handle": "bycmcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmasterfilm": {
+    "campus": "mcmaster",
+    "handle": "mcmasterfilm",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macsociology": {
+    "campus": "mcmaster",
+    "handle": "macsociology",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macgdc": {
+    "campus": "mcmaster",
+    "handle": "macgdc",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macmsa": {
+    "campus": "mcmaster",
+    "handle": "macmsa",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmastergmb": {
+    "campus": "mcmaster",
+    "handle": "mcmastergmb",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macplanetary": {
+    "campus": "mcmaster",
+    "handle": "macplanetary",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mac.seessa": {
+    "campus": "mcmaster",
+    "handle": "mac.seessa",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmasteriis": {
+    "campus": "mcmaster",
+    "handle": "mcmasteriis",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:sabcr.mcmaster": {
+    "campus": "mcmaster",
+    "handle": "sabcr.mcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:maciwisci": {
+    "campus": "mcmaster",
+    "handle": "maciwisci",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:kc_mcmaster": {
+    "campus": "mcmaster",
+    "handle": "kc_mcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:geriactive.outreach": {
+    "campus": "mcmaster",
+    "handle": "geriactive.outreach",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmaster.medlife": {
+    "campus": "mcmaster",
+    "handle": "mcmaster.medlife",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macprocrastiknitters": {
+    "campus": "mcmaster",
+    "handle": "macprocrastiknitters",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:laplume.mac": {
+    "campus": "mcmaster",
+    "handle": "laplume.mac",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmasterbestbuds": {
+    "campus": "mcmaster",
+    "handle": "mcmasterbestbuds",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macthespians": {
+    "campus": "mcmaster",
+    "handle": "macthespians",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:aimedmcmaster": {
+    "campus": "mcmaster",
+    "handle": "aimedmcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macmda": {
+    "campus": "mcmaster",
+    "handle": "macmda",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmasterastronomyclub": {
+    "campus": "mcmaster",
+    "handle": "mcmasterastronomyclub",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmasterbsa": {
+    "campus": "mcmaster",
+    "handle": "mcmasterbsa",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macafricans": {
+    "campus": "mcmaster",
+    "handle": "macafricans",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmastermia": {
+    "campus": "mcmaster",
+    "handle": "mcmastermia",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macchristianlitclub": {
+    "campus": "mcmaster",
+    "handle": "macchristianlitclub",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmastermusical": {
+    "campus": "mcmaster",
+    "handle": "mcmastermusical",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmasteralpha": {
+    "campus": "mcmaster",
+    "handle": "mcmasteralpha",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:tidalwaveshamilton": {
+    "campus": "mcmaster",
+    "handle": "tidalwaveshamilton",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macwater_": {
+    "campus": "mcmaster",
+    "handle": "macwater_",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmasterprelawsociety": {
+    "campus": "mcmaster",
+    "handle": "mcmasterprelawsociety",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmastersocsci": {
+    "campus": "mcmaster",
+    "handle": "mcmastersocsci",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:period.mcmaster": {
+    "campus": "mcmaster",
+    "handle": "period.mcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:compassionthroughmusic": {
+    "campus": "mcmaster",
+    "handle": "compassionthroughmusic",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:bigspoonlilspoon.mac": {
+    "campus": "mcmaster",
+    "handle": "bigspoonlilspoon.mac",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmasterarts": {
+    "campus": "mcmaster",
+    "handle": "mcmasterarts",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:_macaws": {
+    "campus": "mcmaster",
+    "handle": "_macaws",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmastersisa": {
+    "campus": "mcmaster",
+    "handle": "mcmastersisa",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:unicefmcmaster": {
+    "campus": "mcmaster",
+    "handle": "unicefmcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmastervsa": {
+    "campus": "mcmaster",
+    "handle": "mcmastervsa",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmastergiftoflife": {
+    "campus": "mcmaster",
+    "handle": "mcmastergiftoflife",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mac.womenshealth": {
+    "campus": "mcmaster",
+    "handle": "mac.womenshealth",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:kikmcmaster": {
+    "campus": "mcmaster",
+    "handle": "kikmcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmastermednyou": {
+    "campus": "mcmaster",
+    "handle": "mcmastermednyou",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macrelay": {
+    "campus": "mcmaster",
+    "handle": "macrelay",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmasterfmsa": {
+    "campus": "mcmaster",
+    "handle": "mcmasterfmsa",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:ea_mcmaster": {
+    "campus": "mcmaster",
+    "handle": "ea_mcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macgermanclub": {
+    "campus": "mcmaster",
+    "handle": "macgermanclub",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:_mcmastersana": {
+    "campus": "mcmaster",
+    "handle": "_mcmastersana",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mac.cares": {
+    "campus": "mcmaster",
+    "handle": "mac.cares",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:psynapse.mcmaster": {
+    "campus": "mcmaster",
+    "handle": "psynapse.mcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:som.mcmaster": {
+    "campus": "mcmaster",
+    "handle": "som.mcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:bapmac_": {
+    "campus": "mcmaster",
+    "handle": "bapmac_",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macsportscommunity": {
+    "campus": "mcmaster",
+    "handle": "macsportscommunity",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macmalsa": {
+    "campus": "mcmaster",
+    "handle": "macmalsa",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:msba.mcmaster": {
+    "campus": "mcmaster",
+    "handle": "msba.mcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:themusemcmaster": {
+    "campus": "mcmaster",
+    "handle": "themusemcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:thevaultpublication": {
+    "campus": "mcmaster",
+    "handle": "thevaultpublication",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mac.sla": {
+    "campus": "mcmaster",
+    "handle": "mac.sla",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:tellura.mcmaster": {
+    "campus": "mcmaster",
+    "handle": "tellura.mcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:opsmilemcmaster": {
+    "campus": "mcmaster",
+    "handle": "opsmilemcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macpreoptom": {
+    "campus": "mcmaster",
+    "handle": "macpreoptom",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:zerowastemcmaster": {
+    "campus": "mcmaster",
+    "handle": "zerowastemcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmastersformulaforourfuture": {
+    "campus": "mcmaster",
+    "handle": "mcmastersformulaforourfuture",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmaster.hassa": {
+    "campus": "mcmaster",
+    "handle": "mcmaster.hassa",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mac_scars": {
+    "campus": "mcmaster",
+    "handle": "mac_scars",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:tcfmcmaster": {
+    "campus": "mcmaster",
+    "handle": "tcfmcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macswiftsociety": {
+    "campus": "mcmaster",
+    "handle": "macswiftsociety",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:cornerstoneacf": {
+    "campus": "mcmaster",
+    "handle": "cornerstoneacf",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmaster_gsa": {
+    "campus": "mcmaster",
+    "handle": "mcmaster_gsa",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmasterh4h": {
+    "campus": "mcmaster",
+    "handle": "mcmasterh4h",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macivcf": {
+    "campus": "mcmaster",
+    "handle": "macivcf",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:hercampusmacu": {
+    "campus": "mcmaster",
+    "handle": "hercampusmacu",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmasterasianfocus": {
+    "campus": "mcmaster",
+    "handle": "mcmasterasianfocus",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmastermim": {
+    "campus": "mcmaster",
+    "handle": "mcmastermim",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:amsamcmaster": {
+    "campus": "mcmaster",
+    "handle": "amsamcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macpublichealth": {
+    "campus": "mcmaster",
+    "handle": "macpublichealth",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmasterboardgamesociety": {
+    "campus": "mcmaster",
+    "handle": "mcmasterboardgamesociety",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macspeakers": {
+    "campus": "mcmaster",
+    "handle": "macspeakers",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmaster_guitar": {
+    "campus": "mcmaster",
+    "handle": "mcmaster_guitar",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macstemcell": {
+    "campus": "mcmaster",
+    "handle": "macstemcell",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:mcmasterredcross": {
+    "campus": "mcmaster",
+    "handle": "mcmasterredcross",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macpdc": {
+    "campus": "mcmaster",
+    "handle": "macpdc",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:thempssa": {
+    "campus": "mcmaster",
+    "handle": "thempssa",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:pd.mcmaster": {
+    "campus": "mcmaster",
+    "handle": "pd.mcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:acemcmaster": {
+    "campus": "mcmaster",
+    "handle": "acemcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:glamourgalsmcmaster": {
+    "campus": "mcmaster",
+    "handle": "glamourgalsmcmaster",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:macextralife": {
+    "campus": "mcmaster",
+    "handle": "macextralife",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:healthcare4her_mac": {
+    "campus": "mcmaster",
+    "handle": "healthcare4her_mac",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "mcmaster:the_meducator": {
+    "campus": "mcmaster",
+    "handle": "the_meducator",
+    "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
   }
 }

@@ -30,5 +30,21 @@
       "campus": "waterloo",
       "all_day": false
     }
+  },
+  "waterloo:https://wusa.ca/event/taco-tuesday/:2027-01-26 17:30:00-05:00": {
+    "source": "club_discovery",
+    "title": "Taco ‘Bout Your Candidates",
+    "text": "<p>Let’s Taco ’Bout Your Candidates! Free tacos, and you’ll finally know who’s</p>\\n",
+    "url": "https://wusa.ca/event/taco-tuesday/",
+    "start": "2027-01-26T17:30:00-05:00",
+    "end": "2027-01-26T20:30:00-05:00",
+    "location": "SLC Great Hall",
+    "posted_at": null,
+    "organizer": "",
+    "image": "",
+    "extra": {
+      "campus": "waterloo",
+      "all_day": false
+    }
   }
 }
