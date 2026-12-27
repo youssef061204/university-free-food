@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T00:52:09.503843-05:00",
+ "generated_at": "2026-12-27T00:58:43.194626-05:00",
  "timezone": "America/Toronto",
  "counts": {
   "free_food": 8,
@@ -160,8 +160,7 @@
    "error": "",
    "skipped": "",
    "notes": [
-    "Instagram automatic profile access restricted by robots.txt; public club websites continue",
-    "875 accounts in 21 campuses; 0 profiles and 18 public pages checked"
+    "checked Dec 27 00:52; next check after 3h"
    ]
   }
  ],
