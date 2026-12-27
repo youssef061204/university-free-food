@@ -44,4 +44,6 @@ jobs:
           git add public/data/events.json public/data/club-accounts.json data/cache
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           git commit -m "data: refresh listings $(date -u +%Y-%m-%dT%H:%MZ)"
+          # Another run may have pushed newer data since this one started; keep this run's copy.
+          git pull --rebase -X theirs origin main
           git push
