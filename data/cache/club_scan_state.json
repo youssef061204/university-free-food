@@ -127,51 +127,63 @@
     },
     "mcmaster:https://macwelcomeweek.ca/events/": {
       "campus": "mcmaster",
-      "url": "https://macwelcomeweek.ca/events/"
+      "url": "https://macwelcomeweek.ca/events/",
+      "checked": "2026-12-27T08:36:00.886418-05:00"
     },
     "tmu:https://yourtmsu.ca/events": {
       "campus": "tmu",
-      "url": "https://yourtmsu.ca/events"
+      "url": "https://yourtmsu.ca/events",
+      "checked": "2026-12-27T08:36:00.886418-05:00"
     },
     "tmu:https://exploretmu.torontomu.ca/event/320942": {
       "campus": "tmu",
-      "url": "https://exploretmu.torontomu.ca/event/320942"
+      "url": "https://exploretmu.torontomu.ca/event/320942",
+      "checked": "2026-12-27T08:36:00.886418-05:00"
     },
     "tmu:https://exploretmu.torontomu.ca/event/329868": {
       "campus": "tmu",
-      "url": "https://exploretmu.torontomu.ca/event/329868"
+      "url": "https://exploretmu.torontomu.ca/event/329868",
+      "checked": "2026-12-27T08:36:00.886418-05:00"
     },
     "tmu:https://exploretmu.torontomu.ca/event/339027": {
       "campus": "tmu",
-      "url": "https://exploretmu.torontomu.ca/event/339027"
+      "url": "https://exploretmu.torontomu.ca/event/339027",
+      "checked": "2026-12-27T08:36:00.886418-05:00"
     },
     "tmu:https://exploretmu.torontomu.ca/event/339442": {
       "campus": "tmu",
-      "url": "https://exploretmu.torontomu.ca/event/339442"
+      "url": "https://exploretmu.torontomu.ca/event/339442",
+      "checked": "2026-12-27T08:36:00.886418-05:00"
     },
     "tmu:https://exploretmu.torontomu.ca/events": {
       "campus": "tmu",
-      "url": "https://exploretmu.torontomu.ca/events"
+      "url": "https://exploretmu.torontomu.ca/events",
+      "checked": "2026-12-27T08:36:00.886418-05:00"
     },
     "tmu:https://exploretmu.torontomu.ca/news/14222": {
       "campus": "tmu",
-      "url": "https://exploretmu.torontomu.ca/news/14222"
+      "url": "https://exploretmu.torontomu.ca/news/14222",
+      "checked": "2026-12-27T08:36:00.886418-05:00"
     },
     "tmu:https://exploretmu.torontomu.ca/news/14318": {
       "campus": "tmu",
-      "url": "https://exploretmu.torontomu.ca/news/14318"
+      "url": "https://exploretmu.torontomu.ca/news/14318",
+      "checked": "2026-12-27T08:36:00.886418-05:00"
     },
     "tmu:https://exploretmu.torontomu.ca/news/14908": {
       "campus": "tmu",
-      "url": "https://exploretmu.torontomu.ca/news/14908"
+      "url": "https://exploretmu.torontomu.ca/news/14908",
+      "checked": "2026-12-27T08:36:00.886418-05:00"
     },
     "tmu:https://exploretmu.torontomu.ca/organization/athletics": {
       "campus": "tmu",
-      "url": "https://exploretmu.torontomu.ca/organization/athletics"
+      "url": "https://exploretmu.torontomu.ca/organization/athletics",
+      "checked": "2026-12-27T08:36:00.886418-05:00"
     },
     "tmu:https://exploretmu.torontomu.ca/organization/iss": {
       "campus": "tmu",
-      "url": "https://exploretmu.torontomu.ca/organization/iss"
+      "url": "https://exploretmu.torontomu.ca/organization/iss",
+      "checked": "2026-12-27T08:36:00.886418-05:00"
     },
     "tmu:https://exploretmu.torontomu.ca/organization/tedxtorontometu": {
       "campus": "tmu",
@@ -988,8 +1000,12 @@
     "waterloo:https://wusa.ca/news/all-wusa-in-the-news/": {
       "campus": "waterloo",
       "url": "https://wusa.ca/news/all-wusa-in-the-news/"
+    },
+    "western:https://westernu.campuslabs.ca/engage/organizations": {
+      "campus": "western",
+      "url": "https://westernu.campuslabs.ca/engage/organizations"
     }
   },
-  "directory_cursor": 12,
+  "directory_cursor": 18,
   "seen_posts": {}
 }

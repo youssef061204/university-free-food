@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-27T00:52:23.913305-05:00",
+  "generated_at": "2026-12-27T08:36:00.886418-05:00",
   "instagram_public_access": false,
   "profiles_checked_this_run": 0,
-  "public_pages_checked_this_run": 18,
+  "public_pages_checked_this_run": 16,
   "counts": {
     "queens": 33,
     "waterloo": 4,
     "mcmaster": 241,
-    "tmu": 2,
+    "tmu": 3,
     "ottawa": 341,
     "utoronto": 1,
     "western": 2,
@@ -4288,6 +4288,11 @@
       "campus": "queens",
       "handle": "solace_acf",
       "discovered_from": "https://www.queensu.ca/faith-and-spiritual-life/community/faith-based-student-clubs"
+    },
+    {
+      "campus": "tmu",
+      "handle": "evelya.co",
+      "discovered_from": "https://yourtmsu.ca/events"
     },
     {
       "campus": "tmu",

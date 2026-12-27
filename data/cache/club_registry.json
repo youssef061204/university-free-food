@@ -4373,5 +4373,10 @@
     "campus": "mcmaster",
     "handle": "the_meducator",
     "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+  },
+  "tmu:evelya.co": {
+    "campus": "tmu",
+    "handle": "evelya.co",
+    "discovered_from": "https://yourtmsu.ca/events"
   }
 }

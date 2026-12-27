@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T00:58:43.194626-05:00",
+ "generated_at": "2026-12-27T08:35:46.095452-05:00",
  "timezone": "America/Toronto",
  "counts": {
   "free_food": 8,
@@ -160,7 +160,10 @@
    "error": "",
    "skipped": "",
    "notes": [
-    "checked Dec 27 00:52; next check after 3h"
+    "Instagram automatic profile access restricted by robots.txt; public club websites continue",
+    "876 accounts in 21 campuses; 0 profiles and 16 public pages checked",
+    "utoronto: HTTPError",
+    "york: directory restricted"
    ]
   }
  ],
