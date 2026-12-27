@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27T08:36:00.886418-05:00",
+  "generated_at": "2026-12-27T14:52:40.655422-05:00",
   "instagram_public_access": false,
   "profiles_checked_this_run": 0,
-  "public_pages_checked_this_run": 16,
+  "public_pages_checked_this_run": 14,
   "counts": {
     "queens": 33,
     "waterloo": 4,
@@ -10,7 +10,7 @@
     "tmu": 3,
     "ottawa": 341,
     "utoronto": 1,
-    "western": 2,
+    "western": 3,
     "laurier": 222,
     "york": 12,
     "guelph": 4,
@@ -4343,6 +4343,11 @@
       "campus": "western",
       "handle": "westernusc",
       "discovered_from": "https://club-spotlight.ca/"
+    },
+    {
+      "campus": "western",
+      "handle": "westernusc_events",
+      "discovered_from": "https://westernusc.ca/events/"
     },
     {
       "campus": "windsor",

@@ -187,51 +187,63 @@
     },
     "tmu:https://exploretmu.torontomu.ca/organization/tedxtorontometu": {
       "campus": "tmu",
-      "url": "https://exploretmu.torontomu.ca/organization/tedxtorontometu"
+      "url": "https://exploretmu.torontomu.ca/organization/tedxtorontometu",
+      "checked": "2026-12-27T14:52:40.655422-05:00"
     },
     "tmu:https://exploretmu.torontomu.ca/organization/tmustudentlife": {
       "campus": "tmu",
-      "url": "https://exploretmu.torontomu.ca/organization/tmustudentlife"
+      "url": "https://exploretmu.torontomu.ca/organization/tmustudentlife",
+      "checked": "2026-12-27T14:52:40.655422-05:00"
     },
     "tmu:https://exploretmu.torontomu.ca/organization/trimentoring": {
       "campus": "tmu",
-      "url": "https://exploretmu.torontomu.ca/organization/trimentoring"
+      "url": "https://exploretmu.torontomu.ca/organization/trimentoring",
+      "checked": "2026-12-27T14:52:40.655422-05:00"
     },
     "tmu:https://exploretmu.torontomu.ca/organization/trssociety": {
       "campus": "tmu",
-      "url": "https://exploretmu.torontomu.ca/organization/trssociety"
+      "url": "https://exploretmu.torontomu.ca/organization/trssociety",
+      "checked": "2026-12-27T14:52:40.655422-05:00"
     },
     "ottawa:https://www.seuo-uosu.com/news": {
       "campus": "ottawa",
-      "url": "https://www.seuo-uosu.com/news"
+      "url": "https://www.seuo-uosu.com/news",
+      "checked": "2026-12-27T14:52:40.655422-05:00"
     },
     "utoronto:https://www.utsu.ca/events/": {
       "campus": "utoronto",
-      "url": "https://www.utsu.ca/events/"
+      "url": "https://www.utsu.ca/events/",
+      "checked": "2026-12-27T14:52:40.655422-05:00"
     },
     "western:https://westernusc.ca/clubs/club-resources/": {
       "campus": "western",
-      "url": "https://westernusc.ca/clubs/club-resources/"
+      "url": "https://westernusc.ca/clubs/club-resources/",
+      "checked": "2026-12-27T14:52:40.655422-05:00"
     },
     "western:https://westernusc.ca/clubs/contact": {
       "campus": "western",
-      "url": "https://westernusc.ca/clubs/contact"
+      "url": "https://westernusc.ca/clubs/contact",
+      "checked": "2026-12-27T14:52:40.655422-05:00"
     },
     "western:https://westernusc.ca/clubs/events/": {
       "campus": "western",
-      "url": "https://westernusc.ca/clubs/events/"
+      "url": "https://westernusc.ca/clubs/events/",
+      "checked": "2026-12-27T14:52:40.655422-05:00"
     },
     "western:https://westernusc.ca/clubs/join-a-club/": {
       "campus": "western",
-      "url": "https://westernusc.ca/clubs/join-a-club/"
+      "url": "https://westernusc.ca/clubs/join-a-club/",
+      "checked": "2026-12-27T14:52:40.655422-05:00"
     },
     "western:https://westernusc.ca/events/": {
       "campus": "western",
-      "url": "https://westernusc.ca/events/"
+      "url": "https://westernusc.ca/events/",
+      "checked": "2026-12-27T14:52:40.655422-05:00"
     },
     "western:https://westernusc.ca/events/our-venues/": {
       "campus": "western",
-      "url": "https://westernusc.ca/events/our-venues/"
+      "url": "https://westernusc.ca/events/our-venues/",
+      "checked": "2026-12-27T14:52:40.655422-05:00"
     },
     "laurier:https://www.yourstudentsunion.ca/news": {
       "campus": "laurier",
@@ -1004,8 +1016,32 @@
     "western:https://westernu.campuslabs.ca/engage/organizations": {
       "campus": "western",
       "url": "https://westernu.campuslabs.ca/engage/organizations"
+    },
+    "carleton:https://carleton.ca/privacy/privacy-notices/website-privacy-notice/": {
+      "campus": "carleton",
+      "url": "https://carleton.ca/privacy/privacy-notices/website-privacy-notice/"
+    },
+    "carleton:https://www.cusaclubs.ca/": {
+      "campus": "carleton",
+      "url": "https://www.cusaclubs.ca/"
+    },
+    "ottawa:https://www.seuo-uosu.com/news/cusa-and-uosu-deliver-letters-to-mayors-sutcliffes-office-on-lrt-service-changes": {
+      "campus": "ottawa",
+      "url": "https://www.seuo-uosu.com/news/cusa-and-uosu-deliver-letters-to-mayors-sutcliffes-office-on-lrt-service-changes"
+    },
+    "ottawa:https://www.seuo-uosu.com/news/new-student-rights-centre-portal": {
+      "campus": "ottawa",
+      "url": "https://www.seuo-uosu.com/news/new-student-rights-centre-portal"
+    },
+    "ottawa:https://www.seuo-uosu.com/news/uosu-international-house-publishes-international-student-handbook": {
+      "campus": "ottawa",
+      "url": "https://www.seuo-uosu.com/news/uosu-international-house-publishes-international-student-handbook"
+    },
+    "ottawa:https://www.seuo-uosu.com/news/an-open-letter-to-oc-transpo-ottawa-city-council-opposition-to-u-pass-fare-increases": {
+      "campus": "ottawa",
+      "url": "https://www.seuo-uosu.com/news/an-open-letter-to-oc-transpo-ottawa-city-council-opposition-to-u-pass-fare-increases"
     }
   },
-  "directory_cursor": 18,
+  "directory_cursor": 24,
   "seen_posts": {}
 }

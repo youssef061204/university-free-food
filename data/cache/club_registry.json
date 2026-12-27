@@ -4378,5 +4378,10 @@
     "campus": "tmu",
     "handle": "evelya.co",
     "discovered_from": "https://yourtmsu.ca/events"
+  },
+  "western:westernusc_events": {
+    "campus": "western",
+    "handle": "westernusc_events",
+    "discovered_from": "https://westernusc.ca/events/"
   }
 }
