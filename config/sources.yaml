@@ -98,6 +98,7 @@ sources:
   - id: google
     label: Google
     type: google_cse
+    # Legacy API; keep optional until retirement.
     date_restrict: w1
     queries:
       - '"free pizza" Queen''s University Kingston'
@@ -109,3 +110,57 @@ sources:
     label: Hand-checked deals
     type: deals
     file: config/deals.yaml
+  - id: ontario_deals
+    label: Ontario university food resources
+    type: deals
+    file: config/ontario_deals.yaml
+  - id: waterloo_events
+    label: Waterloo WUSA events
+    type: tribe_events
+    campus: waterloo
+    urls: [https://wusa.ca]
+  - id: ottawa_events
+    label: uOttawa events
+    type: webpage
+    campus: ottawa
+    urls: [https://www.uottawa.ca/campus-life/events-all]
+
+  # Accounts linked from official student union or university pages.
+  - id: instagram_waterloo
+    label: Waterloo club Instagram
+    type: instagram
+    campus: waterloo
+    every_hours: 12
+    posts_per_account: 8
+    handles: [wusaclubs, yourwusa, uwaterloopremed]
+  - id: instagram_mcmaster
+    label: McMaster club Instagram
+    type: instagram
+    campus: mcmaster
+    every_hours: 12
+    posts_per_account: 8
+    handles: [msu_mcmaster, msu_fcc, msuclubs, msu_maroons, msu_spark]
+  - id: instagram_tmu
+    label: TMU dining Instagram
+    type: instagram
+    campus: tmu
+    every_hours: 12
+    posts_per_account: 8
+    handles: [tmueats]
+  - id: instagram_guelph
+    label: Guelph food support Instagram
+    type: instagram
+    campus: guelph
+    every_hours: 12
+    posts_per_account: 8
+    handles: [csafoodbank, mealcare_guelph]
+
+  - id: club_discovery
+    label: Ontario club directory and public posts
+    type: club_discovery
+    every_hours: 3
+    directories_per_run: 6
+    club_pages_per_run: 12
+    profiles_per_run: 12
+    posts_per_profile: 5
+    render_campuses: [waterloo, mcmaster, tmu, ottawa, brock]

@@ -1,0 +1,423 @@
+{
+  "public_pages": {
+    "waterloo:https://wusa.ca/clubs/clubs-and-societies-days-registration/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/clubs/clubs-and-societies-days-registration/",
+      "checked": "2026-12-25T02:07:11.654746-05:00"
+    },
+    "waterloo:https://wusa.ca/clubs/volunteer-awards/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/clubs/volunteer-awards/",
+      "checked": "2026-12-25T02:07:11.654746-05:00"
+    },
+    "waterloo:https://wusa.ca/event/campus-life-fair/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/event/campus-life-fair/",
+      "checked": "2026-12-25T02:07:11.654746-05:00"
+    },
+    "waterloo:https://wusa.ca/event/change-engine-live-competition-night/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/event/change-engine-live-competition-night/",
+      "checked": "2026-12-21T00:44:46.632211-05:00"
+    },
+    "waterloo:https://wusa.ca/event/clay-and-create/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/event/clay-and-create/",
+      "checked": "2026-12-25T02:07:11.654746-05:00"
+    },
+    "waterloo:https://wusa.ca/event/first-day-bites/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/event/first-day-bites/",
+      "checked": "2026-12-25T02:07:11.654746-05:00"
+    },
+    "waterloo:https://wusa.ca/event/phrosh-week-2027/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/event/phrosh-week-2027/",
+      "checked": "2026-12-25T02:07:11.654746-05:00"
+    },
+    "waterloo:https://wusa.ca/event/savio-joseph/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/event/savio-joseph/",
+      "checked": "2026-12-25T02:07:11.654746-05:00"
+    },
+    "waterloo:https://wusa.ca/event/silent-disco/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/event/silent-disco/",
+      "checked": "2026-12-25T02:07:11.654746-05:00"
+    },
+    "waterloo:https://wusa.ca/event/skating-with-the-stars/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/event/skating-with-the-stars/",
+      "checked": "2026-12-25T02:07:11.654746-05:00"
+    },
+    "waterloo:https://wusa.ca/event/uw-chess-2027-canadian-university-chess-championship/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/event/uw-chess-2027-canadian-university-chess-championship/",
+      "checked": "2026-12-25T02:07:11.654746-05:00"
+    },
+    "waterloo:https://wusa.ca/event/volunteer-awards/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/event/volunteer-awards/",
+      "checked": "2026-12-25T02:07:11.654746-05:00"
+    },
+    "waterloo:https://wusa.ca/event/waterloo-mock-trial-club-lady-rev-classic-invitational/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/event/waterloo-mock-trial-club-lady-rev-classic-invitational/",
+      "checked": "2026-12-25T02:07:11.654746-05:00"
+    },
+    "waterloo:https://wusa.ca/event/wusa-elections-nominations-open/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/event/wusa-elections-nominations-open/"
+    },
+    "waterloo:https://wusa.ca/events/list/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/list/"
+    },
+    "waterloo:https://wusa.ca/events/month/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/month/"
+    },
+    "waterloo:https://wusa.ca/events/photo/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/photo/"
+    },
+    "waterloo:https://wusa.ca/events/photo/page/2/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/photo/page/2/"
+    },
+    "waterloo:https://wusa.ca/events/today/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/today/"
+    },
+    "waterloo:https://wusa.ca/news/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/news/"
+    },
+    "mcmaster:https://msumcmaster.ca/clubs/bridges/": {
+      "campus": "mcmaster",
+      "url": "https://msumcmaster.ca/clubs/bridges/"
+    },
+    "mcmaster:https://msumcmaster.ca/clubs/clubs-advisory-council-2/": {
+      "campus": "mcmaster",
+      "url": "https://msumcmaster.ca/clubs/clubs-advisory-council-2/"
+    },
+    "mcmaster:https://msumcmaster.ca/clubs/events-calendar/": {
+      "campus": "mcmaster",
+      "url": "https://msumcmaster.ca/clubs/events-calendar/"
+    },
+    "mcmaster:https://msumcmaster.ca/clubs/merchandise/": {
+      "campus": "mcmaster",
+      "url": "https://msumcmaster.ca/clubs/merchandise/"
+    },
+    "mcmaster:https://msumcmaster.ca/clubs/resources/": {
+      "campus": "mcmaster",
+      "url": "https://msumcmaster.ca/clubs/resources/"
+    },
+    "mcmaster:https://macwelcomeweek.ca/events/": {
+      "campus": "mcmaster",
+      "url": "https://macwelcomeweek.ca/events/"
+    },
+    "tmu:https://yourtmsu.ca/events": {
+      "campus": "tmu",
+      "url": "https://yourtmsu.ca/events"
+    },
+    "tmu:https://exploretmu.torontomu.ca/event/320942": {
+      "campus": "tmu",
+      "url": "https://exploretmu.torontomu.ca/event/320942"
+    },
+    "tmu:https://exploretmu.torontomu.ca/event/329868": {
+      "campus": "tmu",
+      "url": "https://exploretmu.torontomu.ca/event/329868"
+    },
+    "tmu:https://exploretmu.torontomu.ca/event/339027": {
+      "campus": "tmu",
+      "url": "https://exploretmu.torontomu.ca/event/339027"
+    },
+    "tmu:https://exploretmu.torontomu.ca/event/339442": {
+      "campus": "tmu",
+      "url": "https://exploretmu.torontomu.ca/event/339442"
+    },
+    "tmu:https://exploretmu.torontomu.ca/events": {
+      "campus": "tmu",
+      "url": "https://exploretmu.torontomu.ca/events"
+    },
+    "tmu:https://exploretmu.torontomu.ca/news/14222": {
+      "campus": "tmu",
+      "url": "https://exploretmu.torontomu.ca/news/14222"
+    },
+    "tmu:https://exploretmu.torontomu.ca/news/14318": {
+      "campus": "tmu",
+      "url": "https://exploretmu.torontomu.ca/news/14318"
+    },
+    "tmu:https://exploretmu.torontomu.ca/news/14908": {
+      "campus": "tmu",
+      "url": "https://exploretmu.torontomu.ca/news/14908"
+    },
+    "tmu:https://exploretmu.torontomu.ca/organization/athletics": {
+      "campus": "tmu",
+      "url": "https://exploretmu.torontomu.ca/organization/athletics"
+    },
+    "tmu:https://exploretmu.torontomu.ca/organization/iss": {
+      "campus": "tmu",
+      "url": "https://exploretmu.torontomu.ca/organization/iss"
+    },
+    "tmu:https://exploretmu.torontomu.ca/organization/tedxtorontometu": {
+      "campus": "tmu",
+      "url": "https://exploretmu.torontomu.ca/organization/tedxtorontometu"
+    },
+    "tmu:https://exploretmu.torontomu.ca/organization/tmustudentlife": {
+      "campus": "tmu",
+      "url": "https://exploretmu.torontomu.ca/organization/tmustudentlife"
+    },
+    "tmu:https://exploretmu.torontomu.ca/organization/trimentoring": {
+      "campus": "tmu",
+      "url": "https://exploretmu.torontomu.ca/organization/trimentoring"
+    },
+    "tmu:https://exploretmu.torontomu.ca/organization/trssociety": {
+      "campus": "tmu",
+      "url": "https://exploretmu.torontomu.ca/organization/trssociety"
+    },
+    "ottawa:https://www.seuo-uosu.com/news": {
+      "campus": "ottawa",
+      "url": "https://www.seuo-uosu.com/news"
+    },
+    "utoronto:https://www.utsu.ca/events/": {
+      "campus": "utoronto",
+      "url": "https://www.utsu.ca/events/"
+    },
+    "western:https://westernusc.ca/clubs/club-resources/": {
+      "campus": "western",
+      "url": "https://westernusc.ca/clubs/club-resources/"
+    },
+    "western:https://westernusc.ca/clubs/contact": {
+      "campus": "western",
+      "url": "https://westernusc.ca/clubs/contact"
+    },
+    "western:https://westernusc.ca/clubs/events/": {
+      "campus": "western",
+      "url": "https://westernusc.ca/clubs/events/"
+    },
+    "western:https://westernusc.ca/clubs/join-a-club/": {
+      "campus": "western",
+      "url": "https://westernusc.ca/clubs/join-a-club/"
+    },
+    "western:https://westernusc.ca/events/": {
+      "campus": "western",
+      "url": "https://westernusc.ca/events/"
+    },
+    "western:https://westernusc.ca/events/our-venues/": {
+      "campus": "western",
+      "url": "https://westernusc.ca/events/our-venues/"
+    },
+    "laurier:https://www.yourstudentsunion.ca/news": {
+      "campus": "laurier",
+      "url": "https://www.yourstudentsunion.ca/news"
+    },
+    "guelph:https://csaonline.ca/calendar/": {
+      "campus": "guelph",
+      "url": "https://csaonline.ca/calendar/"
+    },
+    "guelph:https://csaonline.ca/events/": {
+      "campus": "guelph",
+      "url": "https://csaonline.ca/events/"
+    },
+    "guelph:https://csaonline.ca/events/clubs-days-winter-2027-2/": {
+      "campus": "guelph",
+      "url": "https://csaonline.ca/events/clubs-days-winter-2027-2/"
+    },
+    "guelph:https://csaonline.ca/events/clubs-days-winter-2027/": {
+      "campus": "guelph",
+      "url": "https://csaonline.ca/events/clubs-days-winter-2027/"
+    },
+    "carleton:https://admissions.carleton.ca/events": {
+      "campus": "carleton",
+      "url": "https://admissions.carleton.ca/events"
+    },
+    "carleton:https://admissions.carleton.ca/events/": {
+      "campus": "carleton",
+      "url": "https://admissions.carleton.ca/events/"
+    },
+    "carleton:https://students.carleton.ca/events/": {
+      "campus": "carleton",
+      "url": "https://students.carleton.ca/events/"
+    },
+    "carleton:https://students.carleton.ca/news/": {
+      "campus": "carleton",
+      "url": "https://students.carleton.ca/news/"
+    },
+    "brock:https://www.brockbusu.ca/news/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/"
+    },
+    "lakehead:https://lusu.ca/events/": {
+      "campus": "lakehead",
+      "url": "https://lusu.ca/events/"
+    },
+    "laurentian:https://www.sga-age.com/events": {
+      "campus": "laurentian",
+      "url": "https://www.sga-age.com/events"
+    },
+    "algoma:https://algomau.ca/calendar/": {
+      "campus": "algoma",
+      "url": "https://algomau.ca/calendar/"
+    },
+    "algoma:https://algomau.ca/news/": {
+      "campus": "algoma",
+      "url": "https://algomau.ca/news/"
+    },
+    "queens:https://tmaqueens.weebly.com/": {
+      "campus": "queens",
+      "url": "https://tmaqueens.weebly.com/"
+    },
+    "waterloo:https://wusa.ca/event/fruit-and-veggie-market-january-20/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/event/fruit-and-veggie-market-january-20/"
+    },
+    "mcmaster:https://macsites.mcmaster.ca": {
+      "campus": "mcmaster",
+      "url": "https://macsites.mcmaster.ca"
+    },
+    "waterloo:https://wusa.ca/events/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/"
+    },
+    "waterloo:https://wusa.ca/events/tag/yourwusa/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/yourwusa/"
+    },
+    "waterloo:https://wusa.ca/events/tag/campus-life-fair/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/campus-life-fair/"
+    },
+    "waterloo:https://wusa.ca/events/tag/events/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/events/"
+    },
+    "waterloo:https://wusa.ca/events/category/advocacy/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/category/advocacy/"
+    },
+    "waterloo:https://wusa.ca/events/category/mates/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/category/mates/"
+    },
+    "waterloo:https://wusa.ca/events/category/raise/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/category/raise/"
+    },
+    "waterloo:https://wusa.ca/events/tag/wusa/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/wusa/"
+    },
+    "waterloo:https://wusa.ca/events/tag/get-involved/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/get-involved/"
+    },
+    "waterloo:https://wusa.ca/events/category/glow-centre/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/category/glow-centre/"
+    },
+    "waterloo:https://wusa.ca/events/tag/campus-resources/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/campus-resources/"
+    },
+    "waterloo:https://wusa.ca/events/category/food-support-service/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/category/food-support-service/"
+    },
+    "waterloo:https://wusa.ca/events/category/wusa-thrift/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/category/wusa-thrift/"
+    },
+    "waterloo:https://wusa.ca/events/category/icsn/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/category/icsn/"
+    },
+    "waterloo:https://wusa.ca/events/category/centre-for-academic-policy-support-caps/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/category/centre-for-academic-policy-support-caps/"
+    },
+    "waterloo:https://wusa.ca/events/category/bike-centre/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/category/bike-centre/"
+    },
+    "waterloo:https://wusa.ca/events/category/off-campus-community/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/category/off-campus-community/"
+    },
+    "waterloo:https://wusa.ca/events/category/womens-centre/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/category/womens-centre/"
+    },
+    "waterloo:https://wusa.ca/events/category/welcome-week/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/category/welcome-week/"
+    },
+    "waterloo:https://wusa.ca/events/tag/wusawelcomeweek/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/wusawelcomeweek/"
+    },
+    "waterloo:https://wusa.ca/events/tag/clayandcreate/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/clayandcreate/"
+    },
+    "waterloo:https://wusa.ca/events/tag/warmwinterwelcome/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/warmwinterwelcome/"
+    },
+    "waterloo:https://wusa.ca/events/tag/firstdaybites/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/firstdaybites/"
+    },
+    "waterloo:https://wusa.ca/events/category/food-event/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/category/food-event/"
+    },
+    "waterloo:https://wusa.ca/event/yalda-night-celebration/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/event/yalda-night-celebration/"
+    },
+    "waterloo:https://wusa.ca/events/tag/saviojosephlive/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/saviojosephlive/"
+    },
+    "waterloo:https://wusa.ca/events/tag/silent-disco/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/silent-disco/"
+    },
+    "waterloo:https://wusa.ca/events/category/the-bomber/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/category/the-bomber/"
+    },
+    "waterloo:https://wusa.ca/events/tag/wintervibes/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/wintervibes/"
+    },
+    "waterloo:https://wusa.ca/events/tag/skatingwiththestars/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/skatingwiththestars/"
+    },
+    "waterloo:https://wusa.ca/events/tag/volunteerawards/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/volunteerawards/"
+    },
+    "waterloo:https://wusa.ca/events/tag/volunteerappreciation/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/volunteerappreciation/"
+    },
+    "waterloo:https://wusa.ca/events/tag/volunteerrecognition/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/volunteerrecognition/"
+    },
+    "waterloo:https://wusa.ca/events/category/awards/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/category/awards/"
+    },
+    "waterloo:https://wusa.ca/events/category/clubs-events/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/category/clubs-events/"
+    }
+  },
+  "directory_cursor": 6,
+  "seen_posts": {}
+}

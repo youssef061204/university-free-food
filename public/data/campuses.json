@@ -1,0 +1,163 @@
+[
+  {
+    "id": "queens",
+    "name": "Queen’s University",
+    "city": "Kingston",
+    "lat": 44.2253,
+    "lng": -76.4951
+  },
+  {
+    "id": "waterloo",
+    "name": "University of Waterloo",
+    "city": "Waterloo",
+    "lat": 43.4723,
+    "lng": -80.5449
+  },
+  {
+    "id": "mcmaster",
+    "name": "McMaster University",
+    "city": "Hamilton",
+    "lat": 43.2608,
+    "lng": -79.9192
+  },
+  {
+    "id": "tmu",
+    "name": "Toronto Metropolitan University",
+    "city": "Toronto",
+    "lat": 43.6577,
+    "lng": -79.3788
+  },
+  {
+    "id": "ottawa",
+    "name": "University of Ottawa",
+    "city": "Ottawa",
+    "lat": 45.4231,
+    "lng": -75.6831
+  },
+  {
+    "id": "utoronto",
+    "name": "University of Toronto",
+    "city": "Toronto",
+    "lat": 43.6629,
+    "lng": -79.3957
+  },
+  {
+    "id": "western",
+    "name": "Western University",
+    "city": "London",
+    "lat": 43.0096,
+    "lng": -81.2737
+  },
+  {
+    "id": "laurier",
+    "name": "Wilfrid Laurier University",
+    "city": "Waterloo",
+    "lat": 43.4738,
+    "lng": -80.5274
+  },
+  {
+    "id": "york",
+    "name": "York University",
+    "city": "Toronto",
+    "lat": 43.7735,
+    "lng": -79.5019
+  },
+  {
+    "id": "guelph",
+    "name": "University of Guelph",
+    "city": "Guelph",
+    "lat": 43.5327,
+    "lng": -80.2262
+  },
+  {
+    "id": "carleton",
+    "name": "Carleton University",
+    "city": "Ottawa",
+    "lat": 45.3875,
+    "lng": -75.696
+  },
+  {
+    "id": "brock",
+    "name": "Brock University",
+    "city": "St. Catharines",
+    "lat": 43.1185,
+    "lng": -79.2475
+  },
+  {
+    "id": "windsor",
+    "name": "University of Windsor",
+    "city": "Windsor",
+    "lat": 42.3043,
+    "lng": -83.066
+  },
+  {
+    "id": "trent",
+    "name": "Trent University",
+    "city": "Peterborough",
+    "lat": 44.3575,
+    "lng": -78.2894
+  },
+  {
+    "id": "lakehead",
+    "name": "Lakehead University",
+    "city": "Thunder Bay",
+    "lat": 48.4215,
+    "lng": -89.2609
+  },
+  {
+    "id": "laurentian",
+    "name": "Laurentian University",
+    "city": "Sudbury",
+    "lat": 46.466,
+    "lng": -80.97
+  },
+  {
+    "id": "nipissing",
+    "name": "Nipissing University",
+    "city": "North Bay",
+    "lat": 46.343,
+    "lng": -79.49
+  },
+  {
+    "id": "algoma",
+    "name": "Algoma University",
+    "city": "Sault Ste. Marie",
+    "lat": 46.503,
+    "lng": -84.288
+  },
+  {
+    "id": "ocadu",
+    "name": "OCAD University",
+    "city": "Toronto",
+    "lat": 43.653,
+    "lng": -79.391
+  },
+  {
+    "id": "ontariotech",
+    "name": "Ontario Tech University",
+    "city": "Oshawa",
+    "lat": 43.945,
+    "lng": -78.897
+  },
+  {
+    "id": "hearst",
+    "name": "Université de Hearst",
+    "city": "Hearst",
+    "lat": 49.686,
+    "lng": -83.67
+  },
+  {
+    "id": "uof",
+    "name": "Université de l’Ontario français",
+    "city": "Toronto",
+    "lat": 43.644,
+    "lng": -79.37
+  },
+  {
+    "id": "nosm",
+    "name": "NOSM University",
+    "city": "Sudbury",
+    "lat": 46.467,
+    "lng": -80.973
+  }
+]

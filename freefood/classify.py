@@ -106,6 +106,10 @@ def _foods(text: str) -> list[str]:
 def classify(title: str, text: str = "") -> Verdict:
     blob = f"{title}\n{text}"
     flat = re.sub(r"\s+", " ", blob)
+    if re.search(r"\bno (?:food (?:or|and) (?:drinks?|beverages?)|refreshments)\s+(?:will be |are |is )?(?:provided|served|available)\b", flat, re.I):
+        return Verdict(None, 0.0, ["explicitly says food and drinks are not provided"], [])
+    if re.search(r"\bno food (?:will be |is )?(?:provided|served|available)\b", flat, re.I) and not re.search(r"\b(?:free|complimentary) (?:hot |soft )?drinks?\b|\b(?:hot|soft) drinks? (?:will be )?provided\b", flat, re.I):
+        return Verdict(None, 0.0, ["explicitly says food is not provided"], [])
     score = 0.0
     reasons: list[str] = []
 

@@ -1,0 +1,172 @@
+# Public institutional sources checked 2026-12-21. Revalidate each term.
+- title: Pita Pit student meal combo
+  campus: mcmaster
+  business: Pita Pit
+  location: Westdale, Hamilton
+  when: Monday to Friday, 11 am–4 pm
+  kind: deal
+  details: Student meal combo at the Westdale location. Ask for current price and student ID requirements.
+  url: https://msumcmaster.ca/info/savings/
+  verified: "2026-12-21"
+- title: Mr. Sub student discount
+  campus: mcmaster
+  business: Mr. Sub
+  when: Every day
+  kind: deal
+  discount: 10% off
+  details: Student discount on subs. Bring valid McMaster student ID and confirm participation.
+  url: https://msumcmaster.ca/info/savings/
+  verified: "2026-12-21"
+- title: Domino's $10 pizza
+  campus: mcmaster
+  business: Domino's
+  when: Every day — confirm promotion
+  kind: deal
+  price_cents: 1000
+  details: Large one-topping or medium four-topping pizza using code WISE at Hamilton and Dundas locations. McMaster student offer; tax may apply.
+  url: https://msumcmaster.ca/info/savings/
+  verified: "2026-12-21"
+- title: Fortino’s student discount
+  campus: mcmaster
+  business: Fortino’s
+  when: Every Tuesday
+  kind: deal
+  discount: 10% off
+  details: Show valid student ID.
+  url: https://msumcmaster.ca/info/savings/
+  verified: "2026-12-21"
+- title: Tahini’s student discount
+  campus: mcmaster
+  business: Tahini’s
+  location: Main Street West, Hamilton
+  when: Confirm hours
+  kind: deal
+  discount: 10% off
+  details: McMaster students at the Main Street West location only.
+  url: https://msumcmaster.ca/info/savings/
+  verified: "2026-12-21"
+- title: Food Collective Centre
+  campus: mcmaster
+  business: McMaster Students Union
+  kind: free_food
+  category: support
+  when: Check current service hours
+  details: Student food support through the MSU; see eligibility and access instructions.
+  url: https://msumcmaster.ca/service/fcc/
+  verified: "2026-12-21"
+- title: Food Support Service
+  campus: waterloo
+  business: WUSA
+  kind: free_food
+  category: support
+  when: Check current service hours
+  details: Student food support. See the WUSA service page for access information.
+  url: https://wusa.ca/services/student-run-services/food-support-service/
+  verified: "2026-12-21"
+- title: Value Picks campus meals
+  campus: waterloo
+  business: UW Food Services
+  kind: deal
+  when: Check vendor hours
+  details: Explore lower-priced campus meal options; current menu and prices vary by location.
+  url: https://uwaterloo.ca/food-services/blog/affordable-meal-deals-value-picks
+  verified: "2026-12-21"
+- title: UOSU Food Bank
+  campus: ottawa
+  business: University of Ottawa Students’ Union
+  kind: free_food
+  category: support
+  when: Check current service hours
+  details: Emergency food support for undergraduate students, available once per month. See access instructions.
+  url: https://www.uottawa.ca/campus-life/health-wellness/food-support
+  verified: "2026-12-21"
+- title: TMU food security programs
+  campus: tmu
+  kind: free_food
+  category: support
+  business: TMU Eats
+  when: Check upcoming opportunities
+  details: Explore campus food security programs and future free meal initiatives. No current meal distribution is guaranteed.
+  url: https://www.torontomu.ca/tmueats/food-security/
+  verified: "2026-12-21"
+
+
+- title: Hart House 5-Buck Lunch
+  campus: utoronto
+  business: Hart House
+  location: Great Hall, 7 Hart House Circle
+  lat: 43.66407
+  lng: -79.39470
+  kind: deal
+  price_cents: 500
+  when: Selected dates through February 2027 — check next date
+  details: Plant-based lunch for five dollars; tickets recommended in advance, while space remains. Drinks and dessert cost extra.
+  url: https://harthouse.ca/events/5-buck-lunch/2027/02/23/
+  verified: "2026-12-21"
+- title: Metro student discount
+  campus: utoronto
+  business: Metro
+  kind: deal
+  discount: 10% off
+  when: Every day — confirm participation
+  details: University of Toronto Student Life lists a daily student discount. Show student ID and confirm local terms.
+  url: https://www.studentlife.utoronto.ca/service/askme-anything-faqs/
+  verified: "2026-12-21"
+- title: UTSU Food Bank
+  campus: utoronto
+  business: UTSU
+  location: 230 College St, Student Commons room 136
+  kind: free_food
+  category: support
+  when: Check winter term appointment dates
+  details: Free food assistance for St. George students experiencing food insecurity. Register and check updated appointment schedule.
+  url: https://www.utsu.ca/food-bank/
+  verified: "2026-12-21"
+- title: USC Food Support Services
+  campus: western
+  business: Western USC
+  location: University Community Centre, Room 40F
+  kind: free_food
+  category: support
+  when: Check service hours
+  details: Confidential food assistance for Western undergraduate students; check access instructions.
+  url: https://westernusc.ca/services/food-support-services/
+  verified: "2026-12-21"
+- title: Free Weekly Distro
+  campus: laurier
+  business: LSPIRG and Martin Luther University College
+  kind: free_food
+  category: support
+  when: Weekly — confirm current term schedule
+  details: Free groceries, produce and essentials. Check the next distribution date.
+  url: https://students.wlu.ca/news/recurring/tips-for-staying-on-track-financially-this-semester.html
+  verified: "2026-12-21"
+- title: York Value Meal
+  campus: york
+  business: York Food Services
+  location: Central Square Market, Chef's Table station
+  kind: deal
+  price_cents: 699
+  when: Check dining hours
+  details: Campus value meal program with rotating menu options.
+  url: https://students.yorku.ca/health/healthy-living/nutrition
+  verified: "2026-12-21"
+- title: York Food Support Centre
+  campus: york
+  business: York Federation of Students
+  kind: free_food
+  category: support
+  when: Check service hours
+  details: Free pantry items and essentials for students who need support.
+  url: https://www.yorku.ca/laps/student-resource/food-support-centre/
+  verified: "2026-12-21"
+- title: Guelph Student FoodBank
+  campus: guelph
+  business: Central Student Association
+  location: 620 Gordon Street
+  kind: free_food
+  category: support
+  when: Check access instructions
+  details: Confidential emergency food support and referrals for undergraduate and graduate students.
+  url: https://www.uoguelph.ca/wellness/physical-health/nutrition/education
+  verified: "2026-12-21"

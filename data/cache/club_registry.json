@@ -1,0 +1,3297 @@
+{
+  "queens:queens_ams": {
+    "campus": "queens",
+    "handle": "queens_ams",
+    "discovered_from": "config/sources.yaml"
+  },
+  "queens:amsquclubs": {
+    "campus": "queens",
+    "handle": "amsquclubs",
+    "discovered_from": "config/sources.yaml"
+  },
+  "queens:campuslifequeensu": {
+    "campus": "queens",
+    "handle": "campuslifequeensu",
+    "discovered_from": "https://www.queensu.ca/faith-and-spiritual-life/community/faith-based-student-clubs"
+  },
+  "queens:quic.queensu": {
+    "campus": "queens",
+    "handle": "quic.queensu",
+    "discovered_from": "config/sources.yaml"
+  },
+  "queens:queensucampuswellness": {
+    "campus": "queens",
+    "handle": "queensucampuswellness",
+    "discovered_from": "config/sources.yaml"
+  },
+  "queens:queensfaithandspirituallife": {
+    "campus": "queens",
+    "handle": "queensfaithandspirituallife",
+    "discovered_from": "https://www.queensu.ca/faith-and-spiritual-life/community/faith-based-student-clubs"
+  },
+  "queens:adc.queensu": {
+    "campus": "queens",
+    "handle": "adc.queensu",
+    "discovered_from": "config/sources.yaml"
+  },
+  "queens:aiesecinqu": {
+    "campus": "queens",
+    "handle": "aiesecinqu",
+    "discovered_from": "config/sources.yaml"
+  },
+  "queens:alsqueens": {
+    "campus": "queens",
+    "handle": "alsqueens",
+    "discovered_from": "config/sources.yaml"
+  },
+  "queens:atqm_acappella": {
+    "campus": "queens",
+    "handle": "atqm_acappella",
+    "discovered_from": "config/sources.yaml"
+  },
+  "queens:baderlaneproductions": {
+    "campus": "queens",
+    "handle": "baderlaneproductions",
+    "discovered_from": "config/sources.yaml"
+  },
+  "queens:beyondyourmothertongue": {
+    "campus": "queens",
+    "handle": "beyondyourmothertongue",
+    "discovered_from": "config/sources.yaml"
+  },
+  "queens:carrm_queensu": {
+    "campus": "queens",
+    "handle": "carrm_queensu",
+    "discovered_from": "config/sources.yaml"
+  },
+  "queens:cbna.queens": {
+    "campus": "queens",
+    "handle": "cbna.queens",
+    "discovered_from": "config/sources.yaml"
+  },
+  "queens:queensbestbuddies": {
+    "campus": "queens",
+    "handle": "queensbestbuddies",
+    "discovered_from": "config/sources.yaml"
+  },
+  "queens:bipoctalk": {
+    "campus": "queens",
+    "handle": "bipoctalk",
+    "discovered_from": "config/sources.yaml"
+  },
+  "queens:queenscanterburyclub": {
+    "campus": "queens",
+    "handle": "queenscanterburyclub",
+    "discovered_from": "https://www.queensu.ca/faith-and-spiritual-life/community/faith-based-student-clubs"
+  },
+  "queens:chabadkingston": {
+    "campus": "queens",
+    "handle": "chabadkingston",
+    "discovered_from": "https://www.queensu.ca/faith-and-spiritual-life/community/faith-based-student-clubs"
+  },
+  "queens:hillel.queens": {
+    "campus": "queens",
+    "handle": "hillel.queens",
+    "discovered_from": "https://www.queensu.ca/faith-and-spiritual-life/community/faith-based-student-clubs"
+  },
+  "queens:kingstonacf": {
+    "campus": "queens",
+    "handle": "kingstonacf",
+    "discovered_from": "https://www.queensu.ca/faith-and-spiritual-life/community/faith-based-student-clubs"
+  },
+  "queens:newmanhousequeens": {
+    "campus": "queens",
+    "handle": "newmanhousequeens",
+    "discovered_from": "https://www.queensu.ca/faith-and-spiritual-life/community/faith-based-student-clubs"
+  },
+  "queens:ocsaqueens": {
+    "campus": "queens",
+    "handle": "ocsaqueens",
+    "discovered_from": "https://www.queensu.ca/faith-and-spiritual-life/community/faith-based-student-clubs"
+  },
+  "queens:p2cqueens": {
+    "campus": "queens",
+    "handle": "p2cqueens",
+    "discovered_from": "https://www.queensu.ca/faith-and-spiritual-life/community/faith-based-student-clubs"
+  },
+  "queens:qimsagram": {
+    "campus": "queens",
+    "handle": "qimsagram",
+    "discovered_from": "https://www.queensu.ca/faith-and-spiritual-life/community/faith-based-student-clubs"
+  },
+  "queens:qu.india": {
+    "campus": "queens",
+    "handle": "qu.india",
+    "discovered_from": "https://www.queensu.ca/faith-and-spiritual-life/community/faith-based-student-clubs"
+  },
+  "queens:qublcc": {
+    "campus": "queens",
+    "handle": "qublcc",
+    "discovered_from": "https://www.queensu.ca/faith-and-spiritual-life/community/faith-based-student-clubs"
+  },
+  "queens:queens.hsc": {
+    "campus": "queens",
+    "handle": "queens.hsc",
+    "discovered_from": "https://www.queensu.ca/faith-and-spiritual-life/community/faith-based-student-clubs"
+  },
+  "queens:queensgenevahouse": {
+    "campus": "queens",
+    "handle": "queensgenevahouse",
+    "discovered_from": "https://www.queensu.ca/faith-and-spiritual-life/community/faith-based-student-clubs"
+  },
+  "queens:queenssikhstudentassociation": {
+    "campus": "queens",
+    "handle": "queenssikhstudentassociation",
+    "discovered_from": "https://www.queensu.ca/faith-and-spiritual-life/community/faith-based-student-clubs"
+  },
+  "queens:queensthomisticinstitute": {
+    "campus": "queens",
+    "handle": "queensthomisticinstitute",
+    "discovered_from": "https://www.queensu.ca/faith-and-spiritual-life/community/faith-based-student-clubs"
+  },
+  "queens:qulivingwater": {
+    "campus": "queens",
+    "handle": "qulivingwater",
+    "discovered_from": "https://www.queensu.ca/faith-and-spiritual-life/community/faith-based-student-clubs"
+  },
+  "queens:qumsa": {
+    "campus": "queens",
+    "handle": "qumsa",
+    "discovered_from": "https://www.queensu.ca/faith-and-spiritual-life/community/faith-based-student-clubs"
+  },
+  "queens:solace_acf": {
+    "campus": "queens",
+    "handle": "solace_acf",
+    "discovered_from": "https://www.queensu.ca/faith-and-spiritual-life/community/faith-based-student-clubs"
+  },
+  "waterloo:wusaclubs": {
+    "campus": "waterloo",
+    "handle": "wusaclubs",
+    "discovered_from": "https://wusa.ca/wusa-clubs/"
+  },
+  "waterloo:yourwusa": {
+    "campus": "waterloo",
+    "handle": "yourwusa",
+    "discovered_from": "https://wusa.ca/event/volunteer-awards/"
+  },
+  "waterloo:uwaterloopremed": {
+    "campus": "waterloo",
+    "handle": "uwaterloopremed",
+    "discovered_from": "config/sources.yaml"
+  },
+  "mcmaster:msu_mcmaster": {
+    "campus": "mcmaster",
+    "handle": "msu_mcmaster",
+    "discovered_from": "https://macwelcomeweek.ca/stay-connected/"
+  },
+  "mcmaster:msu_fcc": {
+    "campus": "mcmaster",
+    "handle": "msu_fcc",
+    "discovered_from": "config/sources.yaml"
+  },
+  "mcmaster:msuclubs": {
+    "campus": "mcmaster",
+    "handle": "msuclubs",
+    "discovered_from": "config/sources.yaml"
+  },
+  "mcmaster:msu_maroons": {
+    "campus": "mcmaster",
+    "handle": "msu_maroons",
+    "discovered_from": "https://macwelcomeweek.ca/stay-connected/"
+  },
+  "mcmaster:msu_spark": {
+    "campus": "mcmaster",
+    "handle": "msu_spark",
+    "discovered_from": "config/sources.yaml"
+  },
+  "tmu:tmueats": {
+    "campus": "tmu",
+    "handle": "tmueats",
+    "discovered_from": "config/sources.yaml"
+  },
+  "guelph:csafoodbank": {
+    "campus": "guelph",
+    "handle": "csafoodbank",
+    "discovered_from": "config/sources.yaml"
+  },
+  "guelph:mealcare_guelph": {
+    "campus": "guelph",
+    "handle": "mealcare_guelph",
+    "discovered_from": "config/sources.yaml"
+  },
+  "mcmaster:msucampusevents": {
+    "campus": "mcmaster",
+    "handle": "msucampusevents",
+    "discovered_from": "https://macwelcomeweek.ca/stay-connected/"
+  },
+  "mcmaster:liveatmac": {
+    "campus": "mcmaster",
+    "handle": "liveatmac",
+    "discovered_from": "https://macwelcomeweek.ca/stay-connected/"
+  },
+  "mcmaster:wilsoncww2026": {
+    "campus": "mcmaster",
+    "handle": "wilsoncww2026",
+    "discovered_from": "https://macwelcomeweek.ca/stay-connected/"
+  },
+  "mcmaster:macengww": {
+    "campus": "mcmaster",
+    "handle": "macengww",
+    "discovered_from": "https://macwelcomeweek.ca/stay-connected/"
+  },
+  "mcmaster:macbssc": {
+    "campus": "mcmaster",
+    "handle": "macbssc",
+    "discovered_from": "https://macwelcomeweek.ca/stay-connected/"
+  },
+  "mcmaster:macartsciww": {
+    "campus": "mcmaster",
+    "handle": "macartsciww",
+    "discovered_from": "https://macwelcomeweek.ca/stay-connected/"
+  },
+  "mcmaster:macnursingww": {
+    "campus": "mcmaster",
+    "handle": "macnursingww",
+    "discovered_from": "https://macwelcomeweek.ca/stay-connected/"
+  },
+  "mcmaster:mcmasteru": {
+    "campus": "mcmaster",
+    "handle": "mcmasteru",
+    "discovered_from": "https://macwelcomeweek.ca/stay-connected/"
+  },
+  "mcmaster:macsci": {
+    "campus": "mcmaster",
+    "handle": "macsci",
+    "discovered_from": "https://macwelcomeweek.ca/stay-connected/"
+  },
+  "mcmaster:macssc": {
+    "campus": "mcmaster",
+    "handle": "macssc",
+    "discovered_from": "https://macwelcomeweek.ca/stay-connected/"
+  },
+  "mcmaster:machumww": {
+    "campus": "mcmaster",
+    "handle": "machumww",
+    "discovered_from": "https://macwelcomeweek.ca/stay-connected/"
+  },
+  "mcmaster:macnursingsociety": {
+    "campus": "mcmaster",
+    "handle": "macnursingsociety",
+    "discovered_from": "https://macwelcomeweek.ca/stay-connected/"
+  },
+  "mcmaster:macsciww": {
+    "campus": "mcmaster",
+    "handle": "macsciww",
+    "discovered_from": "https://macwelcomeweek.ca/stay-connected/"
+  },
+  "mcmaster:blucruww": {
+    "campus": "mcmaster",
+    "handle": "blucruww",
+    "discovered_from": "https://macwelcomeweek.ca/stay-connected/"
+  },
+  "mcmaster:macindigenousss": {
+    "campus": "mcmaster",
+    "handle": "macindigenousss",
+    "discovered_from": "https://macwelcomeweek.ca/stay-connected/"
+  },
+  "mcmaster:mcmasterswc": {
+    "campus": "mcmaster",
+    "handle": "mcmasterswc",
+    "discovered_from": "https://macwelcomeweek.ca/stay-connected/"
+  },
+  "mcmaster:mackinww": {
+    "campus": "mcmaster",
+    "handle": "mackinww",
+    "discovered_from": "https://macwelcomeweek.ca/stay-connected/"
+  },
+  "mcmaster:greensuits": {
+    "campus": "mcmaster",
+    "handle": "greensuits",
+    "discovered_from": "https://macwelcomeweek.ca/stay-connected/"
+  },
+  "mcmaster:sasmacu": {
+    "campus": "mcmaster",
+    "handle": "sasmacu",
+    "discovered_from": "https://macwelcomeweek.ca/stay-connected/"
+  },
+  "mcmaster:machhspww": {
+    "campus": "mcmaster",
+    "handle": "machhspww",
+    "discovered_from": "https://macwelcomeweek.ca/stay-connected/"
+  },
+  "tmu:yourtmsu": {
+    "campus": "tmu",
+    "handle": "yourtmsu",
+    "discovered_from": "https://yourtmsu.ca/groups/"
+  },
+  "ottawa:brazilyuottawa": {
+    "campus": "ottawa",
+    "handle": "brazilyuottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uonotes": {
+    "campus": "ottawa",
+    "handle": "uonotes",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:mfhyoungadults": {
+    "campus": "ottawa",
+    "handle": "mfhyoungadults",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:hheartsinhands": {
+    "campus": "ottawa",
+    "handle": "hheartsinhands",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:bsha.aensh_uottawa": {
+    "campus": "ottawa",
+    "handle": "bsha.aensh_uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:mlsa_ottawa": {
+    "campus": "ottawa",
+    "handle": "mlsa_ottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uoisa.aei": {
+    "campus": "ottawa",
+    "handle": "uoisa.aei",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uopolishclub": {
+    "campus": "ottawa",
+    "handle": "uopolishclub",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uoplantclub": {
+    "campus": "ottawa",
+    "handle": "uoplantclub",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:ottawaisa": {
+    "campus": "ottawa",
+    "handle": "ottawaisa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uochess": {
+    "campus": "ottawa",
+    "handle": "uochess",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:lecteur_avidesuo": {
+    "campus": "ottawa",
+    "handle": "lecteur_avidesuo",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:musicbox_uottawa": {
+    "campus": "ottawa",
+    "handle": "musicbox_uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uowomeninmed": {
+    "campus": "ottawa",
+    "handle": "uowomeninmed",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:alphapiphialpha_rush": {
+    "campus": "ottawa",
+    "handle": "alphapiphialpha_rush",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:flssuottawa": {
+    "campus": "ottawa",
+    "handle": "flssuottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:x.vision.uo": {
+    "campus": "ottawa",
+    "handle": "x.vision.uo",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawagnctr": {
+    "campus": "ottawa",
+    "handle": "uottawagnctr",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:sruottawa": {
+    "campus": "ottawa",
+    "handle": "sruottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uocooking": {
+    "campus": "ottawa",
+    "handle": "uocooking",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uowomenhearthealth": {
+    "campus": "ottawa",
+    "handle": "uowomenhearthealth",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:filsa_uo": {
+    "campus": "ottawa",
+    "handle": "filsa_uo",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:learningforcharity": {
+    "campus": "ottawa",
+    "handle": "learningforcharity",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:coda.uottawa": {
+    "campus": "ottawa",
+    "handle": "coda.uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uohs.csuo": {
+    "campus": "ottawa",
+    "handle": "uohs.csuo",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:geegee_poker": {
+    "campus": "ottawa",
+    "handle": "geegee_poker",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:anakbayan.ottawa": {
+    "campus": "ottawa",
+    "handle": "anakbayan.ottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:adp.uo": {
+    "campus": "ottawa",
+    "handle": "adp.uo",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:p2cuottawa": {
+    "campus": "ottawa",
+    "handle": "p2cuottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawamtb": {
+    "campus": "ottawa",
+    "handle": "uottawamtb",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawadanceclub": {
+    "campus": "ottawa",
+    "handle": "uottawadanceclub",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:bodydecoded.uottawa": {
+    "campus": "ottawa",
+    "handle": "bodydecoded.uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uofc_26": {
+    "campus": "ottawa",
+    "handle": "uofc_26",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:geegeesac": {
+    "campus": "ottawa",
+    "handle": "geegeesac",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawa_asl": {
+    "campus": "ottawa",
+    "handle": "uottawa_asl",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uopredentalclub": {
+    "campus": "ottawa",
+    "handle": "uopredentalclub",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:lecoindescopinesuo": {
+    "campus": "ottawa",
+    "handle": "lecoindescopinesuo",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawa.jsa": {
+    "campus": "ottawa",
+    "handle": "uottawa.jsa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:swamottawa": {
+    "campus": "ottawa",
+    "handle": "swamottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawa_ssa": {
+    "campus": "ottawa",
+    "handle": "uottawa_ssa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:gleegees": {
+    "campus": "ottawa",
+    "handle": "gleegees",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uochem": {
+    "campus": "ottawa",
+    "handle": "uochem",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uocrochet": {
+    "campus": "ottawa",
+    "handle": "uocrochet",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:utan_atru": {
+    "campus": "ottawa",
+    "handle": "utan_atru",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:obitersociety": {
+    "campus": "ottawa",
+    "handle": "obitersociety",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uoffp__fmfuo": {
+    "campus": "ottawa",
+    "handle": "uoffp__fmfuo",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:kca_uottawachapter": {
+    "campus": "ottawa",
+    "handle": "kca_uottawachapter",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uobrews": {
+    "campus": "ottawa",
+    "handle": "uobrews",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:htc.cst.uottawa": {
+    "campus": "ottawa",
+    "handle": "htc.cst.uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uoanime": {
+    "campus": "ottawa",
+    "handle": "uoanime",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:ottawasocialistliteraturegroup": {
+    "campus": "ottawa",
+    "handle": "ottawasocialistliteraturegroup",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:telferinternational": {
+    "campus": "ottawa",
+    "handle": "telferinternational",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawacommunityhearts": {
+    "campus": "ottawa",
+    "handle": "uottawacommunityhearts",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:ottawaaisafety": {
+    "campus": "ottawa",
+    "handle": "ottawaaisafety",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uo.aim": {
+    "campus": "ottawa",
+    "handle": "uo.aim",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:cmrstudentclub": {
+    "campus": "ottawa",
+    "handle": "cmrstudentclub",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:hatuottawa": {
+    "campus": "ottawa",
+    "handle": "hatuottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uopainpals": {
+    "campus": "ottawa",
+    "handle": "uopainpals",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:cfa.uottawa": {
+    "campus": "ottawa",
+    "handle": "cfa.uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawagymbroclubb": {
+    "campus": "ottawa",
+    "handle": "uottawagymbroclubb",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:idrf_uottawa": {
+    "campus": "ottawa",
+    "handle": "idrf_uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uofigureskating": {
+    "campus": "ottawa",
+    "handle": "uofigureskating",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:svclsauottawa": {
+    "campus": "ottawa",
+    "handle": "svclsauottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:aedaj_uottawa": {
+    "campus": "ottawa",
+    "handle": "aedaj_uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:hia.carleton": {
+    "campus": "ottawa",
+    "handle": "hia.carleton",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uocasualband": {
+    "campus": "ottawa",
+    "handle": "uocasualband",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uo_healthforall": {
+    "campus": "ottawa",
+    "handle": "uo_healthforall",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:ottawaalphaphi": {
+    "campus": "ottawa",
+    "handle": "ottawaalphaphi",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:psauottawa": {
+    "campus": "ottawa",
+    "handle": "psauottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:womeninhouseuottawa": {
+    "campus": "ottawa",
+    "handle": "womeninhouseuottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uogreekcouncil": {
+    "campus": "ottawa",
+    "handle": "uogreekcouncil",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uoyouthhealthliteracy": {
+    "campus": "ottawa",
+    "handle": "uoyouthhealthliteracy",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uorise_reform": {
+    "campus": "ottawa",
+    "handle": "uorise_reform",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:happybelliesuo": {
+    "campus": "ottawa",
+    "handle": "happybelliesuo",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uopreoptometry": {
+    "campus": "ottawa",
+    "handle": "uopreoptometry",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:lian_uottawa": {
+    "campus": "ottawa",
+    "handle": "lian_uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:sigmaalphamu_uottawa": {
+    "campus": "ottawa",
+    "handle": "sigmaalphamu_uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uopadelclub": {
+    "campus": "ottawa",
+    "handle": "uopadelclub",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:unicef_uottawa": {
+    "campus": "ottawa",
+    "handle": "unicef_uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:bloominitiative17": {
+    "campus": "ottawa",
+    "handle": "bloominitiative17",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawafomsf": {
+    "campus": "ottawa",
+    "handle": "uottawafomsf",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:cascotelfer": {
+    "campus": "ottawa",
+    "handle": "cascotelfer",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:shine_ottawa": {
+    "campus": "ottawa",
+    "handle": "shine_ottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:centralasia.uottawa": {
+    "campus": "ottawa",
+    "handle": "centralasia.uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:tcc.uottawa": {
+    "campus": "ottawa",
+    "handle": "tcc.uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uoats.uottawa": {
+    "campus": "ottawa",
+    "handle": "uoats.uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:mess.segm": {
+    "campus": "ottawa",
+    "handle": "mess.segm",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:azsaottawa": {
+    "campus": "ottawa",
+    "handle": "azsaottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uostemcellcollective": {
+    "campus": "ottawa",
+    "handle": "uostemcellcollective",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:lccuottawa": {
+    "campus": "ottawa",
+    "handle": "lccuottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:asso_des_gabonais.uo": {
+    "campus": "ottawa",
+    "handle": "asso_des_gabonais.uo",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:criminallawstudentsassociation": {
+    "campus": "ottawa",
+    "handle": "criminallawstudentsassociation",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:redefineuottawa": {
+    "campus": "ottawa",
+    "handle": "redefineuottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:thedendrite.uottawa": {
+    "campus": "ottawa",
+    "handle": "thedendrite.uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:medpathuottawa": {
+    "campus": "ottawa",
+    "handle": "medpathuottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:atlasafricauottawa": {
+    "campus": "ottawa",
+    "handle": "atlasafricauottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawaspeaksmart": {
+    "campus": "ottawa",
+    "handle": "uottawaspeaksmart",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawacyclingclub": {
+    "campus": "ottawa",
+    "handle": "uottawacyclingclub",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:swabtheworld_uo": {
+    "campus": "ottawa",
+    "handle": "swabtheworld_uo",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:campusrushuo": {
+    "campus": "ottawa",
+    "handle": "campusrushuo",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:csa.aec": {
+    "campus": "ottawa",
+    "handle": "csa.aec",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:gsauottawa": {
+    "campus": "ottawa",
+    "handle": "gsauottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uodeepwork.study": {
+    "campus": "ottawa",
+    "handle": "uodeepwork.study",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:aeto.ocsa": {
+    "campus": "ottawa",
+    "handle": "aeto.ocsa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uohkca": {
+    "campus": "ottawa",
+    "handle": "uohkca",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:hia.uottawa": {
+    "campus": "ottawa",
+    "handle": "hia.uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:zetathetaxi": {
+    "campus": "ottawa",
+    "handle": "zetathetaxi",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uo.hungarians": {
+    "campus": "ottawa",
+    "handle": "uo.hungarians",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:thecanadiancourageproject.uo": {
+    "campus": "ottawa",
+    "handle": "thecanadiancourageproject.uo",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uoyl_jluo": {
+    "campus": "ottawa",
+    "handle": "uoyl_jluo",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:bagsofpromiseuo": {
+    "campus": "ottawa",
+    "handle": "bagsofpromiseuo",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:bssauottawa": {
+    "campus": "ottawa",
+    "handle": "bssauottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:wscc.uottawa": {
+    "campus": "ottawa",
+    "handle": "wscc.uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uoltss": {
+    "campus": "ottawa",
+    "handle": "uoltss",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawa_rsa": {
+    "campus": "ottawa",
+    "handle": "uottawa_rsa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawatrivia": {
+    "campus": "ottawa",
+    "handle": "uottawatrivia",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:sedi.ftx": {
+    "campus": "ottawa",
+    "handle": "sedi.ftx",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:tcfuottawa": {
+    "campus": "ottawa",
+    "handle": "tcfuottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:cardiorisenetwork": {
+    "campus": "ottawa",
+    "handle": "cardiorisenetwork",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawagermanclub": {
+    "campus": "ottawa",
+    "handle": "uottawagermanclub",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:world_shakerss": {
+    "campus": "ottawa",
+    "handle": "world_shakerss",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawaphbrigade": {
+    "campus": "ottawa",
+    "handle": "uottawaphbrigade",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:ellss_uottawa": {
+    "campus": "ottawa",
+    "handle": "ellss_uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:afriqcan.uo": {
+    "campus": "ottawa",
+    "handle": "afriqcan.uo",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:coralcoveuottawa": {
+    "campus": "ottawa",
+    "handle": "coralcoveuottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:geegeesfencing": {
+    "campus": "ottawa",
+    "handle": "geegeesfencing",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawaislamicrelief": {
+    "campus": "ottawa",
+    "handle": "uottawaislamicrelief",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uohealthandfitness": {
+    "campus": "ottawa",
+    "handle": "uohealthandfitness",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:chc.uottawa": {
+    "campus": "ottawa",
+    "handle": "chc.uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:tsa.uottawa": {
+    "campus": "ottawa",
+    "handle": "tsa.uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawabsa": {
+    "campus": "ottawa",
+    "handle": "uottawabsa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:heartsforkids_ottawa": {
+    "campus": "ottawa",
+    "handle": "heartsforkids_ottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:nourish_uottawa": {
+    "campus": "ottawa",
+    "handle": "nourish_uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:comitedebat.uottawa": {
+    "campus": "ottawa",
+    "handle": "comitedebat.uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottarun": {
+    "campus": "ottawa",
+    "handle": "uottarun",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:therarerealitiesproject": {
+    "campus": "ottawa",
+    "handle": "therarerealitiesproject",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uoprideclub": {
+    "campus": "ottawa",
+    "handle": "uoprideclub",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uorocketry": {
+    "campus": "ottawa",
+    "handle": "uorocketry",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:misamigoclub": {
+    "campus": "ottawa",
+    "handle": "misamigoclub",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawawrestling": {
+    "campus": "ottawa",
+    "handle": "uottawawrestling",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:ccouottawa": {
+    "campus": "ottawa",
+    "handle": "ccouottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uoheart2heart": {
+    "campus": "ottawa",
+    "handle": "uoheart2heart",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawa.mca.club": {
+    "campus": "ottawa",
+    "handle": "uottawa.mca.club",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uotalkmusic": {
+    "campus": "ottawa",
+    "handle": "uotalkmusic",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uodesidancers": {
+    "campus": "ottawa",
+    "handle": "uodesidancers",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:lsa.uottawa": {
+    "campus": "ottawa",
+    "handle": "lsa.uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawapsa": {
+    "campus": "ottawa",
+    "handle": "uottawapsa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawatsa": {
+    "campus": "ottawa",
+    "handle": "uottawatsa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:hillelottawa": {
+    "campus": "ottawa",
+    "handle": "hillelottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:migrainecanada.uottawa": {
+    "campus": "ottawa",
+    "handle": "migrainecanada.uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:amnestyuottawa": {
+    "campus": "ottawa",
+    "handle": "amnestyuottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawamsu": {
+    "campus": "ottawa",
+    "handle": "uottawamsu",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:tedx.uottawa": {
+    "campus": "ottawa",
+    "handle": "tedx.uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uoswifties": {
+    "campus": "ottawa",
+    "handle": "uoswifties",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawatheatreclub": {
+    "campus": "ottawa",
+    "handle": "uottawatheatreclub",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uoms.msuo": {
+    "campus": "ottawa",
+    "handle": "uoms.msuo",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:hcppottawa": {
+    "campus": "ottawa",
+    "handle": "hcppottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:ftcple.uottawa": {
+    "campus": "ottawa",
+    "handle": "ftcple.uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:muslim.women.collective": {
+    "campus": "ottawa",
+    "handle": "muslim.women.collective",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uopageturners": {
+    "campus": "ottawa",
+    "handle": "uopageturners",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:jdlc_ottawa": {
+    "campus": "ottawa",
+    "handle": "jdlc_ottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uotoothbetold": {
+    "campus": "ottawa",
+    "handle": "uotoothbetold",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:herdefenseuo": {
+    "campus": "ottawa",
+    "handle": "herdefenseuo",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawaoutlaw": {
+    "campus": "ottawa",
+    "handle": "uottawaoutlaw",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:geegees.impact": {
+    "campus": "ottawa",
+    "handle": "geegees.impact",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:rushzetathetaxi": {
+    "campus": "ottawa",
+    "handle": "rushzetathetaxi",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:herhealth.uo": {
+    "campus": "ottawa",
+    "handle": "herhealth.uo",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uo.ksa": {
+    "campus": "ottawa",
+    "handle": "uo.ksa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uomuna_asnuuo": {
+    "campus": "ottawa",
+    "handle": "uomuna_asnuuo",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:stjosephsyoungadultgroup": {
+    "campus": "ottawa",
+    "handle": "stjosephsyoungadultgroup",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:mmao.uottawa": {
+    "campus": "ottawa",
+    "handle": "mmao.uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:c4y.uottawa": {
+    "campus": "ottawa",
+    "handle": "c4y.uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:rwsa.uottawa": {
+    "campus": "ottawa",
+    "handle": "rwsa.uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uo.bioconnect": {
+    "campus": "ottawa",
+    "handle": "uo.bioconnect",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:ohlsa_uottawa": {
+    "campus": "ottawa",
+    "handle": "ohlsa_uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:wiis.uo": {
+    "campus": "ottawa",
+    "handle": "wiis.uo",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:girlupuottawa": {
+    "campus": "ottawa",
+    "handle": "girlupuottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:telferbta": {
+    "campus": "ottawa",
+    "handle": "telferbta",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:adnuottawa": {
+    "campus": "ottawa",
+    "handle": "adnuottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:kbg.ottawa": {
+    "campus": "ottawa",
+    "handle": "kbg.ottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawafossclub": {
+    "campus": "ottawa",
+    "handle": "uottawafossclub",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:cehuo1804": {
+    "campus": "ottawa",
+    "handle": "cehuo1804",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uourbanismeuo": {
+    "campus": "ottawa",
+    "handle": "uourbanismeuo",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawaimprovclub": {
+    "campus": "ottawa",
+    "handle": "uottawaimprovclub",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawaacao": {
+    "campus": "ottawa",
+    "handle": "uottawaacao",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:flavourfulscience.ottawa": {
+    "campus": "ottawa",
+    "handle": "flavourfulscience.ottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawaesports": {
+    "campus": "ottawa",
+    "handle": "uottawaesports",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:osic.uottawa": {
+    "campus": "ottawa",
+    "handle": "osic.uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uojlsa": {
+    "campus": "ottawa",
+    "handle": "uojlsa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uosaa.official": {
+    "campus": "ottawa",
+    "handle": "uosaa.official",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawafieldhockey": {
+    "campus": "ottawa",
+    "handle": "uottawafieldhockey",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:menalsa.uottawa": {
+    "campus": "ottawa",
+    "handle": "menalsa.uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uobloodteam": {
+    "campus": "ottawa",
+    "handle": "uobloodteam",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uomsa.aemuo": {
+    "campus": "ottawa",
+    "handle": "uomsa.aemuo",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:myaxuottawa": {
+    "campus": "ottawa",
+    "handle": "myaxuottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:bipocbusinesssociety": {
+    "campus": "ottawa",
+    "handle": "bipocbusinesssociety",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uo.bpsn": {
+    "campus": "ottawa",
+    "handle": "uo.bpsn",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uo_quadball": {
+    "campus": "ottawa",
+    "handle": "uo_quadball",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uotrading": {
+    "campus": "ottawa",
+    "handle": "uotrading",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:scinapse.uscc": {
+    "campus": "ottawa",
+    "handle": "scinapse.uscc",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawabls": {
+    "campus": "ottawa",
+    "handle": "uottawabls",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:telfer_ac": {
+    "campus": "ottawa",
+    "handle": "telfer_ac",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:herscienceuo": {
+    "campus": "ottawa",
+    "handle": "herscienceuo",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawabhangra": {
+    "campus": "ottawa",
+    "handle": "uottawabhangra",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawaewb": {
+    "campus": "ottawa",
+    "handle": "uottawaewb",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:wethewest223": {
+    "campus": "ottawa",
+    "handle": "wethewest223",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uomsc": {
+    "campus": "ottawa",
+    "handle": "uomsc",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:droitsante.uottawa": {
+    "campus": "ottawa",
+    "handle": "droitsante.uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uodermacare": {
+    "campus": "ottawa",
+    "handle": "uodermacare",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawapvc": {
+    "campus": "ottawa",
+    "handle": "uottawapvc",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:dawahcanada_uo": {
+    "campus": "ottawa",
+    "handle": "dawahcanada_uo",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:malou_uottawa": {
+    "campus": "ottawa",
+    "handle": "malou_uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:hemoglobalottawa": {
+    "campus": "ottawa",
+    "handle": "hemoglobalottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:champions.of.change": {
+    "campus": "ottawa",
+    "handle": "champions.of.change",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawaeds": {
+    "campus": "ottawa",
+    "handle": "uottawaeds",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawa.sels": {
+    "campus": "ottawa",
+    "handle": "uottawa.sels",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:tmauottawa": {
+    "campus": "ottawa",
+    "handle": "tmauottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:theninelivesinitiative": {
+    "campus": "ottawa",
+    "handle": "theninelivesinitiative",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uosfc_caps": {
+    "campus": "ottawa",
+    "handle": "uosfc_caps",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:adsd_uottawa": {
+    "campus": "ottawa",
+    "handle": "adsd_uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:bestbuddies.uottawa": {
+    "campus": "ottawa",
+    "handle": "bestbuddies.uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawausc": {
+    "campus": "ottawa",
+    "handle": "uottawausc",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:alphapiphi_alpha": {
+    "campus": "ottawa",
+    "handle": "alphapiphi_alpha",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:bwil.uottawa": {
+    "campus": "ottawa",
+    "handle": "bwil.uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:rpvuottawarfl": {
+    "campus": "ottawa",
+    "handle": "rpvuottawarfl",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawabeauty": {
+    "campus": "ottawa",
+    "handle": "uottawabeauty",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uobrokenquill": {
+    "campus": "ottawa",
+    "handle": "uobrokenquill",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:ottawatridelta_recruitment": {
+    "campus": "ottawa",
+    "handle": "ottawatridelta_recruitment",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:hla_uottawa": {
+    "campus": "ottawa",
+    "handle": "hla_uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:lalieu.uottawa": {
+    "campus": "ottawa",
+    "handle": "lalieu.uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uoglobalmedicalbrigades": {
+    "campus": "ottawa",
+    "handle": "uoglobalmedicalbrigades",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:tlsa_uottawa": {
+    "campus": "ottawa",
+    "handle": "tlsa_uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uosailingteam": {
+    "campus": "ottawa",
+    "handle": "uosailingteam",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uoheyya": {
+    "campus": "ottawa",
+    "handle": "uoheyya",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawama": {
+    "campus": "ottawa",
+    "handle": "uottawama",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:sim_uottawa": {
+    "campus": "ottawa",
+    "handle": "sim_uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:absauottawa": {
+    "campus": "ottawa",
+    "handle": "absauottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:adc.uottawa": {
+    "campus": "ottawa",
+    "handle": "adc.uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:afduo.uottawa": {
+    "campus": "ottawa",
+    "handle": "afduo.uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uo.merci": {
+    "campus": "ottawa",
+    "handle": "uo.merci",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:aceuottawa": {
+    "campus": "ottawa",
+    "handle": "aceuottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uoboardgames": {
+    "campus": "ottawa",
+    "handle": "uoboardgames",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:youth_phc_uottawa": {
+    "campus": "ottawa",
+    "handle": "youth_phc_uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:accessability.uo": {
+    "campus": "ottawa",
+    "handle": "accessability.uo",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:omac_nehemiah_fellowship": {
+    "campus": "ottawa",
+    "handle": "omac_nehemiah_fellowship",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uodhps": {
+    "campus": "ottawa",
+    "handle": "uodhps",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawatriathlon": {
+    "campus": "ottawa",
+    "handle": "uottawatriathlon",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:trekforteensottawa": {
+    "campus": "ottawa",
+    "handle": "trekforteensottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uobetterhopeclub": {
+    "campus": "ottawa",
+    "handle": "uobetterhopeclub",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uoalss": {
+    "campus": "ottawa",
+    "handle": "uoalss",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uoastro": {
+    "campus": "ottawa",
+    "handle": "uoastro",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:milsa.uo": {
+    "campus": "ottawa",
+    "handle": "milsa.uo",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:econcollective_uo": {
+    "campus": "ottawa",
+    "handle": "econcollective_uo",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawapremed": {
+    "campus": "ottawa",
+    "handle": "uottawapremed",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uossa.aesuo": {
+    "campus": "ottawa",
+    "handle": "uossa.aesuo",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uocupibond": {
+    "campus": "ottawa",
+    "handle": "uocupibond",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:claudeuottawa": {
+    "campus": "ottawa",
+    "handle": "claudeuottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawaboxingclub": {
+    "campus": "ottawa",
+    "handle": "uottawaboxingclub",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawa_cc": {
+    "campus": "ottawa",
+    "handle": "uottawa_cc",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uopoetry": {
+    "campus": "ottawa",
+    "handle": "uopoetry",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:carl.uottawa": {
+    "campus": "ottawa",
+    "handle": "carl.uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:ummsuo_stfpsuo": {
+    "campus": "ottawa",
+    "handle": "ummsuo_stfpsuo",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:insafuottawa": {
+    "campus": "ottawa",
+    "handle": "insafuottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawa.ssa": {
+    "campus": "ottawa",
+    "handle": "uottawa.ssa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uoteamdiabetes": {
+    "campus": "ottawa",
+    "handle": "uoteamdiabetes",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uo_seasonsofjoy": {
+    "campus": "ottawa",
+    "handle": "uo_seasonsofjoy",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:blsa_ottawa": {
+    "campus": "ottawa",
+    "handle": "blsa_ottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:adccuo": {
+    "campus": "ottawa",
+    "handle": "adccuo",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:bioethics.uo": {
+    "campus": "ottawa",
+    "handle": "bioethics.uo",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawa.nmc": {
+    "campus": "ottawa",
+    "handle": "uottawa.nmc",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:ycl_ljc": {
+    "campus": "ottawa",
+    "handle": "ycl_ljc",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:unityforaction": {
+    "campus": "ottawa",
+    "handle": "unityforaction",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:ochuottawa": {
+    "campus": "ottawa",
+    "handle": "ochuottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uo.bsa": {
+    "campus": "ottawa",
+    "handle": "uo.bsa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:igem_uottawa": {
+    "campus": "ottawa",
+    "handle": "igem_uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:fiscal.uottawa": {
+    "campus": "ottawa",
+    "handle": "fiscal.uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:simplyspeak.uo": {
+    "campus": "ottawa",
+    "handle": "simplyspeak.uo",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawatangoclub": {
+    "campus": "ottawa",
+    "handle": "uottawatangoclub",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawassa": {
+    "campus": "ottawa",
+    "handle": "uottawassa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:aecongo.uottawa": {
+    "campus": "ottawa",
+    "handle": "aecongo.uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:aead.uottawa": {
+    "campus": "ottawa",
+    "handle": "aead.uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:cardsforcomfort": {
+    "campus": "ottawa",
+    "handle": "cardsforcomfort",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:lighthouseacf": {
+    "campus": "ottawa",
+    "handle": "lighthouseacf",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:nsbeuottawa": {
+    "campus": "ottawa",
+    "handle": "nsbeuottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:cuoc_off": {
+    "campus": "ottawa",
+    "handle": "cuoc_off",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawawars": {
+    "campus": "ottawa",
+    "handle": "uottawawars",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:glamourgals.uo": {
+    "campus": "ottawa",
+    "handle": "glamourgals.uo",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:kab.uottawa": {
+    "campus": "ottawa",
+    "handle": "kab.uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:ottawatridelta": {
+    "campus": "ottawa",
+    "handle": "ottawatridelta",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawarockclimbers": {
+    "campus": "ottawa",
+    "handle": "uottawarockclimbers",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:etudiants.togolais.uo": {
+    "campus": "ottawa",
+    "handle": "etudiants.togolais.uo",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:rsa.aer.uottawa": {
+    "campus": "ottawa",
+    "handle": "rsa.aer.uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawaprepharmclub": {
+    "campus": "ottawa",
+    "handle": "uottawaprepharmclub",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uosalsa": {
+    "campus": "ottawa",
+    "handle": "uosalsa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uriuottawa": {
+    "campus": "ottawa",
+    "handle": "uriuottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:telferbusinessjournal": {
+    "campus": "ottawa",
+    "handle": "telferbusinessjournal",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:bmes.sibm": {
+    "campus": "ottawa",
+    "handle": "bmes.sibm",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:aedf.uottawa": {
+    "campus": "ottawa",
+    "handle": "aedf.uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:telferfinancesociety": {
+    "campus": "ottawa",
+    "handle": "telferfinancesociety",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:swing_uo": {
+    "campus": "ottawa",
+    "handle": "swing_uo",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:telferwmn": {
+    "campus": "ottawa",
+    "handle": "telferwmn",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:plasticspathway": {
+    "campus": "ottawa",
+    "handle": "plasticspathway",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:projectsmileottawa": {
+    "campus": "ottawa",
+    "handle": "projectsmileottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uoec.2026": {
+    "campus": "ottawa",
+    "handle": "uoec.2026",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:bhs.uottawa": {
+    "campus": "ottawa",
+    "handle": "bhs.uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:beyondthesmileuott": {
+    "campus": "ottawa",
+    "handle": "beyondthesmileuott",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uofoskiandsnow": {
+    "campus": "ottawa",
+    "handle": "uofoskiandsnow",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:pleinair.cml.outdoors": {
+    "campus": "ottawa",
+    "handle": "pleinair.cml.outdoors",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uondp": {
+    "campus": "ottawa",
+    "handle": "uondp",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:plsauottawa": {
+    "campus": "ottawa",
+    "handle": "plsauottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:revival_uottawa": {
+    "campus": "ottawa",
+    "handle": "revival_uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawa_sfmha": {
+    "campus": "ottawa",
+    "handle": "uottawa_sfmha",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawastudentpress": {
+    "campus": "ottawa",
+    "handle": "uottawastudentpress",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:tecdeottawa": {
+    "campus": "ottawa",
+    "handle": "tecdeottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:theshoeboxproject.uottawa": {
+    "campus": "ottawa",
+    "handle": "theshoeboxproject.uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawaibd": {
+    "campus": "ottawa",
+    "handle": "uottawaibd",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uocinemaclub": {
+    "campus": "ottawa",
+    "handle": "uocinemaclub",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uocsclub": {
+    "campus": "ottawa",
+    "handle": "uocsclub",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:bslaottawa": {
+    "campus": "ottawa",
+    "handle": "bslaottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:bagsofpromiseorg": {
+    "campus": "ottawa",
+    "handle": "bagsofpromiseorg",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawamentalhealth": {
+    "campus": "ottawa",
+    "handle": "uottawamentalhealth",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:prd_uottawa": {
+    "campus": "ottawa",
+    "handle": "prd_uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:asa.aea.uo": {
+    "campus": "ottawa",
+    "handle": "asa.aea.uo",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:outdehors": {
+    "campus": "ottawa",
+    "handle": "outdehors",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:tgi.uo": {
+    "campus": "ottawa",
+    "handle": "tgi.uo",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:ottawasigmachi": {
+    "campus": "ottawa",
+    "handle": "ottawasigmachi",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawacamskids": {
+    "campus": "ottawa",
+    "handle": "uottawacamskids",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uo.ccc": {
+    "campus": "ottawa",
+    "handle": "uo.ccc",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:pipettinghottea": {
+    "campus": "ottawa",
+    "handle": "pipettinghottea",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:aef_uottawa": {
+    "campus": "ottawa",
+    "handle": "aef_uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawaanimalrights": {
+    "campus": "ottawa",
+    "handle": "uottawaanimalrights",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:association.des.ivoiriens.uo": {
+    "campus": "ottawa",
+    "handle": "association.des.ivoiriens.uo",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:cymottawa": {
+    "campus": "ottawa",
+    "handle": "cymottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:ivcf.uottawa": {
+    "campus": "ottawa",
+    "handle": "ivcf.uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawacurling": {
+    "campus": "ottawa",
+    "handle": "uottawacurling",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uolupusorg": {
+    "campus": "ottawa",
+    "handle": "uolupusorg",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uopls": {
+    "campus": "ottawa",
+    "handle": "uopls",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uoengiqueers": {
+    "campus": "ottawa",
+    "handle": "uoengiqueers",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:ypacc.uottawa": {
+    "campus": "ottawa",
+    "handle": "ypacc.uottawa",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:uottawamedlife": {
+    "campus": "ottawa",
+    "handle": "uottawamedlife",
+    "discovered_from": "https://hub.seuo-uosu.com/en/clubs-list"
+  },
+  "ottawa:clubs.seuo.uosu": {
+    "campus": "ottawa",
+    "handle": "clubs.seuo.uosu",
+    "discovered_from": "https://www.seuo-uosu.com/services/cas"
+  },
+  "utoronto:uoftsu": {
+    "campus": "utoronto",
+    "handle": "uoftsu",
+    "discovered_from": "https://www.utsu.ca/utsu-clubs-services/"
+  },
+  "western:westernusc": {
+    "campus": "western",
+    "handle": "westernusc",
+    "discovered_from": "https://club-spotlight.ca/"
+  },
+  "western:clubsusc": {
+    "campus": "western",
+    "handle": "clubsusc",
+    "discovered_from": "https://club-spotlight.ca/"
+  },
+  "laurier:lwis_wlu": {
+    "campus": "laurier",
+    "handle": "lwis_wlu",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurierbusinessreview": {
+    "campus": "laurier",
+    "handle": "laurierbusinessreview",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:healthyhawkslaurier": {
+    "campus": "laurier",
+    "handle": "healthyhawkslaurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:polishstudentsassociation.wlu": {
+    "campus": "laurier",
+    "handle": "polishstudentsassociation.wlu",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:realestatewlu": {
+    "campus": "laurier",
+    "handle": "realestatewlu",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:serenityspacewlu": {
+    "campus": "laurier",
+    "handle": "serenityspacewlu",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:muralaurier": {
+    "campus": "laurier",
+    "handle": "muralaurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wlupreotpt": {
+    "campus": "laurier",
+    "handle": "wlupreotpt",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurierfsa": {
+    "campus": "laurier",
+    "handle": "laurierfsa",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurierspanishclub": {
+    "campus": "laurier",
+    "handle": "laurierspanishclub",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurierswish": {
+    "campus": "laurier",
+    "handle": "laurierswish",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:tho_wlu": {
+    "campus": "laurier",
+    "handle": "tho_wlu",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wlu_gssa": {
+    "campus": "laurier",
+    "handle": "wlu_gssa",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:keys4kidswlu": {
+    "campus": "laurier",
+    "handle": "keys4kidswlu",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:lauriersikhadvocacy": {
+    "campus": "laurier",
+    "handle": "lauriersikhadvocacy",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wlu_rotaract": {
+    "campus": "laurier",
+    "handle": "wlu_rotaract",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurierprivatecapital": {
+    "campus": "laurier",
+    "handle": "laurierprivatecapital",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurierbrassensemble": {
+    "campus": "laurier",
+    "handle": "laurierbrassensemble",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurier_spacesociety": {
+    "campus": "laurier",
+    "handle": "laurier_spacesociety",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurier_hsa": {
+    "campus": "laurier",
+    "handle": "laurier_hsa",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:mindsmatterlaurier": {
+    "campus": "laurier",
+    "handle": "mindsmatterlaurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:ltgwlu": {
+    "campus": "laurier",
+    "handle": "ltgwlu",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:goldencrosslaurier": {
+    "campus": "laurier",
+    "handle": "goldencrosslaurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurierbrantfordtheatre": {
+    "campus": "laurier",
+    "handle": "laurierbrantfordtheatre",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:ace.laurier": {
+    "campus": "laurier",
+    "handle": "ace.laurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurierfashionsociety": {
+    "campus": "laurier",
+    "handle": "laurierfashionsociety",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurier.genetics": {
+    "campus": "laurier",
+    "handle": "laurier.genetics",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:filmmakersoflaurier": {
+    "campus": "laurier",
+    "handle": "filmmakersoflaurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:o.w.laurier": {
+    "campus": "laurier",
+    "handle": "o.w.laurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:hrlaurier": {
+    "campus": "laurier",
+    "handle": "hrlaurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurierlaadliyan": {
+    "campus": "laurier",
+    "handle": "laurierlaadliyan",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wlufomsa": {
+    "campus": "laurier",
+    "handle": "wlufomsa",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wusc_wlu": {
+    "campus": "laurier",
+    "handle": "wusc_wlu",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:amplaurier": {
+    "campus": "laurier",
+    "handle": "amplaurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurier4unicef": {
+    "campus": "laurier",
+    "handle": "laurier4unicef",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wlupremedsociety": {
+    "campus": "laurier",
+    "handle": "wlupremedsociety",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:theislandslacs": {
+    "campus": "laurier",
+    "handle": "theislandslacs",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:lauriermoot": {
+    "campus": "laurier",
+    "handle": "lauriermoot",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:lauriereconclub": {
+    "campus": "laurier",
+    "handle": "lauriereconclub",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurierconsultingclub": {
+    "campus": "laurier",
+    "handle": "laurierconsultingclub",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:auslaurier": {
+    "campus": "laurier",
+    "handle": "auslaurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:nsalaurier": {
+    "campus": "laurier",
+    "handle": "nsalaurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wluorigamiclub": {
+    "campus": "laurier",
+    "handle": "wluorigamiclub",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurierpatientoutreachnetwork": {
+    "campus": "laurier",
+    "handle": "laurierpatientoutreachnetwork",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:sew_laurier_waterloo": {
+    "campus": "laurier",
+    "handle": "sew_laurier_waterloo",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wluyouthwellness": {
+    "campus": "laurier",
+    "handle": "wluyouthwellness",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wlunaturalhealth": {
+    "campus": "laurier",
+    "handle": "wlunaturalhealth",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurierdealadvisorygroup": {
+    "campus": "laurier",
+    "handle": "laurierdealadvisorygroup",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wlupreoptometry": {
+    "campus": "laurier",
+    "handle": "wlupreoptometry",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurierbsa": {
+    "campus": "laurier",
+    "handle": "laurierbsa",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:medlife_laurier": {
+    "campus": "laurier",
+    "handle": "medlife_laurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurierprelawsociety": {
+    "campus": "laurier",
+    "handle": "laurierprelawsociety",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wlpa.laurier": {
+    "campus": "laurier",
+    "handle": "wlpa.laurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:belaurier": {
+    "campus": "laurier",
+    "handle": "belaurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:esglaurier": {
+    "campus": "laurier",
+    "handle": "esglaurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:eyecarelaurier": {
+    "campus": "laurier",
+    "handle": "eyecarelaurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurierdrinkdelight": {
+    "campus": "laurier",
+    "handle": "laurierdrinkdelight",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:womeninlawlaurier": {
+    "campus": "laurier",
+    "handle": "womeninlawlaurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurier.vsa": {
+    "campus": "laurier",
+    "handle": "laurier.vsa",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wlumarinebio": {
+    "campus": "laurier",
+    "handle": "wlumarinebio",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wluautismsociety": {
+    "campus": "laurier",
+    "handle": "wluautismsociety",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:lssabrantford": {
+    "campus": "laurier",
+    "handle": "lssabrantford",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurierbiologyassociation": {
+    "campus": "laurier",
+    "handle": "laurierbiologyassociation",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:asiblaurier": {
+    "campus": "laurier",
+    "handle": "asiblaurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:csawlu": {
+    "campus": "laurier",
+    "handle": "csawlu",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wehearthawks": {
+    "campus": "laurier",
+    "handle": "wehearthawks",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wlu_beyondbelief": {
+    "campus": "laurier",
+    "handle": "wlu_beyondbelief",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurier.cs": {
+    "campus": "laurier",
+    "handle": "laurier.cs",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:ahps_wlu": {
+    "campus": "laurier",
+    "handle": "ahps_wlu",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wlutoa": {
+    "campus": "laurier",
+    "handle": "wlutoa",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wluchess": {
+    "campus": "laurier",
+    "handle": "wluchess",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurieryca": {
+    "campus": "laurier",
+    "handle": "laurieryca",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:talwlu": {
+    "campus": "laurier",
+    "handle": "talwlu",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:mocktriallaurier": {
+    "campus": "laurier",
+    "handle": "mocktriallaurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:glamourgalslaurier": {
+    "campus": "laurier",
+    "handle": "glamourgalslaurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:lauriermarketing": {
+    "campus": "laurier",
+    "handle": "lauriermarketing",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wluderma": {
+    "campus": "laurier",
+    "handle": "wluderma",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wic_wlu": {
+    "campus": "laurier",
+    "handle": "wic_wlu",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurier.bsa": {
+    "campus": "laurier",
+    "handle": "laurier.bsa",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:goldenmindswlu": {
+    "campus": "laurier",
+    "handle": "goldenmindswlu",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:theinkcollectivewlu": {
+    "campus": "laurier",
+    "handle": "theinkcollectivewlu",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurier_asa": {
+    "campus": "laurier",
+    "handle": "laurier_asa",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:biotechwlu": {
+    "campus": "laurier",
+    "handle": "biotechwlu",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wluhosa": {
+    "campus": "laurier",
+    "handle": "wluhosa",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:lacc_wlu": {
+    "campus": "laurier",
+    "handle": "lacc_wlu",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wlu.health.hope.humanity": {
+    "campus": "laurier",
+    "handle": "wlu.health.hope.humanity",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wluarchaeologysociety": {
+    "campus": "laurier",
+    "handle": "wluarchaeologysociety",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurierpride": {
+    "campus": "laurier",
+    "handle": "laurierpride",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:psawlu": {
+    "campus": "laurier",
+    "handle": "psawlu",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:lauriergessa": {
+    "campus": "laurier",
+    "handle": "lauriergessa",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:aislaurier": {
+    "campus": "laurier",
+    "handle": "aislaurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wlumedievalstudentssociety": {
+    "campus": "laurier",
+    "handle": "wlumedievalstudentssociety",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurier_gdg": {
+    "campus": "laurier",
+    "handle": "laurier_gdg",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:lauriermusicaltheatre": {
+    "campus": "laurier",
+    "handle": "lauriermusicaltheatre",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wluitalianclub": {
+    "campus": "laurier",
+    "handle": "wluitalianclub",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:esalaurier": {
+    "campus": "laurier",
+    "handle": "esalaurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:surolaurier": {
+    "campus": "laurier",
+    "handle": "surolaurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:isowlaurier": {
+    "campus": "laurier",
+    "handle": "isowlaurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wlu.ggh": {
+    "campus": "laurier",
+    "handle": "wlu.ggh",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wlu.machinelearning": {
+    "campus": "laurier",
+    "handle": "wlu.machinelearning",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wlu.lssa": {
+    "campus": "laurier",
+    "handle": "wlu.lssa",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wlu_bsis": {
+    "campus": "laurier",
+    "handle": "wlu_bsis",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:hillelwaterloolaurier": {
+    "campus": "laurier",
+    "handle": "hillelwaterloolaurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:lauriersales": {
+    "campus": "laurier",
+    "handle": "lauriersales",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:hsabrantford": {
+    "campus": "laurier",
+    "handle": "hsabrantford",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wlu_goldennesr": {
+    "campus": "laurier",
+    "handle": "wlu_goldennesr",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:purpose.wlu": {
+    "campus": "laurier",
+    "handle": "purpose.wlu",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:ieslaurier": {
+    "campus": "laurier",
+    "handle": "ieslaurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurier.whaa": {
+    "campus": "laurier",
+    "handle": "laurier.whaa",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wlupjc": {
+    "campus": "laurier",
+    "handle": "wlupjc",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurierinsurance": {
+    "campus": "laurier",
+    "handle": "laurierinsurance",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:hopespringlaurier": {
+    "campus": "laurier",
+    "handle": "hopespringlaurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wluphilosophyclub": {
+    "campus": "laurier",
+    "handle": "wluphilosophyclub",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurierstempublishingsociety": {
+    "campus": "laurier",
+    "handle": "laurierstempublishingsociety",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:lbmocktrialclub": {
+    "campus": "laurier",
+    "handle": "lbmocktrialclub",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:anatolia.wlu": {
+    "campus": "laurier",
+    "handle": "anatolia.wlu",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wiu_hsgsa": {
+    "campus": "laurier",
+    "handle": "wiu_hsgsa",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:casehacks": {
+    "campus": "laurier",
+    "handle": "casehacks",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wluslp": {
+    "campus": "laurier",
+    "handle": "wluslp",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wluprepharmacy": {
+    "campus": "laurier",
+    "handle": "wluprepharmacy",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wlufrclub": {
+    "campus": "laurier",
+    "handle": "wlufrclub",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:lauriermauritiansoc": {
+    "campus": "laurier",
+    "handle": "lauriermauritiansoc",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:lwma_laurier": {
+    "campus": "laurier",
+    "handle": "lwma_laurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:bsolazaridis": {
+    "campus": "laurier",
+    "handle": "bsolazaridis",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurierisa": {
+    "campus": "laurier",
+    "handle": "laurierisa",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:lauriersupplychain": {
+    "campus": "laurier",
+    "handle": "lauriersupplychain",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:saillaurier": {
+    "campus": "laurier",
+    "handle": "saillaurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:lauriersupportingsickkids": {
+    "campus": "laurier",
+    "handle": "lauriersupportingsickkids",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:lauriersjc": {
+    "campus": "laurier",
+    "handle": "lauriersjc",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wlurelayforlife": {
+    "campus": "laurier",
+    "handle": "wlurelayforlife",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wlucsa": {
+    "campus": "laurier",
+    "handle": "wlucsa",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:flavoursofindia.wlu": {
+    "campus": "laurier",
+    "handle": "flavoursofindia.wlu",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wlu_byc": {
+    "campus": "laurier",
+    "handle": "wlu_byc",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wluhssa": {
+    "campus": "laurier",
+    "handle": "wluhssa",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wlucroatiaaclub": {
+    "campus": "laurier",
+    "handle": "wlucroatiaaclub",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:lauriervetsci": {
+    "campus": "laurier",
+    "handle": "lauriervetsci",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:p2claurier": {
+    "campus": "laurier",
+    "handle": "p2claurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:willaurier": {
+    "campus": "laurier",
+    "handle": "willaurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wlu_kinkouncil": {
+    "campus": "laurier",
+    "handle": "wlu_kinkouncil",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wlu.ukrainians": {
+    "campus": "laurier",
+    "handle": "wlu.ukrainians",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurierpoker": {
+    "campus": "laurier",
+    "handle": "laurierpoker",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:pslaurierchapter": {
+    "campus": "laurier",
+    "handle": "pslaurierchapter",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurierbrantfordstickerclub": {
+    "campus": "laurier",
+    "handle": "laurierbrantfordstickerclub",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:lutsagram": {
+    "campus": "laurier",
+    "handle": "lutsagram",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wluhsa": {
+    "campus": "laurier",
+    "handle": "wluhsa",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:noteworthywlu_": {
+    "campus": "laurier",
+    "handle": "noteworthywlu_",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:awsbuilders.wlu": {
+    "campus": "laurier",
+    "handle": "awsbuilders.wlu",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wlu.csa": {
+    "campus": "laurier",
+    "handle": "wlu.csa",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:same_wlu": {
+    "campus": "laurier",
+    "handle": "same_wlu",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurierhci": {
+    "campus": "laurier",
+    "handle": "laurierhci",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurier_ftg": {
+    "campus": "laurier",
+    "handle": "laurier_ftg",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:culturexchangewlu": {
+    "campus": "laurier",
+    "handle": "culturexchangewlu",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurieralzheimerssociety": {
+    "campus": "laurier",
+    "handle": "laurieralzheimerssociety",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:isablaurierb": {
+    "campus": "laurier",
+    "handle": "isablaurierb",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:lauriercaseteam": {
+    "campus": "laurier",
+    "handle": "lauriercaseteam",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:smlaurier": {
+    "campus": "laurier",
+    "handle": "smlaurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:ecommercelaurier": {
+    "campus": "laurier",
+    "handle": "ecommercelaurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:lsfl.waterloo": {
+    "campus": "laurier",
+    "handle": "lsfl.waterloo",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurier.up": {
+    "campus": "laurier",
+    "handle": "laurier.up",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wluaccounting": {
+    "campus": "laurier",
+    "handle": "wluaccounting",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:servicebusinesslaurier": {
+    "campus": "laurier",
+    "handle": "servicebusinesslaurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurierwim": {
+    "campus": "laurier",
+    "handle": "laurierwim",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:lca_wlu": {
+    "campus": "laurier",
+    "handle": "lca_wlu",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wlu_formula1": {
+    "campus": "laurier",
+    "handle": "wlu_formula1",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurierwics": {
+    "campus": "laurier",
+    "handle": "laurierwics",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurier_flass": {
+    "campus": "laurier",
+    "handle": "laurier_flass",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:p2cbrantford": {
+    "campus": "laurier",
+    "handle": "p2cbrantford",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wluapss": {
+    "campus": "laurier",
+    "handle": "wluapss",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurierinnovationsociety": {
+    "campus": "laurier",
+    "handle": "laurierinnovationsociety",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:businessdesignlaurier": {
+    "campus": "laurier",
+    "handle": "businessdesignlaurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wlu_bswsa": {
+    "campus": "laurier",
+    "handle": "wlu_bswsa",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:isa.wlu": {
+    "campus": "laurier",
+    "handle": "isa.wlu",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurierartshowcase": {
+    "campus": "laurier",
+    "handle": "laurierartshowcase",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:lama.wlu": {
+    "campus": "laurier",
+    "handle": "lama.wlu",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wlufilmsociety": {
+    "campus": "laurier",
+    "handle": "wlufilmsociety",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:sunsethaus.wlu": {
+    "campus": "laurier",
+    "handle": "sunsethaus.wlu",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurieranimalrescue": {
+    "campus": "laurier",
+    "handle": "laurieranimalrescue",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurierfishing": {
+    "campus": "laurier",
+    "handle": "laurierfishing",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurierbtmsa": {
+    "campus": "laurier",
+    "handle": "laurierbtmsa",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurierbrantford_isa": {
+    "campus": "laurier",
+    "handle": "laurierbrantford_isa",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurierdebatesociety": {
+    "campus": "laurier",
+    "handle": "laurierdebatesociety",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wluglobalbrigades": {
+    "campus": "laurier",
+    "handle": "wluglobalbrigades",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:lbpa.wlu": {
+    "campus": "laurier",
+    "handle": "lbpa.wlu",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wlupianoforum": {
+    "campus": "laurier",
+    "handle": "wlupianoforum",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:leadersoflaurier": {
+    "campus": "laurier",
+    "handle": "leadersoflaurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurier_audiology_association": {
+    "campus": "laurier",
+    "handle": "laurier_audiology_association",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:mesa.wlu": {
+    "campus": "laurier",
+    "handle": "mesa.wlu",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurier_cfc": {
+    "campus": "laurier",
+    "handle": "laurier_cfc",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:lazsoc": {
+    "campus": "laurier",
+    "handle": "lazsoc",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurier.auto": {
+    "campus": "laurier",
+    "handle": "laurier.auto",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wlu_fossa": {
+    "campus": "laurier",
+    "handle": "wlu_fossa",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurier_football_club": {
+    "campus": "laurier",
+    "handle": "laurier_football_club",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:kwpetaidclub": {
+    "campus": "laurier",
+    "handle": "kwpetaidclub",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:bollyfusion_wlu": {
+    "campus": "laurier",
+    "handle": "bollyfusion_wlu",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:dillaurier": {
+    "campus": "laurier",
+    "handle": "dillaurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurier_rsa": {
+    "campus": "laurier",
+    "handle": "laurier_rsa",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:startuplaurier": {
+    "campus": "laurier",
+    "handle": "startuplaurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurierlatinos": {
+    "campus": "laurier",
+    "handle": "laurierlatinos",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wlu_ansa": {
+    "campus": "laurier",
+    "handle": "wlu_ansa",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:nsa.wlu": {
+    "campus": "laurier",
+    "handle": "nsa.wlu",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurier_analytics": {
+    "campus": "laurier",
+    "handle": "laurier_analytics",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:bestbuddieslaurier_": {
+    "campus": "laurier",
+    "handle": "bestbuddieslaurier_",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:savethemothers_wlu": {
+    "campus": "laurier",
+    "handle": "savethemothers_wlu",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:brantfordmootcourt": {
+    "campus": "laurier",
+    "handle": "brantfordmootcourt",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wlu.hassa": {
+    "campus": "laurier",
+    "handle": "wlu.hassa",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:uxlaurier": {
+    "campus": "laurier",
+    "handle": "uxlaurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:edsoc.brantford": {
+    "campus": "laurier",
+    "handle": "edsoc.brantford",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:getswabbedwlu": {
+    "campus": "laurier",
+    "handle": "getswabbedwlu",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:strongspinesociety_wlu": {
+    "campus": "laurier",
+    "handle": "strongspinesociety_wlu",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:lpdc.wlu": {
+    "campus": "laurier",
+    "handle": "lpdc.wlu",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:psi.laurier": {
+    "campus": "laurier",
+    "handle": "psi.laurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:lb_cheese": {
+    "campus": "laurier",
+    "handle": "lb_cheese",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:lsflbrantford": {
+    "campus": "laurier",
+    "handle": "lsflbrantford",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:xleratelazaridis": {
+    "campus": "laurier",
+    "handle": "xleratelazaridis",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:lifawlu": {
+    "campus": "laurier",
+    "handle": "lifawlu",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:predentalsociety.laurier": {
+    "campus": "laurier",
+    "handle": "predentalsociety.laurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurierpsychologysociety": {
+    "campus": "laurier",
+    "handle": "laurierpsychologysociety",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:goldenhawkgaming": {
+    "campus": "laurier",
+    "handle": "goldenhawkgaming",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:laurierbrantfordwusc": {
+    "campus": "laurier",
+    "handle": "laurierbrantfordwusc",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:wlu_modelun": {
+    "campus": "laurier",
+    "handle": "wlu_modelun",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:siblaurier": {
+    "campus": "laurier",
+    "handle": "siblaurier",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "laurier:aimforsevawlu": {
+    "campus": "laurier",
+    "handle": "aimforsevawlu",
+    "discovered_from": "https://www.yourstudentsunion.ca/club-listings"
+  },
+  "guelph:csaguelph": {
+    "campus": "guelph",
+    "handle": "csaguelph",
+    "discovered_from": "https://csaonline.ca/services/csa-clubs/"
+  },
+  "guelph:csaclubsguelph": {
+    "campus": "guelph",
+    "handle": "csaclubsguelph",
+    "discovered_from": "https://csaonline.ca/services/csa-clubs/"
+  },
+  "carleton:carleton_future": {
+    "campus": "carleton",
+    "handle": "carleton_future",
+    "discovered_from": "https://students.carleton.ca/services/cusa-clubs/"
+  },
+  "carleton:mycarletonu": {
+    "campus": "carleton",
+    "handle": "mycarletonu",
+    "discovered_from": "https://students.carleton.ca/services/cusa-clubs/"
+  },
+  "brock:brockbusu": {
+    "campus": "brock",
+    "handle": "brockbusu",
+    "discovered_from": "https://www.brockbusu.ca/clubs/browse/"
+  },
+  "lakehead:lusu_tbay": {
+    "campus": "lakehead",
+    "handle": "lusu_tbay",
+    "discovered_from": "https://lusu.ca/clubs/"
+  },
+  "lakehead:lusu_orillia": {
+    "campus": "lakehead",
+    "handle": "lusu_orillia",
+    "discovered_from": "https://lusu.ca/clubs/"
+  },
+  "laurentian:sga_age": {
+    "campus": "laurentian",
+    "handle": "sga_age",
+    "discovered_from": "https://www.sga-age.com/clubs"
+  },
+  "algoma:algomau": {
+    "campus": "algoma",
+    "handle": "algomau",
+    "discovered_from": "https://algomau.ca/students/clubs-associations/student-clubs/"
+  },
+  "ontariotech:ontariotechu": {
+    "campus": "ontariotech",
+    "handle": "ontariotechu",
+    "discovered_from": "https://ontariotechu.ca/current-students/academics/student-organizations/index.php"
+  },
+  "waterloo:saviojosephtv": {
+    "campus": "waterloo",
+    "handle": "saviojosephtv",
+    "discovered_from": "https://wusa.ca/event/savio-joseph/"
+  },
+  "uof:uontario": {
+    "campus": "uof",
+    "handle": "uontario",
+    "discovered_from": "https://jetudie.uontario.ca/experience-etudiante/la-vie-etudiante-a-luof"
+  },
+  "hearst:uhearst": {
+    "campus": "hearst",
+    "handle": "uhearst",
+    "discovered_from": "https://uhearst.ca/vie-etudiante/clubs-et-associations-etudiantes/"
+  },
+  "ocadu:ocadsu": {
+    "campus": "ocadu",
+    "handle": "ocadsu",
+    "discovered_from": "https://www.ocadsu.org/get-involved"
+  },
+  "nipissing:nusutalks": {
+    "campus": "nipissing",
+    "handle": "nusutalks",
+    "discovered_from": "https://www.nusu.com/"
+  },
+  "windsor:uwsa4u": {
+    "campus": "windsor",
+    "handle": "uwsa4u",
+    "discovered_from": "https://www.uwsa.ca/studentgroupslist"
+  },
+  "york:asa_yorku": {
+    "campus": "york",
+    "handle": "asa_yorku",
+    "discovered_from": "https://students.yorku.ca/be-yu/support"
+  },
+  "york:bsip_yu": {
+    "campus": "york",
+    "handle": "bsip_yu",
+    "discovered_from": "https://students.yorku.ca/be-yu/support"
+  },
+  "york:bwbb.yorku": {
+    "campus": "york",
+    "handle": "bwbb.yorku",
+    "discovered_from": "https://students.yorku.ca/be-yu/support"
+  },
+  "york:eysu.yorku": {
+    "campus": "york",
+    "handle": "eysu.yorku",
+    "discovered_from": "https://students.yorku.ca/be-yu/support"
+  },
+  "york:gsayork": {
+    "campus": "york",
+    "handle": "gsayork",
+    "discovered_from": "https://students.yorku.ca/be-yu/support"
+  },
+  "york:glendonafronetw": {
+    "campus": "york",
+    "handle": "glendonafronetw",
+    "discovered_from": "https://students.yorku.ca/be-yu/support"
+  },
+  "york:ssayork": {
+    "campus": "york",
+    "handle": "ssayork",
+    "discovered_from": "https://students.yorku.ca/be-yu/support"
+  },
+  "york:nsayorku": {
+    "campus": "york",
+    "handle": "nsayorku",
+    "discovered_from": "https://students.yorku.ca/be-yu/support"
+  },
+  "york:yorku.uci": {
+    "campus": "york",
+    "handle": "yorku.uci",
+    "discovered_from": "https://students.yorku.ca/be-yu/support"
+  },
+  "york:yubsa": {
+    "campus": "york",
+    "handle": "yubsa",
+    "discovered_from": "https://students.yorku.ca/be-yu/support"
+  },
+  "york:bflyork": {
+    "campus": "york",
+    "handle": "bflyork",
+    "discovered_from": "https://students.yorku.ca/be-yu/support"
+  },
+  "york:cbna.yorku": {
+    "campus": "york",
+    "handle": "cbna.yorku",
+    "discovered_from": "https://students.yorku.ca/be-yu/support"
+  }
+}

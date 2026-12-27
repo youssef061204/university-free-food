@@ -47,6 +47,15 @@ class Listing:
     recurring: str = ""              # e.g. "Every Wednesday" for standing deals
     image: str = ""
     posted_at: str | None = None
+    campus_id: str = "queens"
+    price_cents: int | None = None
+    discount: str = ""
+    category: str = ""
+    verified: str = ""
+    lat: float | None = None
+    lng: float | None = None
+    eligibility: str = ""
+    dietary: list[str] = field(default_factory=list)
 
     def to_dict(self) -> dict:
         return asdict(self)

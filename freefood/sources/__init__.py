@@ -1,7 +1,8 @@
 """Source adapters. Each exposes collect(cfg, http, report) -> list[RawItem]."""
-from . import ams, deals, google_cse, instagram, jsonfeed, quic, reddit, rss, webpages
+from . import club_discovery, ams, deals, google_cse, instagram, jsonfeed, quic, reddit, rss, webpages
 
 ADAPTERS = {
+    "club_discovery": club_discovery.collect,
     "rss": rss.collect,
     "jsonfeed": jsonfeed.collect,
     "quic": quic.collect,

@@ -82,15 +82,15 @@ def collect(cfg: dict, http: Http, report: SourceReport) -> list[RawItem]:
     items = parse_listing(http.get(url).text, url, cfg["id"], datetime.now(TZ).date())
     details: dict[str, str] = {}
     for it in items:
-        if it.title in details or len(details) >= cfg.get("max_detail_pages", 12):
+        if it.url in details or len(details) >= cfg.get("max_detail_pages", 12):
             continue
         try:
-            details[it.title] = parse_detail(http.get(it.url).text)
+            details[it.url] = parse_detail(http.get(it.url).text)
         except Exception as e:
-            details[it.title] = ""
+            details[it.url] = ""
             report.notes.append(f"{it.url}: {e}")
     for it in items:
-        it.text = details.get(it.title, "")
+        it.text = details.get(it.url, "")
         if not it.location:
             it.location = cfg.get("location", "")
     report.notes.append(f"{len(items)} events listed, {len(details)} event pages read")

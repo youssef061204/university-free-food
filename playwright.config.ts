@@ -1,0 +1,2 @@
+﻿import {defineConfig} from '@playwright/test';
+export default defineConfig({testDir:'tests',use:{channel:'chrome',ignoreHTTPSErrors:true,launchOptions:{args:['--enable-unsafe-swiftshader']}},webServer:{command:'npm run dev -- --host 127.0.0.1',url:'http://127.0.0.1:5173',reuseExistingServer:true}});

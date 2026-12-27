@@ -1,85 +1,40 @@
-# 🍕 Kingston Free Food
+# Lunchpin
 
-Free food for Queen's students in Kingston, Ontario, collected automatically every 3 hours from club events,
-campus calendars, Reddit, Instagram and Google, plus a hand-checked list of standing student deals.
+Ontario student food discovery, with a React + TypeScript frontend, MapLibre map and a scheduled Python collector.
 
-- **Website:** a static page in `public/`, hosted on Vercel
-- **Collector:** a Python package in `freefood/`, run by GitHub Actions (`.github/workflows/scrape.yml`)
-- **Data:** `public/data/events.json`, committed by the bot. Each commit triggers a Vercel redeploy.
+**Live site: https://kingston-free-food.vercel.app**
 
-The full build spec is in [SPEC.md](SPEC.md).
+## Local development
 
-## Sources
+- Install Node.js and Python 3.11 or newer.
+- Run npm ci, then npm run dev.
+- Install requirements.txt plus pytest and tzdata in a Python virtual environment.
+- Run python -m pytest -q to verify the collector.
+- Run python -m freefood to refresh public/data/events.json.
+- Run npm run build to create the production site in dist.
+- With the dev server running, run npx playwright test tests/discovery.spec.ts for browser checks.
 
-| Source | How it's collected | Needs setup? |
-|---|---|---|
-| Queen's Events Calendar | Official JSON feed (`/eventscalendar/feed/json/monthly/all`) | No |
-| QUIC events & community lunches | Upcoming-events page + each event's page | No |
-| AMS news | WordPress RSS feed (the AMS events calendar is unused this year, so it's disabled) | No |
-| Reddit (r/queensuniversity, r/KingstonOntario) | Official OAuth API | Yes on GitHub Actions: `REDDIT_CLIENT_ID`, `REDDIT_CLIENT_SECRET` (Reddit blocks anonymous requests from cloud servers; works without keys from a home connection) |
-| Instagram: 33 club accounts, checked **twice a day** | **Official Instagram Graph API** (Business Discovery) | Yes: `IG_ACCESS_TOKEN`, `IG_USER_ID` (handles are already listed in `config/sources.yaml`) |
-| Google | **Programmable Search JSON API** (100 free queries/day) | Yes: `GOOGLE_API_KEY`, `GOOGLE_CSE_ID` |
-| Standing deals | `config/deals.yaml`, hand-checked with source links | Edit the file |
+## Coverage
 
-Instagram and Google are read through their official APIs. Scraping them while logged out breaks their terms and
-gets blocked within days. A source without keys is shown as "not configured" on the site, and the rest keep working.
+The campus directory includes Ontario universities and expandable campus IDs. Queen's retains its original event sources. Waterloo and Ottawa have additional calendar adapters, and curated opportunities are provided for all ten priority universities, including McMaster, Waterloo, TMU and Ottawa. Coverage varies with available source feeds and academic calendars. Campus centers are approximate browsing locations; individual pins require known venue coordinates.
 
-### Turning on Instagram
+Add campus-specific sources to config/sources.yaml, curated offers to config/ontario_deals.yaml, and campus records to public/data/campuses.json. Use official school and merchant pages to verify price, dates, eligibility and location before publication.
 
-1. Turn an Instagram account into a **professional** account and link it to a Facebook Page.
-2. Create a Meta app with *Instagram Graph API* access and generate a long-lived token
-   (`instagram_basic`, `pages_show_list`, `pages_read_engagement`).
-3. Add the repo secrets `IG_ACCESS_TOKEN` and `IG_USER_ID` (the IG business account id).
-4. The club handles live under `instagram.handles` in `config/sources.yaml`. They came from the AMS club directory,
-   the Faith & Spiritual Life club list and Queen's/QUIC pages. Business Discovery can only read **professional**
-   accounts. Personal accounts are listed as notes in the run log.
-5. `every_hours: 12` makes Instagram run twice a day. Between checks, the 3-hourly runs reuse the cached posts in
-   `data/cache/instagram.json`. Adding handles costs about 2 API calls per account per day, well under Meta's limits.
+## Optional integrations
 
-### Turning on Reddit
+The collector supports Instagram Business Discovery using IG_ACCESS_TOKEN and IG_USER_ID, and Reddit using REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET. Missing credentials are visible in source health. The legacy Google search integration is optional and should be retired before its discontinuation. Public calendars and standing offers work without credentials.
 
-At reddit.com/prefs/apps create a **script** app (redirect URI can be `http://localhost`), then add the repo secrets
-`REDDIT_CLIENT_ID` (the id under the app name) and `REDDIT_CLIENT_SECRET`.
+The GitHub Actions workflow refreshes the JSON every three hours. Vercel builds using npm ci and npm run build. No credentials are needed by the browser. Location, saved finds and manual budget amounts are handled locally.
 
-### Turning on Google
+Offers can expire or run out. Always check the linked source before traveling.
 
-Create a Programmable Search Engine (search the whole web) at programmablesearchengine.google.com, enable the
-*Custom Search JSON API* in Google Cloud, then add the repo secrets `GOOGLE_API_KEY` and `GOOGLE_CSE_ID`.
+## Credential-free club discovery
 
-### Adding a source
+The scheduled club discovery source discovers Instagram usernames from public student-union and university directories for the campuses in config/club_directories.yaml. It visits a rotating batch of club/event pages and can render JavaScript directories with anonymous Playwright. It writes the account list and coverage counts to public/data/club-accounts.json, with per-account discovery provenance. New public dated food announcements are classified by the existing pipeline and cached, so rotation does not remove upcoming events.
 
-Any RSS feed → add a `type: rss` entry. Any page with event cards → `type: webpage`. Any WordPress site using
-The Events Calendar (many venues do) → `type: tribe_events`. No code changes needed.
+Install the browser once with `python -m playwright install chromium`. On Linux, use `python -m playwright install --with-deps chromium`. Tesseract is optional on local machines (install it and put it on PATH for event poster OCR). GitHub Actions installs both Chrome and Tesseract automatically.
 
-## How classification works
+Run a focused scan with `python -m freefood --only club_discovery --out data/club-preview.json`. The normal scheduled collector includes this automatically. Every three hours it rotates through directory and club-page queues. Source health reports coverage and restrictions; undiscovered or login-only accounts are not counted as monitored.
 
-`freefood/classify.py` is a transparent phrase scorer:
-"free pizza", "lunch provided", "refreshments will be served", "complimentary…", "community lunch" add points.
-"Food drive", "bring a snack", "bake sale", "gluten-free", "free admission" and job posts subtract points or don't count.
-Deals ("50% off", "BOGO", "student discount", "$5 wings") are a separate category. Each listing publishes its
-reasons, so you can see why it's on the site. Dates come from structured fields when a source has them, otherwise
-from the text ("tomorrow at 1pm", "Tues 5-7pm", "Dec 10 at noon"), read relative to when it was posted.
+Instagram currently publishes a wildcard robots exclusion for automated crawlers and states that automated collection requires permission. The Playwright adapter honors that policy and does not attempt to bypass login, challenge pages, or HTTP rate limits. No Instagram credentials are needed to discover club accounts, check allowed club websites and read dated event announcements hosted by those sites. For Instagram itself, the optional authorized Graph integration remains available if suitable access is later provided.
 
-## Run locally
-
-```bash
-pip install -r requirements.txt pytest
-python -m pytest -q                 # 47 tests, offline (fixtures)
-python -m freefood                  # collect -> public/data/events.json
-python -m freefood --only ams,reddit
-python -m http.server -d public 8000
-```
-
-## Deploy
-
-- **GitHub:** push this repo. The workflow runs on a schedule and can also be started from the Actions tab.
-- **Vercel:** import the repo, with no framework and output directory `public` (already set in `vercel.json`).
-  Each data commit from the bot redeploys the site.
-
-## Etiquette
-
-The collector identifies itself, follows each site's robots.txt `Crawl-delay` (`crawl_delays` in the config:
-10 s for queensu.ca, 600 s for myams.org, so AMS gets one request per run), retries politely, and only reads
-public pages, published feeds and official APIs. If a site owner asks for their source to be removed, set `enabled: false` on that source.
-
-*Independent student project. Not affiliated with Queen's University or the AMS.*

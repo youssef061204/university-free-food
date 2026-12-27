@@ -13,7 +13,7 @@ NOW = datetime(2026, 12, 5, 10, 0, tzinfo=TZ)
 
 
 def test_ams_parser():
-    items = ams.parse_events(json.loads((FIX / "ams_events.json").read_text()), "ams")
+    items = ams.parse_events(json.loads((FIX / "ams_events.json").read_text(encoding="utf-8")), "ams")
     assert len(items) == 4
     first = items[0]
     assert first.title == "Engineering Society Exam Kickoff – Free Pizza!"
@@ -22,18 +22,18 @@ def test_ams_parser():
 
 
 def test_reddit_parser():
-    items = reddit.parse_listing(json.loads((FIX / "reddit.json").read_text()), "reddit")
+    items = reddit.parse_listing(json.loads((FIX / "reddit.json").read_text(encoding="utf-8")), "reddit")
     assert len(items) == 3 and items[0].url.startswith("https://www.reddit.com/r/queensuniversity/")
 
 
 def test_rss_parser():
-    items = rss.parse_feed((FIX / "queens.rss").read_text(), "queens_calendar")
+    items = rss.parse_feed((FIX / "queens.rss").read_text(encoding="utf-8"), "queens_calendar")
     assert [i.title for i in items] == ["Grad Club Coffee Break", "Thesis Writing Workshop"]
     assert "Coffee and snacks provided" in items[0].text
 
 
 def test_instagram_parser():
-    items = instagram.parse_business_discovery(json.loads((FIX / "instagram.json").read_text()), "instagram", "queens_csc")
+    items = instagram.parse_business_discovery(json.loads((FIX / "instagram.json").read_text(encoding="utf-8")), "instagram", "queens_csc")
     assert items[0].organizer == "@queens_csc" and items[0].posted_at is not None
 
 
@@ -46,7 +46,7 @@ def test_webpage_parser_ignores_footer():
 
 
 def test_queens_jsonfeed_parser():
-    items = jsonfeed.parse_feed(json.loads((FIX / "queens_feed.json").read_text()), "queens_calendar")
+    items = jsonfeed.parse_feed(json.loads((FIX / "queens_feed.json").read_text(encoding="utf-8")), "queens_calendar")
     assert len(items) == 19
     dinner = next(i for i in items if "Canterbury" in i.title)
     assert dinner.start.hour == 17 and dinner.end.hour == 19 and "free of charge" in dinner.text
@@ -54,12 +54,12 @@ def test_queens_jsonfeed_parser():
 
 def test_quic_listing_parser():
     from datetime import date
-    items = quic.parse_listing((FIX / "quic_upcoming.html").read_text(), "https://quic.queensu.ca/upcoming-events",
+    items = quic.parse_listing((FIX / "quic_upcoming.html").read_text(encoding="utf-8"), "https://quic.queensu.ca/upcoming-events",
                                "quic", date(2026, 12, 9))
     assert len(items) == 12
     assert items[0].title == "Drop-in Advising with the ISAs" and items[0].start.hour == 10
     assert items[0].url == "https://quic.queensu.ca/drop-advising-isas-905"
-    detail = quic.parse_detail((FIX / "quic_detail.html").read_text())
+    detail = quic.parse_detail((FIX / "quic_detail.html").read_text(encoding="utf-8"))
     assert "hot chocolate" in detail and detail.startswith("Get into the holiday spirit")
 
 
@@ -80,17 +80,17 @@ class FakeHttp:
     def get(self, url, **kw):
         self.calls.append(url)
         if "eventscalendar/feed/json" in url:
-            return FakeResp((FIX / "queens_feed.json").read_text())
+            return FakeResp((FIX / "queens_feed.json").read_text(encoding="utf-8"))
         if url == "https://quic.queensu.ca/upcoming-events":
-            return FakeResp((FIX / "quic_upcoming.html").read_text())
+            return FakeResp((FIX / "quic_upcoming.html").read_text(encoding="utf-8"))
         if url == "https://quic.queensu.ca/wrap-craft-and-celebrate":
-            return FakeResp((FIX / "quic_detail.html").read_text())
+            return FakeResp((FIX / "quic_detail.html").read_text(encoding="utf-8"))
         if url.startswith("https://quic.queensu.ca/"):
             return FakeResp("<html><article><p>Drop in and talk to an advisor.</p></article></html>")
         if url == "https://www.myams.org/feed/":
-            return FakeResp((FIX / "queens.rss").read_text())
+            return FakeResp((FIX / "queens.rss").read_text(encoding="utf-8"))
         if "reddit.com" in url:
-            return FakeResp((FIX / "reddit.json").read_text())
+            return FakeResp((FIX / "reddit.json").read_text(encoding="utf-8"))
         raise ConnectionError(f"offline: {url}")
 
 
@@ -100,7 +100,7 @@ def test_end_to_end(tmp_path, monkeypatch):
     out = tmp_path / "events.json"
     http = FakeHttp()
     doc = pipeline.run(pipeline.ROOT / "config" / "sources.yaml", out, now=NOW, http=http, cache_dir=tmp_path)
-    assert json.loads(out.read_text()) == doc
+    assert json.loads(out.read_text(encoding="utf-8")) == doc
 
     titles = [l["title"] for l in doc["listings"]]
     # Real Queen's calendar item: free dinner with structured time and location
@@ -124,7 +124,7 @@ def test_end_to_end(tmp_path, monkeypatch):
     assert wings["kind"] == "deal"
 
     assert doc["listings"][-1]["recurring"]
-    assert doc["counts"]["recurring"] == len(yaml.safe_load((pipeline.ROOT / "config/deals.yaml").read_text()))
+    assert doc["counts"]["recurring"] == sum(len(yaml.safe_load((pipeline.ROOT / name).read_text(encoding="utf-8"))) for name in ("config/deals.yaml", "config/ontario_deals.yaml"))
 
     status = {s["id"]: s for s in doc["sources"]}
     assert "ams" not in status                               # disabled
@@ -144,7 +144,7 @@ def test_instagram_runs_twice_a_day_with_cache(tmp_path, monkeypatch):
     class IgHttp:
         def get(self, url, **kw):
             calls.append(url)
-            return FakeResp((FIX / "instagram.json").read_text())
+            return FakeResp((FIX / "instagram.json").read_text(encoding="utf-8"))
 
     src = {"id": "instagram", "type": "instagram", "handles": ["queens_csc"], "every_hours": 12}
     rep = pipeline.SourceReport(id="instagram", label="Instagram")

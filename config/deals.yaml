@@ -3,10 +3,13 @@
 # checked it in `verified`; entries older than a term should be rechecked.
 - title: AMS Food Bank
   kind: free_food
+  category: support
   business: Alma Mater Society
   when: Weekly — check AMS for current hours
   details: Free weekly access to fruits, vegetables, grains and proteins for undergraduate, graduate and professional Queen's students. The Good Food Box is also offered through it.
   location: John Deutsch University Centre (JDUC)
+  lat: 44.22810
+  lng: -76.495283
   url: https://www.queensu.ca/studentaffairs/resources/food-access
   verified: "2026-12"
 
@@ -27,11 +30,11 @@
   url: https://www.queensu.ca/studentaffairs/resources/food-access
   verified: "2026-12"
 
-- title: Bulk Barn — 10% student discount
+- title: Bulk Barn — 15% student discount
   kind: deal
   business: Bulk Barn (145 Princess St, 1201 Division St, 830 Norwest Rd)
   when: Every Wednesday
-  details: 10% off on Wednesdays with a student card. Confirm at checkout.
+  details: 15% off on Wednesdays with a student card. Confirm at checkout.
   url: https://www.queensu.ca/studentaffairs/resources/food-access
   verified: "2026-12"
 
@@ -42,3 +45,12 @@
   details: 10% back in PC Optimum points on Tuesdays with a valid student card and PC Optimum card.
   url: https://www.queensu.ca/studentaffairs/resources/food-access
   verified: "2026-12"
+
+- title: PEACH Market
+  kind: deal
+  business: Queen's Food
+  when: Monday, Wednesday and Friday, 11 am–2 pm during fall/winter term
+  details: Pay what you can for prepared meals. Check term dates and availability.
+  location: Queen's University, Kingston
+  url: https://www.queensu.ca/housing-ancillary/responsibility/sustainability/peach-market
+  verified: "2026-12-21"

@@ -1,0 +1,62 @@
+campuses:
+  queens:
+    - https://www.myams.org/clubs/club-directory/
+    - https://www.queensu.ca/faith-and-spiritual-life/community/faith-based-student-clubs
+  waterloo:
+    - https://clubs.wusa.ca/
+    - https://wusa.ca/wusa-clubs/
+    - https://wusa.ca/events/
+  mcmaster:
+    - https://msumcmaster.ca/clubs/clubs-directory/
+    - https://futuresocsci.mcmaster.ca/student-groups/
+    - https://macwelcomeweek.ca/stay-connected/
+  tmu:
+    - https://yourtmsu.ca/groups/
+    - https://exploretmu.torontomu.ca/
+  ottawa:
+    - https://hub.seuo-uosu.com/en/clubs-list
+    - https://www.seuo-uosu.com/services/cas
+  utoronto:
+    - https://www.utsu.ca/utsu-clubs-services/
+    - https://harthouse.ca/events/
+  western:
+    - https://westernusc.ca/clubsweek/
+    - https://club-spotlight.ca/
+  laurier:
+    - https://www.yourstudentsunion.ca/club-listings
+  york:
+    - https://students.yorku.ca/be-yu/support
+    - https://students.yorku.ca/student-communities
+  guelph:
+    - https://csaonline.ca/services/csa-clubs/
+  carleton:
+    - https://admissions.carleton.ca/student-life/clubsandsocieties/
+    - https://students.carleton.ca/services/cusa-clubs/
+  brock:
+    - https://www.brockbusu.ca/clubs/browse/
+  trent:
+    - https://www.trentu.ca/currentstudents/student-clubs
+  lakehead:
+    - https://lusu.ca/clubs/
+  laurentian:
+    - https://www.sga-age.com/clubs
+  algoma:
+    - https://algomau.ca/students/clubs-associations/student-clubs/
+  ontariotech:
+    - https://ontariotechu.ca/current-students/academics/student-organizations/index.php
+  windsor: [https://www.uwsa.ca/studentgroupslist]
+  nipissing: [https://www.nusu.com/]
+  ocadu: [https://www.ocadsu.org/get-involved]
+  hearst: [https://uhearst.ca/vie-etudiante/clubs-et-associations-etudiantes/]
+  uof: [https://jetudie.uontario.ca/experience-etudiante/la-vie-etudiante-a-luof]
+  nosm: [https://www.nosm.ca/education/current-learners/learnersupportservices/booking-an-event/]
+verified_accounts:
+  york:
+    source: https://students.yorku.ca/be-yu/support
+    handles: [asa_yorku, bsip_yu, bwbb.yorku, eysu.yorku, gsayork, glendonafronetw, ssayork, nsayorku, yorku.uci, yubsa, bflyork, cbna.yorku]
+  nipissing:
+    source: https://www.nusu.com/
+    handles: [nusutalks]
+  waterloo:
+    source: https://wusa.ca/wusa-clubs/
+    handles: [wusaclubs, yourwusa]
