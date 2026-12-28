@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-28T06:49:47.157200-05:00",
+ "generated_at": "2026-12-28T17:40:42.205805-05:00",
  "timezone": "America/Toronto",
  "counts": {
-  "free_food": 9,
+  "free_food": 12,
   "deal": 0,
   "recurring": 24
  },
@@ -11,7 +11,7 @@
    "id": "queens_calendar",
    "label": "Queen's Events Calendar",
    "ok": true,
-   "fetched": 42,
+   "fetched": 48,
    "kept": 3,
    "error": "",
    "skipped": "",
@@ -22,7 +22,7 @@
    "label": "QUIC (International Centre)",
    "ok": true,
    "fetched": 12,
-   "kept": 2,
+   "kept": 5,
    "error": "",
    "skipped": "",
    "notes": [
@@ -161,22 +161,21 @@
    "skipped": "",
    "notes": [
     "Instagram automatic profile access restricted by robots.txt; public club websites continue",
-    "878 accounts in 21 campuses; 0 profiles and 17 public pages checked",
-    "queens: directory restricted"
+    "878 accounts in 21 campuses; 0 profiles and 18 public pages checked"
    ]
   }
  ],
  "listings": [
   {
-   "id": "80b1b74eb290",
+   "id": "e5dc449bf2cb",
    "kind": "free_food",
    "title": "Downtown Coffee Shop Meet Up",
-   "summary": "Join the QUIC student staff for a social meet up during the winter closure. Happening 2:00-4:00pm on December 28th and January 3rd. Treats provided and location sent upon registration. All students welcome. Registration for December 28th",
-   "url": "https://quic.queensu.ca/downtown-coffee-shop-meet-5",
+   "summary": "Join the QUIC student staff for a social meet up during the winter closure. Happening 2:00-4:00pm on December 28th and January 3rd. Treats provided and location sent upon registration. All students welcome. Registration for January 3rd",
+   "url": "https://quic.queensu.ca/downtown-coffee-shop-meet-6",
    "source": "quic",
    "source_label": "QUIC (International Centre)",
-   "start": "2026-12-28T14:00:00-05:00",
-   "end": "2026-12-28T16:00:00-05:00",
+   "start": "2027-01-03T14:00:00-05:00",
+   "end": "2027-01-03T16:00:00-05:00",
    "all_day": false,
    "location": "TBD",
    "on_campus": true,
@@ -203,26 +202,131 @@
    "dietary": []
   },
   {
-   "id": "e5dc449bf2cb",
+   "id": "ec12ea93e6fb",
    "kind": "free_food",
-   "title": "Downtown Coffee Shop Meet Up",
-   "summary": "Join the QUIC student staff for a social meet up during the winter closure. Happening 2:00-4:00pm on December 28th and January 3rd. Treats provided and location sent upon registration. All students welcome. Registration for January 3rd",
-   "url": "https://quic.queensu.ca/downtown-coffee-shop-meet-6",
+   "title": "Coffee Chat Drop In at the QUIC",
+   "summary": "Join the QUIC staff for a coffee chat drop in! Come connect with staff, learn about resources, ask questions and get set up for success. Snacks provided and connections to be made.",
+   "url": "https://quic.queensu.ca/coffee-chat-drop-quic",
    "source": "quic",
    "source_label": "QUIC (International Centre)",
-   "start": "2027-01-03T14:00:00-05:00",
-   "end": "2027-01-03T16:00:00-05:00",
+   "start": "2027-01-04T11:00:00-05:00",
+   "end": "2027-01-04T13:00:00-05:00",
    "all_day": false,
-   "location": "TBD",
+   "location": "208 Mitchell Hall - Queen's University International Centre",
    "on_campus": true,
    "organizer": "",
    "foods": [
     "coffee",
-    "treats"
+    "snacks"
+   ],
+   "score": 3.75,
+   "reasons": [
+    "says food is provided/served"
+   ],
+   "recurring": "",
+   "image": "",
+   "posted_at": null,
+   "campus_id": "queens",
+   "price_cents": 0,
+   "discount": "",
+   "category": "event",
+   "verified": "2026-12-28",
+   "lat": null,
+   "lng": null,
+   "eligibility": "",
+   "dietary": []
+  },
+  {
+   "id": "1c83863fd2e3",
+   "kind": "free_food",
+   "title": "QUIC Coffee Chats",
+   "summary": "Join the International Centre for our weekly Coffee Chats—an informal opportunity to connect with our team, meet other students, and engage in meaningful conversations in a welcoming environment. Each session features a different theme, offering students the chance to share their experiences, ask questions, discuss topics that matter to them, and provide feedback in a relaxed setting. Coffee Chats…",
+   "url": "https://quic.queensu.ca/quic-coffee-chats",
+   "source": "quic",
+   "source_label": "QUIC (International Centre)",
+   "start": "2027-01-05T11:00:00-05:00",
+   "end": "2027-01-05T12:00:00-05:00",
+   "all_day": false,
+   "location": "208 Mitchell Hall - Queen's University International Centre",
+   "on_campus": true,
+   "organizer": "",
+   "foods": [
+    "coffee"
    ],
    "score": 3.5,
    "reasons": [
+    "food offered at the event"
+   ],
+   "recurring": "",
+   "image": "",
+   "posted_at": null,
+   "campus_id": "queens",
+   "price_cents": 0,
+   "discount": "",
+   "category": "event",
+   "verified": "2026-12-28",
+   "lat": null,
+   "lng": null,
+   "eligibility": "",
+   "dietary": []
+  },
+  {
+   "id": "55bc7cada937",
+   "kind": "free_food",
+   "title": "Coffee Chat Drop In at the QUIC",
+   "summary": "Join the QUIC staff for a coffee chat drop in! Come connect with staff, learn about resources, ask questions and get set up for success. Snacks provided and connections to be made.",
+   "url": "https://quic.queensu.ca/coffee-chat-drop-quic-0",
+   "source": "quic",
+   "source_label": "QUIC (International Centre)",
+   "start": "2027-01-05T11:00:00-05:00",
+   "end": "2027-01-05T13:00:00-05:00",
+   "all_day": false,
+   "location": "208 Mitchell Hall - Queen's University International Centre",
+   "on_campus": true,
+   "organizer": "",
+   "foods": [
+    "coffee",
+    "snacks"
+   ],
+   "score": 3.75,
+   "reasons": [
     "says food is provided/served"
+   ],
+   "recurring": "",
+   "image": "",
+   "posted_at": null,
+   "campus_id": "queens",
+   "price_cents": 0,
+   "discount": "",
+   "category": "event",
+   "verified": "2026-12-28",
+   "lat": null,
+   "lng": null,
+   "eligibility": "",
+   "dietary": []
+  },
+  {
+   "id": "c0310499cab1",
+   "kind": "free_food",
+   "title": "Learn to Love Winter: Social Services Fair and Soup Lunch",
+   "summary": "Join the QUIC for a social services community fair and soup lunch - come meet representatives from important campus services to learn more and get set on the right foot at Queen's! In addition enjoy some homemade lunch and the oppourtunity to learn more about winter in Canada.",
+   "url": "https://quic.queensu.ca/learn-love-winter-social-services-fair-and-soup-lunch",
+   "source": "quic",
+   "source_label": "QUIC (International Centre)",
+   "start": "2027-01-06T11:30:00-05:00",
+   "end": "2027-01-06T13:00:00-05:00",
+   "all_day": false,
+   "location": "The QUIC (in Mitchell Hall)",
+   "on_campus": true,
+   "organizer": "",
+   "foods": [
+    "soup",
+    "lunch"
+   ],
+   "score": 5.0,
+   "reasons": [
+    "food offered at the event",
+    "classic giveaway event"
    ],
    "recurring": "",
    "image": "",
