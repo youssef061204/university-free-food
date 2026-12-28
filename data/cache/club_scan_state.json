@@ -247,51 +247,63 @@
     },
     "laurier:https://www.yourstudentsunion.ca/news": {
       "campus": "laurier",
-      "url": "https://www.yourstudentsunion.ca/news"
+      "url": "https://www.yourstudentsunion.ca/news",
+      "checked": "2026-12-27T20:20:00.607882-05:00"
     },
     "guelph:https://csaonline.ca/calendar/": {
       "campus": "guelph",
-      "url": "https://csaonline.ca/calendar/"
+      "url": "https://csaonline.ca/calendar/",
+      "checked": "2026-12-27T20:20:00.607882-05:00"
     },
     "guelph:https://csaonline.ca/events/": {
       "campus": "guelph",
-      "url": "https://csaonline.ca/events/"
+      "url": "https://csaonline.ca/events/",
+      "checked": "2026-12-27T20:20:00.607882-05:00"
     },
     "guelph:https://csaonline.ca/events/clubs-days-winter-2027-2/": {
       "campus": "guelph",
-      "url": "https://csaonline.ca/events/clubs-days-winter-2027-2/"
+      "url": "https://csaonline.ca/events/clubs-days-winter-2027-2/",
+      "checked": "2026-12-27T20:20:00.607882-05:00"
     },
     "guelph:https://csaonline.ca/events/clubs-days-winter-2027/": {
       "campus": "guelph",
-      "url": "https://csaonline.ca/events/clubs-days-winter-2027/"
+      "url": "https://csaonline.ca/events/clubs-days-winter-2027/",
+      "checked": "2026-12-27T20:20:00.607882-05:00"
     },
     "carleton:https://admissions.carleton.ca/events": {
       "campus": "carleton",
-      "url": "https://admissions.carleton.ca/events"
+      "url": "https://admissions.carleton.ca/events",
+      "checked": "2026-12-27T20:20:00.607882-05:00"
     },
     "carleton:https://admissions.carleton.ca/events/": {
       "campus": "carleton",
-      "url": "https://admissions.carleton.ca/events/"
+      "url": "https://admissions.carleton.ca/events/",
+      "checked": "2026-12-27T20:20:00.607882-05:00"
     },
     "carleton:https://students.carleton.ca/events/": {
       "campus": "carleton",
-      "url": "https://students.carleton.ca/events/"
+      "url": "https://students.carleton.ca/events/",
+      "checked": "2026-12-27T20:20:00.607882-05:00"
     },
     "carleton:https://students.carleton.ca/news/": {
       "campus": "carleton",
-      "url": "https://students.carleton.ca/news/"
+      "url": "https://students.carleton.ca/news/",
+      "checked": "2026-12-27T20:20:00.607882-05:00"
     },
     "brock:https://www.brockbusu.ca/news/": {
       "campus": "brock",
-      "url": "https://www.brockbusu.ca/news/"
+      "url": "https://www.brockbusu.ca/news/",
+      "checked": "2026-12-27T20:20:00.607882-05:00"
     },
     "lakehead:https://lusu.ca/events/": {
       "campus": "lakehead",
-      "url": "https://lusu.ca/events/"
+      "url": "https://lusu.ca/events/",
+      "checked": "2026-12-27T20:20:00.607882-05:00"
     },
     "laurentian:https://www.sga-age.com/events": {
       "campus": "laurentian",
-      "url": "https://www.sga-age.com/events"
+      "url": "https://www.sga-age.com/events",
+      "checked": "2026-12-27T20:20:00.607882-05:00"
     },
     "algoma:https://algomau.ca/calendar/": {
       "campus": "algoma",
@@ -1040,8 +1052,368 @@
     "ottawa:https://www.seuo-uosu.com/news/an-open-letter-to-oc-transpo-ottawa-city-council-opposition-to-u-pass-fare-increases": {
       "campus": "ottawa",
       "url": "https://www.seuo-uosu.com/news/an-open-letter-to-oc-transpo-ottawa-city-council-opposition-to-u-pass-fare-increases"
+    },
+    "algoma:https://algomathunderbirds.ca/index.aspx": {
+      "campus": "algoma",
+      "url": "https://algomathunderbirds.ca/index.aspx"
+    },
+    "ontariotech:https://forms.ontariotechu.ca/forms/online/view.php": {
+      "campus": "ontariotech",
+      "url": "https://forms.ontariotechu.ca/forms/online/view.php"
+    },
+    "nipissing:https://www.nusu.com/events": {
+      "campus": "nipissing",
+      "url": "https://www.nusu.com/events"
+    },
+    "nipissing:https://www.nusu.com/news": {
+      "campus": "nipissing",
+      "url": "https://www.nusu.com/news"
+    },
+    "laurier:https://www.yourstudentsunion.ca/news/categories/iykyk-newsletters": {
+      "campus": "laurier",
+      "url": "https://www.yourstudentsunion.ca/news/categories/iykyk-newsletters"
+    },
+    "brock:https://www.brockbusu.ca/news/article/8307/Hello-Badgers-and-welcomewelcome-back-to-Brock-University/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/8307/Hello-Badgers-and-welcomewelcome-back-to-Brock-University/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/OUSA-Teaching-Awards-of-Excellence-Winner-Dr-Colleen-Hood/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/OUSA-Teaching-Awards-of-Excellence-Winner-Dr-Colleen-Hood/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/BUSU-hosts-another-event-packed-Wellness-Week-on-campus/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/BUSU-hosts-another-event-packed-Wellness-Week-on-campus/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/Student-Centre-Project-Timeline/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/Student-Centre-Project-Timeline/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/2024-Election-and-Referendum-Results/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/2024-Election-and-Referendum-Results/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/8307/October-Monthly-Report/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/8307/October-Monthly-Report/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/brockimprov/A-Summit-to-Remember/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/brockimprov/A-Summit-to-Remember/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/Existing-Brock-Student-amp-Alumni-Centre-Info-amp-Comparison-Stats/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/Existing-Brock-Student-amp-Alumni-Centre-Info-amp-Comparison-Stats/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/brockimprov/A-Cosy-Night-of-Improv/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/brockimprov/A-Cosy-Night-of-Improv/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/brockimprov/We-hope-you-LOVED-our-Live-Laugh-LOVE-Improv-Show/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/brockimprov/We-hope-you-LOVED-our-Live-Laugh-LOVE-Improv-Show/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/BUSU-wants-to-take-you-out-to-the-ball-game/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/BUSU-wants-to-take-you-out-to-the-ball-game/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/Open-Letter-Consent-Awareness-Week/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/Open-Letter-Consent-Awareness-Week/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/OUSA-Spring-GA-wrap-up/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/OUSA-Spring-GA-wrap-up/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/Students-Advocating-for-Students/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/Students-Advocating-for-Students/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/Ready-Set-BadgerFest/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/Ready-Set-BadgerFest/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/BUSU-hosts-Food-Security-Week/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/BUSU-hosts-Food-Security-Week/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/Election-results-are-in/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/Election-results-are-in/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/BUSU-collecting-non-perishable-food-items-to-support-Brock-students-in-need/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/BUSU-collecting-non-perishable-food-items-to-support-Brock-students-in-need/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/7025/November-Monthly-Update/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/7025/November-Monthly-Update/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/7023/November-Monthly-Update/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/7023/November-Monthly-Update/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/Students-faculty-and-staff-are-invited-to-indulge-in-Hot-Breakfast-in-Union-Station/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/Students-faculty-and-staff-are-invited-to-indulge-in-Hot-Breakfast-in-Union-Station/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/7025/Your-Voice-Your-Vote/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/7025/Your-Voice-Your-Vote/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/Praise-for-Dr-Jianbo-Gao-2026-OUSA-Teacher-of-Excellence-Award-Winner/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/Praise-for-Dr-Jianbo-Gao-2026-OUSA-Teacher-of-Excellence-Award-Winner/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/BUSU-Leads-the-Charge-on-Student-Issues-while-Hosting-the-2024-OUSA-General-Assembly/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/BUSU-Leads-the-Charge-on-Student-Issues-while-Hosting-the-2024-OUSA-General-Assembly/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/BUSU-Board-Advances-Governance-Oversight-and-Student-Focused-Decisions/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/BUSU-Board-Advances-Governance-Oversight-and-Student-Focused-Decisions/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/7025/BUSU-Responds-to-Provincial-New-Funding-Model-Updated-Tuition-and-OSAP-Framework-Announcement/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/7025/BUSU-Responds-to-Provincial-New-Funding-Model-Updated-Tuition-and-OSAP-Framework-Announcement/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/BUSU-Responds-to-Provincial-New-Funding-Model-Updated-Tuition-and-OSAP-Framework-Announcement/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/BUSU-Responds-to-Provincial-New-Funding-Model-Updated-Tuition-and-OSAP-Framework-Announcement/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/BUSUs-Wellness-Week-offers-students-free-events-and-wellness-opportunities/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/BUSUs-Wellness-Week-offers-students-free-events-and-wellness-opportunities/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/BUSU-are-proud-supporters-of-the-World-University-Service-of-Canada-WUSC-refugee-program/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/BUSU-are-proud-supporters-of-the-World-University-Service-of-Canada-WUSC-refugee-program/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/8307/November-Monthly-Update/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/8307/November-Monthly-Update/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/Student-Centre-FAQs/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/Student-Centre-FAQs/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/Free-legal-support-available-to-students/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/Free-legal-support-available-to-students/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/BUSU-cuts-Student-Alumni-Centre-waste-by-70-per-cent/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/BUSU-cuts-Student-Alumni-Centre-waste-by-70-per-cent/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/brockimprov/A-Great-Start-for-Improv-Shows/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/brockimprov/A-Great-Start-for-Improv-Shows/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/OUSA-GA-Wrap-Up/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/OUSA-GA-Wrap-Up/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/7025/VPEA-Update-SeptOct/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/7025/VPEA-Update-SeptOct/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/BUSU-is-looking-for-new-WUSC-Committee-recruits/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/BUSU-is-looking-for-new-WUSC-Committee-recruits/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/BUSU-invites-students-to-start-conversations-with-elected-representatives/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/BUSU-invites-students-to-start-conversations-with-elected-representatives/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/7105/An-open-letter-to-the-Provincial-Minister-of-Finance-Peter-Bethlenfavy/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/7105/An-open-letter-to-the-Provincial-Minister-of-Finance-Peter-Bethlenfavy/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/Annual-Report-2021-22/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/Annual-Report-2021-22/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/BadgerFest24/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/BadgerFest24/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/brockimprov/A-City-Worth-of-Laughs/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/brockimprov/A-City-Worth-of-Laughs/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/BUSU-is-proud-to-announce-the-2024-OUSA-Teaching-Award-of-Excellence-Winner-Dr-DiBiase/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/BUSU-is-proud-to-announce-the-2024-OUSA-Teaching-Award-of-Excellence-Winner-Dr-DiBiase/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/Food-First-Program-brings-free-food-events-to-Brock-Students/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/Food-First-Program-brings-free-food-events-to-Brock-Students/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/BUSU-Clubs-takes-centre-stage/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/BUSU-Clubs-takes-centre-stage/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/8307/President-Monthly-Report-September/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/8307/President-Monthly-Report-September/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/BadgerFest-Big-Ticket-Concert-Returns-to-Campus-Bigger-and-Better-Than-Ever/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/BadgerFest-Big-Ticket-Concert-Returns-to-Campus-Bigger-and-Better-Than-Ever/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/7025/2025-OUSA-General-Assembly-GA-Wrap-Up/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/7025/2025-OUSA-General-Assembly-GA-Wrap-Up/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/7025/BUSU-advocates-for-a-better-safer-student-experience/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/7025/BUSU-advocates-for-a-better-safer-student-experience/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/Celebrating-BUSU-Clubs/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/Celebrating-BUSU-Clubs/"
+    },
+    "brock:https://www.brockbusu.ca/news/rss/0/subtree/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/rss/0/subtree/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/BUSU-will-once-again-offer-a-Free-Legal-Clinic-for-Brock-Students/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/BUSU-will-once-again-offer-a-Free-Legal-Clinic-for-Brock-Students/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/BUSU-Mental-Health-Coverage-Increased-100-Per-Cent/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/BUSU-Mental-Health-Coverage-Increased-100-Per-Cent/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/BrockTVs-Render-This-Film-Festival-Celebrates-Student-Filmmaking/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/BrockTVs-Render-This-Film-Festival-Celebrates-Student-Filmmaking/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/Ready-Set-BadgerFest2025/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/Ready-Set-BadgerFest2025/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/BUSU-Elections-101/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/BUSU-Elections-101/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/Student-Executives-attend-the-CASA-Foundations-Conference/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/Student-Executives-attend-the-CASA-Foundations-Conference/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/Students-are-encouraged-to-collect-their-Universal-Bus-Pass-during-BadgerFest/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/Students-are-encouraged-to-collect-their-Universal-Bus-Pass-during-BadgerFest/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/BUSU-Launches-Food-Security-Week-Event-Series/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/BUSU-Launches-Food-Security-Week-Event-Series/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/BUSU-Clubs-celebrate-the-end-of-year-with-a-night-of-recognition-and-community/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/BUSU-Clubs-celebrate-the-end-of-year-with-a-night-of-recognition-and-community/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/BUSU-is-offering-students-the-opportunity-to-destress-kick-back-and-have-some-fun-during-Wellness/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/BUSU-is-offering-students-the-opportunity-to-destress-kick-back-and-have-some-fun-during-Wellness/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/BUSU-and-ZOOMZOOM-have-Partnered-Again-to-Provide-Safe-Rides-Home-During-Exam-Season/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/BUSU-and-ZOOMZOOM-have-Partnered-Again-to-Provide-Safe-Rides-Home-During-Exam-Season/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/BrockTV-Honoured-for-Best-Webcast-Production-at-OUA-Banquet/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/BrockTV-Honoured-for-Best-Webcast-Production-at-OUA-Banquet/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/BadgerFest-begins-this-Sunday-What-do-you-need-to-know/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/BadgerFest-begins-this-Sunday-What-do-you-need-to-know/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/Olajumoke-Shobowale-takes-home-first-place-during-Brocks-Got-Talent-Finale/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/Olajumoke-Shobowale-takes-home-first-place-during-Brocks-Got-Talent-Finale/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/7023/VPUA-AugustSeptember-Monthly-Update/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/7023/VPUA-AugustSeptember-Monthly-Update/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/BUSU-attends-the-OUSA-Fall-GA-this-past-weekend-to-advocate-for-a-better-safer-student-experience/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/BUSU-attends-the-OUSA-Fall-GA-this-past-weekend-to-advocate-for-a-better-safer-student-experience/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/7023/October-Monthly-Update/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/7023/October-Monthly-Update/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/Frost-Week-is-the-Coolest-Time-of-the-Year/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/Frost-Week-is-the-Coolest-Time-of-the-Year/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/8315/November-Monthly-Update/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/8315/November-Monthly-Update/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/7025/OUSA-end-of-year-Recap/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/7025/OUSA-end-of-year-Recap/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/Brock-University-Students-Union-Vice-President-Aaditya-Gupta-Named-2025-Co-op-Student-of-the-Year/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/Brock-University-Students-Union-Vice-President-Aaditya-Gupta-Named-2025-Co-op-Student-of-the-Year/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/7025/November-Monthly-Article/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/7025/November-Monthly-Article/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/Niagara-Community-Legal-Clinic-NCLC-is-now-available-to-Brock-Students/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/Niagara-Community-Legal-Clinic-NCLC-is-now-available-to-Brock-Students/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/BUSU-Announces-Leadership-Transition-Current-General-Manager-Departs-as-New-GM-Steps-In/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/BUSU-Announces-Leadership-Transition-Current-General-Manager-Departs-as-New-GM-Steps-In/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/BrockTVs-Render-This-Festival-a-huge-success/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/BrockTVs-Render-This-Festival-a-huge-success/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/brockimprov/Spook-Season-at-its-BEST/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/brockimprov/Spook-Season-at-its-BEST/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/7025/VPEA-Monthly-Report-September/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/7025/VPEA-Monthly-Report-September/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/Pizza-with-Politicians-your-chance-to-engage-with-local-leaders/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/Pizza-with-Politicians-your-chance-to-engage-with-local-leaders/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/BUSU-has-Brock-Students-Covered-with-Comprehensive-Health-Plan/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/BUSU-has-Brock-Students-Covered-with-Comprehensive-Health-Plan/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/BUSU-Announces-OUSA-Teaching-Award-Winner-Professor-Lee-Martin/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/BUSU-Announces-OUSA-Teaching-Award-Winner-Professor-Lee-Martin/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/BUSU-Board-of-Directors-Holds-Meeting-to-Advance-Governance-Sustainability-and-Executive-Recruitme/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/BUSU-Board-of-Directors-Holds-Meeting-to-Advance-Governance-Sustainability-and-Executive-Recruitme/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/Bridging-the-Gap-BUSU-Event-Opens-Conversations-Between-Students-and-Local-Politicians/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/Bridging-the-Gap-BUSU-Event-Opens-Conversations-Between-Students-and-Local-Politicians/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/7025/October-Monthly-Report/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/7025/October-Monthly-Report/"
+    },
+    "brock:https://www.brockbusu.ca/news/article/6013/Learn-about-The-New-Building/": {
+      "campus": "brock",
+      "url": "https://www.brockbusu.ca/news/article/6013/Learn-about-The-New-Building/"
     }
   },
-  "directory_cursor": 24,
+  "directory_cursor": 30,
   "seen_posts": {}
 }
