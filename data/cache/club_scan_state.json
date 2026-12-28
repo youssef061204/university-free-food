@@ -307,51 +307,63 @@
     },
     "algoma:https://algomau.ca/calendar/": {
       "campus": "algoma",
-      "url": "https://algomau.ca/calendar/"
+      "url": "https://algomau.ca/calendar/",
+      "checked": "2026-12-28T06:50:01.191483-05:00"
     },
     "algoma:https://algomau.ca/news/": {
       "campus": "algoma",
-      "url": "https://algomau.ca/news/"
+      "url": "https://algomau.ca/news/",
+      "checked": "2026-12-28T06:50:01.191483-05:00"
     },
     "queens:https://tmaqueens.weebly.com/": {
       "campus": "queens",
-      "url": "https://tmaqueens.weebly.com/"
+      "url": "https://tmaqueens.weebly.com/",
+      "checked": "2026-12-28T06:50:01.191483-05:00"
     },
     "waterloo:https://wusa.ca/event/fruit-and-veggie-market-january-20/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/event/fruit-and-veggie-market-january-20/"
+      "url": "https://wusa.ca/event/fruit-and-veggie-market-january-20/",
+      "checked": "2026-12-28T06:50:01.191483-05:00"
     },
     "mcmaster:https://macsites.mcmaster.ca": {
       "campus": "mcmaster",
-      "url": "https://macsites.mcmaster.ca"
+      "url": "https://macsites.mcmaster.ca",
+      "checked": "2026-12-28T06:50:01.191483-05:00"
     },
     "waterloo:https://wusa.ca/events/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/events/"
+      "url": "https://wusa.ca/events/",
+      "checked": "2026-12-28T06:50:01.191483-05:00"
     },
     "waterloo:https://wusa.ca/events/tag/yourwusa/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/events/tag/yourwusa/"
+      "url": "https://wusa.ca/events/tag/yourwusa/",
+      "checked": "2026-12-28T06:50:01.191483-05:00"
     },
     "waterloo:https://wusa.ca/events/tag/campus-life-fair/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/events/tag/campus-life-fair/"
+      "url": "https://wusa.ca/events/tag/campus-life-fair/",
+      "checked": "2026-12-28T06:50:01.191483-05:00"
     },
     "waterloo:https://wusa.ca/events/tag/events/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/events/tag/events/"
+      "url": "https://wusa.ca/events/tag/events/",
+      "checked": "2026-12-28T06:50:01.191483-05:00"
     },
     "waterloo:https://wusa.ca/events/category/advocacy/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/events/category/advocacy/"
+      "url": "https://wusa.ca/events/category/advocacy/",
+      "checked": "2026-12-28T06:50:01.191483-05:00"
     },
     "waterloo:https://wusa.ca/events/category/mates/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/events/category/mates/"
+      "url": "https://wusa.ca/events/category/mates/",
+      "checked": "2026-12-28T06:50:01.191483-05:00"
     },
     "waterloo:https://wusa.ca/events/category/raise/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/events/category/raise/"
+      "url": "https://wusa.ca/events/category/raise/",
+      "checked": "2026-12-28T06:50:01.191483-05:00"
     },
     "waterloo:https://wusa.ca/events/tag/wusa/": {
       "campus": "waterloo",
@@ -1412,8 +1424,164 @@
     "brock:https://www.brockbusu.ca/news/article/6013/Learn-about-The-New-Building/": {
       "campus": "brock",
       "url": "https://www.brockbusu.ca/news/article/6013/Learn-about-The-New-Building/"
+    },
+    "ocadu:https://www.ocadsu.org/events/annual-events": {
+      "campus": "ocadu",
+      "url": "https://www.ocadsu.org/events/annual-events"
+    },
+    "ocadu:https://www.ocadsu.org/events/events": {
+      "campus": "ocadu",
+      "url": "https://www.ocadsu.org/events/events"
+    },
+    "nosm:https://www.nosm.ca/category/news/media-release/": {
+      "campus": "nosm",
+      "url": "https://www.nosm.ca/category/news/media-release/"
+    },
+    "nosm:https://www.nosm.ca/news/": {
+      "campus": "nosm",
+      "url": "https://www.nosm.ca/news/"
+    },
+    "nosm:https://www.nosm.ca/news/celebrating-excellence/": {
+      "campus": "nosm",
+      "url": "https://www.nosm.ca/news/celebrating-excellence/"
+    },
+    "algoma:https://algomau.ca/calendar/add-event/": {
+      "campus": "algoma",
+      "url": "https://algomau.ca/calendar/add-event/"
+    },
+    "algoma:https://algomau.ca/news/from-campus-roots-to-grade-3-how-jordan-trudeau-found-his-calling-in-the-classroom/": {
+      "campus": "algoma",
+      "url": "https://algomau.ca/news/from-campus-roots-to-grade-3-how-jordan-trudeau-found-his-calling-in-the-classroom/"
+    },
+    "algoma:https://algomau.ca/news/algoma-university-business-students-develop-real-world-growth-strategies-for-community-organizations/": {
+      "campus": "algoma",
+      "url": "https://algomau.ca/news/algoma-university-business-students-develop-real-world-growth-strategies-for-community-organizations/"
+    },
+    "algoma:https://algomau.ca/news/algoma-universitys-new-master-of-applied-artificial-intelligence-focuses-on-solving-real-world-problems/": {
+      "campus": "algoma",
+      "url": "https://algomau.ca/news/algoma-universitys-new-master-of-applied-artificial-intelligence-focuses-on-solving-real-world-problems/"
+    },
+    "algoma:https://algomau.ca/news/algoma-university-advances-research-in-quantum-computing-to-address-emerging-cybersecurity-challenges/": {
+      "campus": "algoma",
+      "url": "https://algomau.ca/news/algoma-university-advances-research-in-quantum-computing-to-address-emerging-cybersecurity-challenges/"
+    },
+    "algoma:https://algomau.ca/news/algoma-universitys-international-collaboration-challenges-a-long-standing-hypothesis-on-the-evolution-of-terrestrial-plants/": {
+      "campus": "algoma",
+      "url": "https://algomau.ca/news/algoma-universitys-international-collaboration-challenges-a-long-standing-hypothesis-on-the-evolution-of-terrestrial-plants/"
+    },
+    "algoma:https://algomau.ca/news/algoma-university-invites-community-leaders-to-join-the-board-of-governors/": {
+      "campus": "algoma",
+      "url": "https://algomau.ca/news/algoma-university-invites-community-leaders-to-join-the-board-of-governors/"
+    },
+    "algoma:https://algomau.ca/news/algoma-university-observational-astrophysicist-uses-data-from-nasas-james-webb-space-telescope-to-advance-star-formation-theory/": {
+      "campus": "algoma",
+      "url": "https://algomau.ca/news/algoma-university-observational-astrophysicist-uses-data-from-nasas-james-webb-space-telescope-to-advance-star-formation-theory/"
+    },
+    "algoma:https://algomau.ca/news/building-a-career-and-community-right-at-home-holly-reynolds-cpa/": {
+      "campus": "algoma",
+      "url": "https://algomau.ca/news/building-a-career-and-community-right-at-home-holly-reynolds-cpa/"
+    },
+    "mcmaster:https://macsites.mcmaster.ca/news/": {
+      "campus": "mcmaster",
+      "url": "https://macsites.mcmaster.ca/news/"
+    },
+    "waterloo:https://wusa.ca/events/tag/yourwusa/list/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/yourwusa/list/"
+    },
+    "waterloo:https://wusa.ca/events/tag/yourwusa/photo/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/yourwusa/photo/"
+    },
+    "waterloo:https://wusa.ca/events/tag/yourwusa/today/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/yourwusa/today/"
+    },
+    "waterloo:https://wusa.ca/events/tag/yourwusa/month/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/yourwusa/month/"
+    },
+    "waterloo:https://wusa.ca/events/tag/campus-life-fair/list/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/campus-life-fair/list/"
+    },
+    "waterloo:https://wusa.ca/events/tag/campus-life-fair/month/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/campus-life-fair/month/"
+    },
+    "waterloo:https://wusa.ca/events/tag/campus-life-fair/photo/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/campus-life-fair/photo/"
+    },
+    "waterloo:https://wusa.ca/events/tag/campus-life-fair/today/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/campus-life-fair/today/"
+    },
+    "waterloo:https://wusa.ca/events/tag/events/list/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/events/list/"
+    },
+    "waterloo:https://wusa.ca/events/tag/events/today/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/events/today/"
+    },
+    "waterloo:https://wusa.ca/events/tag/events/photo/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/events/photo/"
+    },
+    "waterloo:https://wusa.ca/events/tag/events/month/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/events/month/"
+    },
+    "waterloo:https://wusa.ca/events/category/advocacy/photo/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/category/advocacy/photo/"
+    },
+    "waterloo:https://wusa.ca/events/category/advocacy/month/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/category/advocacy/month/"
+    },
+    "waterloo:https://wusa.ca/events/category/advocacy/list/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/category/advocacy/list/"
+    },
+    "waterloo:https://wusa.ca/events/category/advocacy/today/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/category/advocacy/today/"
+    },
+    "waterloo:https://wusa.ca/events/category/mates/photo/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/category/mates/photo/"
+    },
+    "waterloo:https://wusa.ca/events/category/mates/list/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/category/mates/list/"
+    },
+    "waterloo:https://wusa.ca/events/category/mates/today/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/category/mates/today/"
+    },
+    "waterloo:https://wusa.ca/events/category/mates/month/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/category/mates/month/"
+    },
+    "waterloo:https://wusa.ca/events/category/raise/photo/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/category/raise/photo/"
+    },
+    "waterloo:https://wusa.ca/events/category/raise/month/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/category/raise/month/"
+    },
+    "waterloo:https://wusa.ca/events/category/raise/list/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/category/raise/list/"
+    },
+    "waterloo:https://wusa.ca/events/category/raise/today/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/category/raise/today/"
     }
   },
-  "directory_cursor": 30,
+  "directory_cursor": 2,
   "seen_posts": {}
 }

@@ -4383,5 +4383,10 @@
     "campus": "western",
     "handle": "westernusc_events",
     "discovered_from": "https://westernusc.ca/events/"
+  },
+  "mcmaster:mcmastermps": {
+    "campus": "mcmaster",
+    "handle": "mcmastermps",
+    "discovered_from": "https://macsites.mcmaster.ca"
   }
 }

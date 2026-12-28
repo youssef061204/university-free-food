@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-27T20:20:00.607882-05:00",
+  "generated_at": "2026-12-28T06:50:01.191483-05:00",
   "instagram_public_access": false,
   "profiles_checked_this_run": 0,
-  "public_pages_checked_this_run": 14,
+  "public_pages_checked_this_run": 17,
   "counts": {
     "queens": 33,
     "waterloo": 4,
-    "mcmaster": 241,
+    "mcmaster": 242,
     "tmu": 3,
     "ottawa": 341,
     "utoronto": 1,
@@ -2018,6 +2018,11 @@
       "campus": "mcmaster",
       "handle": "mcmastermoot",
       "discovered_from": "https://futuresocsci.mcmaster.ca/student-groups/"
+    },
+    {
+      "campus": "mcmaster",
+      "handle": "mcmastermps",
+      "discovered_from": "https://macsites.mcmaster.ca"
     },
     {
       "campus": "mcmaster",
