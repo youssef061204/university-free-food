@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-29T12:28:55.591237-05:00",
+ "generated_at": "2026-12-29T18:46:03.176602-05:00",
  "timezone": "America/Toronto",
  "counts": {
-  "free_food": 12,
+  "free_food": 13,
   "deal": 0,
   "recurring": 24
  },
@@ -12,7 +12,7 @@
    "label": "Queen's Events Calendar",
    "ok": true,
    "fetched": 51,
-   "kept": 3,
+   "kept": 4,
    "error": "",
    "skipped": "",
    "notes": []
@@ -161,11 +161,8 @@
    "skipped": "",
    "notes": [
     "Instagram automatic profile access restricted by robots.txt; public club websites continue",
-    "878 accounts in 21 campuses; 0 profiles and 14 public pages checked",
-    "york: directory restricted",
-    "york: directory restricted",
-    "guelph: directory restricted",
-    "utoronto: HTTPError"
+    "878 accounts in 21 campuses; 0 profiles and 13 public pages checked",
+    "trent: HTTPError"
    ]
   }
  ],
@@ -584,6 +581,41 @@
    "verified": "2026-12-29",
    "lat": 43.47202,
    "lng": -80.54507,
+   "eligibility": "",
+   "dietary": []
+  },
+  {
+   "id": "3f5448784301",
+   "kind": "free_food",
+   "title": "Let's Chat Reception",
+   "summary": "Connect with university and community partners over light refreshments as we celebrate Global Community Engagement Day at Queen’s.In celebration of Global Community Engagement Day, the Queen’s Community Engagement team invites you to join us for our Let’s Chat Reception, an informal gathering to foster connections, share experiences, and celebrate the power of community engagement.Enjoy a light lu…",
+   "url": "https://www.queensu.ca/eventscalendar/events/let-s-chat-reception",
+   "source": "queens_calendar",
+   "source_label": "Queen's Events Calendar",
+   "start": "2027-01-28T12:30:00-05:00",
+   "end": "2027-01-28T14:00:00-05:00",
+   "all_day": false,
+   "location": "Mitchell Hall - Rose Events Commons",
+   "on_campus": true,
+   "organizer": "",
+   "foods": [
+    "refreshments",
+    "lunch"
+   ],
+   "score": 3.25,
+   "reasons": [
+    "food offered at the event"
+   ],
+   "recurring": "",
+   "image": "",
+   "posted_at": null,
+   "campus_id": "queens",
+   "price_cents": 0,
+   "discount": "",
+   "category": "event",
+   "verified": "2026-12-29",
+   "lat": null,
+   "lng": null,
    "eligibility": "",
    "dietary": []
   },

@@ -273,37 +273,37 @@
     "carleton:https://admissions.carleton.ca/events": {
       "campus": "carleton",
       "url": "https://admissions.carleton.ca/events",
-      "checked": "2026-12-27T20:20:00.607882-05:00"
+      "checked": "2026-12-29T18:46:16.090682-05:00"
     },
     "carleton:https://admissions.carleton.ca/events/": {
       "campus": "carleton",
       "url": "https://admissions.carleton.ca/events/",
-      "checked": "2026-12-27T20:20:00.607882-05:00"
+      "checked": "2026-12-29T18:46:16.090682-05:00"
     },
     "carleton:https://students.carleton.ca/events/": {
       "campus": "carleton",
       "url": "https://students.carleton.ca/events/",
-      "checked": "2026-12-27T20:20:00.607882-05:00"
+      "checked": "2026-12-29T18:46:16.090682-05:00"
     },
     "carleton:https://students.carleton.ca/news/": {
       "campus": "carleton",
       "url": "https://students.carleton.ca/news/",
-      "checked": "2026-12-27T20:20:00.607882-05:00"
+      "checked": "2026-12-29T18:46:16.090682-05:00"
     },
     "brock:https://www.brockbusu.ca/news/": {
       "campus": "brock",
       "url": "https://www.brockbusu.ca/news/",
-      "checked": "2026-12-27T20:20:00.607882-05:00"
+      "checked": "2026-12-29T18:46:16.090682-05:00"
     },
     "lakehead:https://lusu.ca/events/": {
       "campus": "lakehead",
       "url": "https://lusu.ca/events/",
-      "checked": "2026-12-27T20:20:00.607882-05:00"
+      "checked": "2026-12-29T18:46:16.090682-05:00"
     },
     "laurentian:https://www.sga-age.com/events": {
       "campus": "laurentian",
       "url": "https://www.sga-age.com/events",
-      "checked": "2026-12-27T20:20:00.607882-05:00"
+      "checked": "2026-12-29T18:46:16.090682-05:00"
     },
     "algoma:https://algomau.ca/calendar/": {
       "campus": "algoma",
@@ -322,11 +322,13 @@
     },
     "waterloo:https://wusa.ca/event/fruit-and-veggie-market-january-20/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/event/fruit-and-veggie-market-january-20/"
+      "url": "https://wusa.ca/event/fruit-and-veggie-market-january-20/",
+      "checked": "2026-12-29T18:46:16.090682-05:00"
     },
     "mcmaster:https://macsites.mcmaster.ca": {
       "campus": "mcmaster",
-      "url": "https://macsites.mcmaster.ca"
+      "url": "https://macsites.mcmaster.ca",
+      "checked": "2026-12-29T18:46:16.090682-05:00"
     },
     "waterloo:https://wusa.ca/events/": {
       "campus": "waterloo",
@@ -365,15 +367,18 @@
     },
     "waterloo:https://wusa.ca/events/tag/wusa/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/events/tag/wusa/"
+      "url": "https://wusa.ca/events/tag/wusa/",
+      "checked": "2026-12-29T18:46:16.090682-05:00"
     },
     "waterloo:https://wusa.ca/events/tag/get-involved/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/events/tag/get-involved/"
+      "url": "https://wusa.ca/events/tag/get-involved/",
+      "checked": "2026-12-29T18:46:16.090682-05:00"
     },
     "waterloo:https://wusa.ca/events/category/glow-centre/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/events/category/glow-centre/"
+      "url": "https://wusa.ca/events/category/glow-centre/",
+      "checked": "2026-12-29T18:46:16.090682-05:00"
     },
     "waterloo:https://wusa.ca/events/tag/campus-resources/": {
       "campus": "waterloo",
@@ -1580,6 +1585,6 @@
       "url": "https://wusa.ca/events/category/raise/today/"
     }
   },
-  "directory_cursor": 20,
+  "directory_cursor": 26,
   "seen_posts": {}
 }
