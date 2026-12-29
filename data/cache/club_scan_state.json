@@ -67,51 +67,63 @@
     },
     "waterloo:https://wusa.ca/event/wusa-elections-nominations-open/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/event/wusa-elections-nominations-open/"
+      "url": "https://wusa.ca/event/wusa-elections-nominations-open/",
+      "checked": "2026-12-29T02:22:25.159389-05:00"
     },
     "waterloo:https://wusa.ca/events/list/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/events/list/"
+      "url": "https://wusa.ca/events/list/",
+      "checked": "2026-12-29T02:22:25.159389-05:00"
     },
     "waterloo:https://wusa.ca/events/month/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/events/month/"
+      "url": "https://wusa.ca/events/month/",
+      "checked": "2026-12-29T02:22:25.159389-05:00"
     },
     "waterloo:https://wusa.ca/events/photo/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/events/photo/"
+      "url": "https://wusa.ca/events/photo/",
+      "checked": "2026-12-29T02:22:25.159389-05:00"
     },
     "waterloo:https://wusa.ca/events/photo/page/2/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/events/photo/page/2/"
+      "url": "https://wusa.ca/events/photo/page/2/",
+      "checked": "2026-12-29T02:22:25.159389-05:00"
     },
     "waterloo:https://wusa.ca/events/today/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/events/today/"
+      "url": "https://wusa.ca/events/today/",
+      "checked": "2026-12-29T02:22:25.159389-05:00"
     },
     "waterloo:https://wusa.ca/news/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/news/"
+      "url": "https://wusa.ca/news/",
+      "checked": "2026-12-29T02:22:25.159389-05:00"
     },
     "mcmaster:https://msumcmaster.ca/clubs/bridges/": {
       "campus": "mcmaster",
-      "url": "https://msumcmaster.ca/clubs/bridges/"
+      "url": "https://msumcmaster.ca/clubs/bridges/",
+      "checked": "2026-12-29T02:22:25.159389-05:00"
     },
     "mcmaster:https://msumcmaster.ca/clubs/clubs-advisory-council-2/": {
       "campus": "mcmaster",
-      "url": "https://msumcmaster.ca/clubs/clubs-advisory-council-2/"
+      "url": "https://msumcmaster.ca/clubs/clubs-advisory-council-2/",
+      "checked": "2026-12-29T02:22:25.159389-05:00"
     },
     "mcmaster:https://msumcmaster.ca/clubs/events-calendar/": {
       "campus": "mcmaster",
-      "url": "https://msumcmaster.ca/clubs/events-calendar/"
+      "url": "https://msumcmaster.ca/clubs/events-calendar/",
+      "checked": "2026-12-29T02:22:25.159389-05:00"
     },
     "mcmaster:https://msumcmaster.ca/clubs/merchandise/": {
       "campus": "mcmaster",
-      "url": "https://msumcmaster.ca/clubs/merchandise/"
+      "url": "https://msumcmaster.ca/clubs/merchandise/",
+      "checked": "2026-12-29T02:22:25.159389-05:00"
     },
     "mcmaster:https://msumcmaster.ca/clubs/resources/": {
       "campus": "mcmaster",
-      "url": "https://msumcmaster.ca/clubs/resources/"
+      "url": "https://msumcmaster.ca/clubs/resources/",
+      "checked": "2026-12-29T02:22:25.159389-05:00"
     },
     "mcmaster:https://macwelcomeweek.ca/events/": {
       "campus": "mcmaster",
@@ -119,8 +131,7 @@
     },
     "tmu:https://yourtmsu.ca/events": {
       "campus": "tmu",
-      "url": "https://yourtmsu.ca/events",
-      "checked": "2026-12-27T08:36:00.886418-05:00"
+      "url": "https://yourtmsu.ca/events"
     },
     "tmu:https://exploretmu.torontomu.ca/event/320942": {
       "campus": "tmu",
@@ -144,8 +155,7 @@
     },
     "tmu:https://exploretmu.torontomu.ca/events": {
       "campus": "tmu",
-      "url": "https://exploretmu.torontomu.ca/events",
-      "checked": "2026-12-27T08:36:00.886418-05:00"
+      "url": "https://exploretmu.torontomu.ca/events"
     },
     "tmu:https://exploretmu.torontomu.ca/news/14222": {
       "campus": "tmu",
@@ -194,13 +204,11 @@
     },
     "ottawa:https://www.seuo-uosu.com/news": {
       "campus": "ottawa",
-      "url": "https://www.seuo-uosu.com/news",
-      "checked": "2026-12-27T14:52:40.655422-05:00"
+      "url": "https://www.seuo-uosu.com/news"
     },
     "utoronto:https://www.utsu.ca/events/": {
       "campus": "utoronto",
-      "url": "https://www.utsu.ca/events/",
-      "checked": "2026-12-27T14:52:40.655422-05:00"
+      "url": "https://www.utsu.ca/events/"
     },
     "western:https://westernusc.ca/clubs/club-resources/": {
       "campus": "western",
@@ -1567,6 +1575,6 @@
       "url": "https://wusa.ca/events/category/raise/today/"
     }
   },
-  "directory_cursor": 8,
+  "directory_cursor": 14,
   "seen_posts": {}
 }
