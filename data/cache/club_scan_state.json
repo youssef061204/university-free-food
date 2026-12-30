@@ -3,12 +3,12 @@
     "waterloo:https://wusa.ca/clubs/clubs-and-societies-days-registration/": {
       "campus": "waterloo",
       "url": "https://wusa.ca/clubs/clubs-and-societies-days-registration/",
-      "checked": "2026-12-28T17:40:55.887078-05:00"
+      "checked": "2026-12-30T12:08:34.567760-05:00"
     },
     "waterloo:https://wusa.ca/clubs/volunteer-awards/": {
       "campus": "waterloo",
       "url": "https://wusa.ca/clubs/volunteer-awards/",
-      "checked": "2026-12-28T17:40:55.887078-05:00"
+      "checked": "2026-12-30T12:08:34.567760-05:00"
     },
     "waterloo:https://wusa.ca/event/campus-life-fair/": {
       "campus": "waterloo",
@@ -318,7 +318,7 @@
     "queens:https://tmaqueens.weebly.com/": {
       "campus": "queens",
       "url": "https://tmaqueens.weebly.com/",
-      "checked": "2026-12-28T06:50:01.191483-05:00"
+      "checked": "2026-12-30T12:08:34.567760-05:00"
     },
     "waterloo:https://wusa.ca/event/fruit-and-veggie-market-january-20/": {
       "campus": "waterloo",
@@ -432,39 +432,48 @@
     },
     "waterloo:https://wusa.ca/events/tag/clayandcreate/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/events/tag/clayandcreate/"
+      "url": "https://wusa.ca/events/tag/clayandcreate/",
+      "checked": "2026-12-30T12:08:34.567760-05:00"
     },
     "waterloo:https://wusa.ca/events/tag/warmwinterwelcome/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/events/tag/warmwinterwelcome/"
+      "url": "https://wusa.ca/events/tag/warmwinterwelcome/",
+      "checked": "2026-12-30T12:08:34.567760-05:00"
     },
     "waterloo:https://wusa.ca/events/tag/firstdaybites/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/events/tag/firstdaybites/"
+      "url": "https://wusa.ca/events/tag/firstdaybites/",
+      "checked": "2026-12-30T12:08:34.567760-05:00"
     },
     "waterloo:https://wusa.ca/events/category/food-event/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/events/category/food-event/"
+      "url": "https://wusa.ca/events/category/food-event/",
+      "checked": "2026-12-30T12:08:34.567760-05:00"
     },
     "waterloo:https://wusa.ca/event/yalda-night-celebration/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/event/yalda-night-celebration/"
+      "url": "https://wusa.ca/event/yalda-night-celebration/",
+      "checked": "2026-12-30T12:08:34.567760-05:00"
     },
     "waterloo:https://wusa.ca/events/tag/saviojosephlive/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/events/tag/saviojosephlive/"
+      "url": "https://wusa.ca/events/tag/saviojosephlive/",
+      "checked": "2026-12-30T12:08:34.567760-05:00"
     },
     "waterloo:https://wusa.ca/events/tag/silent-disco/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/events/tag/silent-disco/"
+      "url": "https://wusa.ca/events/tag/silent-disco/",
+      "checked": "2026-12-30T12:08:34.567760-05:00"
     },
     "waterloo:https://wusa.ca/events/category/the-bomber/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/events/category/the-bomber/"
+      "url": "https://wusa.ca/events/category/the-bomber/",
+      "checked": "2026-12-30T12:08:34.567760-05:00"
     },
     "waterloo:https://wusa.ca/events/tag/wintervibes/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/events/tag/wintervibes/"
+      "url": "https://wusa.ca/events/tag/wintervibes/",
+      "checked": "2026-12-30T12:08:34.567760-05:00"
     },
     "waterloo:https://wusa.ca/events/tag/skatingwiththestars/": {
       "campus": "waterloo",
@@ -1593,8 +1602,144 @@
     "waterloo:https://wusa.ca/events/category/raise/today/": {
       "campus": "waterloo",
       "url": "https://wusa.ca/events/category/raise/today/"
+    },
+    "waterloo:https://wusa.ca/events/tag/clayandcreate/month/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/clayandcreate/month/"
+    },
+    "waterloo:https://wusa.ca/events/tag/clayandcreate/list/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/clayandcreate/list/"
+    },
+    "waterloo:https://wusa.ca/events/tag/clayandcreate/today/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/clayandcreate/today/"
+    },
+    "waterloo:https://wusa.ca/events/tag/clayandcreate/photo/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/clayandcreate/photo/"
+    },
+    "waterloo:https://wusa.ca/events/tag/warmwinterwelcome/today/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/warmwinterwelcome/today/"
+    },
+    "waterloo:https://wusa.ca/events/tag/warmwinterwelcome/month/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/warmwinterwelcome/month/"
+    },
+    "waterloo:https://wusa.ca/events/tag/warmwinterwelcome/photo/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/warmwinterwelcome/photo/"
+    },
+    "waterloo:https://wusa.ca/events/tag/warmwinterwelcome/list/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/warmwinterwelcome/list/"
+    },
+    "waterloo:https://wusa.ca/events/tag/firstdaybites/month/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/firstdaybites/month/"
+    },
+    "waterloo:https://wusa.ca/events/tag/firstdaybites/list/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/firstdaybites/list/"
+    },
+    "waterloo:https://wusa.ca/events/tag/firstdaybites/photo/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/firstdaybites/photo/"
+    },
+    "waterloo:https://wusa.ca/events/tag/firstdaybites/today/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/firstdaybites/today/"
+    },
+    "waterloo:https://wusa.ca/events/category/food-event/month/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/category/food-event/month/"
+    },
+    "waterloo:https://wusa.ca/events/category/food-event/photo/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/category/food-event/photo/"
+    },
+    "waterloo:https://wusa.ca/events/category/food-event/list/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/category/food-event/list/"
+    },
+    "waterloo:https://wusa.ca/events/category/food-event/today/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/category/food-event/today/"
+    },
+    "waterloo:https://wusa.ca/events/tag/isaw/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/isaw/"
+    },
+    "waterloo:https://wusa.ca/events/tag/psa/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/psa/"
+    },
+    "waterloo:https://wusa.ca/events/tag/saviojosephlive/month/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/saviojosephlive/month/"
+    },
+    "waterloo:https://wusa.ca/events/tag/saviojosephlive/photo/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/saviojosephlive/photo/"
+    },
+    "waterloo:https://wusa.ca/events/tag/saviojosephlive/today/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/saviojosephlive/today/"
+    },
+    "waterloo:https://wusa.ca/events/tag/saviojosephlive/list/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/saviojosephlive/list/"
+    },
+    "waterloo:https://wusa.ca/events/tag/silent-disco/photo/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/silent-disco/photo/"
+    },
+    "waterloo:https://wusa.ca/events/tag/silent-disco/list/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/silent-disco/list/"
+    },
+    "waterloo:https://wusa.ca/events/tag/silent-disco/today/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/silent-disco/today/"
+    },
+    "waterloo:https://wusa.ca/events/tag/silent-disco/month/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/silent-disco/month/"
+    },
+    "waterloo:https://wusa.ca/events/category/the-bomber/photo/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/category/the-bomber/photo/"
+    },
+    "waterloo:https://wusa.ca/events/category/the-bomber/today/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/category/the-bomber/today/"
+    },
+    "waterloo:https://wusa.ca/events/category/the-bomber/month/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/category/the-bomber/month/"
+    },
+    "waterloo:https://wusa.ca/events/category/the-bomber/list/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/category/the-bomber/list/"
+    },
+    "waterloo:https://wusa.ca/events/tag/wintervibes/today/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/wintervibes/today/"
+    },
+    "waterloo:https://wusa.ca/events/tag/wintervibes/list/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/wintervibes/list/"
+    },
+    "waterloo:https://wusa.ca/events/tag/wintervibes/photo/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/wintervibes/photo/"
+    },
+    "waterloo:https://wusa.ca/events/tag/wintervibes/month/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/wintervibes/month/"
     }
   },
-  "directory_cursor": 32,
+  "directory_cursor": 4,
   "seen_posts": {}
 }

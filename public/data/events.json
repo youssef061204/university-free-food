@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-30T01:47:11.413996-05:00",
+ "generated_at": "2026-12-30T12:08:18.269573-05:00",
  "timezone": "America/Toronto",
  "counts": {
-  "free_food": 13,
+  "free_food": 14,
   "deal": 0,
   "recurring": 24
  },
@@ -92,10 +92,10 @@
   {
    "id": "waterloo_events",
    "label": "Waterloo WUSA events",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://wusa.ca/wp-json/tribe/events/v1/events?start_date=2026-12-30&end_date=2027-01-20&per_page=50&page=1",
+   "ok": true,
+   "fetched": 12,
+   "kept": 3,
+   "error": "",
    "skipped": "",
    "notes": []
   },
@@ -161,7 +161,8 @@
    "skipped": "",
    "notes": [
     "Instagram automatic profile access restricted by robots.txt; public club websites continue",
-    "878 accounts in 21 campuses; 0 profiles and 8 public pages checked"
+    "878 accounts in 21 campuses; 0 profiles and 17 public pages checked",
+    "queens: directory restricted"
    ]
   }
  ],
@@ -406,7 +407,7 @@
    "price_cents": 0,
    "discount": "",
    "category": "event",
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "lat": 43.47202,
    "lng": -80.54507,
    "eligibility": "",
@@ -509,7 +510,42 @@
    "price_cents": 0,
    "discount": "",
    "category": "event",
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
+   "lat": null,
+   "lng": null,
+   "eligibility": "",
+   "dietary": []
+  },
+  {
+   "id": "33754b0e4484",
+   "kind": "free_food",
+   "title": "Change Engine: Live Competition Night",
+   "summary": "Get a Front Row Seat to Student Innovation Love Dragon’s Den or Shark Tank? This One’s for You! Ever wondered what it takes to turn an idea into real change? Come cheer on your fellow students at The Change Engine Competition , where student-led ideas take centre stage. Think Dragon’s Den , but with a Waterloo twist. Student teams will pitch innovative projects tackling real issues on campus and c…",
+   "url": "https://wusa.ca/event/change-engine-live-competition-night/",
+   "source": "waterloo_events",
+   "source_label": "Waterloo WUSA events",
+   "start": "2027-01-20T17:00:00-05:00",
+   "end": "2027-01-20T19:00:00-05:00",
+   "all_day": false,
+   "location": "SLC Black &amp; Gold Room, Student Life Centre, 200 University Ave W",
+   "on_campus": false,
+   "organizer": "",
+   "foods": [
+    "refreshments"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "says 'free <food>'",
+    "food offered at the event"
+   ],
+   "recurring": "",
+   "image": "https://wusa.ca/wp-content/uploads/2025/09/ChangeEngine_Web.png",
+   "posted_at": null,
+   "campus_id": "waterloo",
+   "price_cents": 0,
+   "discount": "",
+   "category": "event",
+   "verified": "2026-12-30",
    "lat": null,
    "lng": null,
    "eligibility": "",
