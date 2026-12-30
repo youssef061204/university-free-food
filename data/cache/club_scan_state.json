@@ -308,12 +308,12 @@
     "algoma:https://algomau.ca/calendar/": {
       "campus": "algoma",
       "url": "https://algomau.ca/calendar/",
-      "checked": "2026-12-28T06:50:01.191483-05:00"
+      "checked": "2026-12-30T01:47:25.326199-05:00"
     },
     "algoma:https://algomau.ca/news/": {
       "campus": "algoma",
       "url": "https://algomau.ca/news/",
-      "checked": "2026-12-28T06:50:01.191483-05:00"
+      "checked": "2026-12-30T01:47:25.326199-05:00"
     },
     "queens:https://tmaqueens.weebly.com/": {
       "campus": "queens",
@@ -382,43 +382,53 @@
     },
     "waterloo:https://wusa.ca/events/tag/campus-resources/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/events/tag/campus-resources/"
+      "url": "https://wusa.ca/events/tag/campus-resources/",
+      "checked": "2026-12-30T01:47:25.326199-05:00"
     },
     "waterloo:https://wusa.ca/events/category/food-support-service/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/events/category/food-support-service/"
+      "url": "https://wusa.ca/events/category/food-support-service/",
+      "checked": "2026-12-30T01:47:25.326199-05:00"
     },
     "waterloo:https://wusa.ca/events/category/wusa-thrift/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/events/category/wusa-thrift/"
+      "url": "https://wusa.ca/events/category/wusa-thrift/",
+      "checked": "2026-12-30T01:47:25.326199-05:00"
     },
     "waterloo:https://wusa.ca/events/category/icsn/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/events/category/icsn/"
+      "url": "https://wusa.ca/events/category/icsn/",
+      "checked": "2026-12-30T01:47:25.326199-05:00"
     },
     "waterloo:https://wusa.ca/events/category/centre-for-academic-policy-support-caps/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/events/category/centre-for-academic-policy-support-caps/"
+      "url": "https://wusa.ca/events/category/centre-for-academic-policy-support-caps/",
+      "checked": "2026-12-30T01:47:25.326199-05:00"
     },
     "waterloo:https://wusa.ca/events/category/bike-centre/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/events/category/bike-centre/"
+      "url": "https://wusa.ca/events/category/bike-centre/",
+      "checked": "2026-12-30T01:47:25.326199-05:00"
     },
     "waterloo:https://wusa.ca/events/category/off-campus-community/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/events/category/off-campus-community/"
+      "url": "https://wusa.ca/events/category/off-campus-community/",
+      "checked": "2026-12-30T01:47:25.326199-05:00"
     },
     "waterloo:https://wusa.ca/events/category/womens-centre/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/events/category/womens-centre/"
+      "url": "https://wusa.ca/events/category/womens-centre/",
+      "checked": "2026-12-30T01:47:25.326199-05:00"
     },
     "waterloo:https://wusa.ca/events/category/welcome-week/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/events/category/welcome-week/"
+      "url": "https://wusa.ca/events/category/welcome-week/",
+      "checked": "2026-12-30T01:47:25.326199-05:00"
     },
     "waterloo:https://wusa.ca/events/tag/wusawelcomeweek/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/events/tag/wusawelcomeweek/"
+      "url": "https://wusa.ca/events/tag/wusawelcomeweek/",
+      "checked": "2026-12-30T01:47:25.326199-05:00"
     },
     "waterloo:https://wusa.ca/events/tag/clayandcreate/": {
       "campus": "waterloo",
@@ -1585,6 +1595,6 @@
       "url": "https://wusa.ca/events/category/raise/today/"
     }
   },
-  "directory_cursor": 26,
+  "directory_cursor": 32,
   "seen_posts": {}
 }
