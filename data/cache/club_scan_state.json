@@ -157,7 +157,8 @@
     },
     "tmu:https://exploretmu.torontomu.ca/events": {
       "campus": "tmu",
-      "url": "https://exploretmu.torontomu.ca/events"
+      "url": "https://exploretmu.torontomu.ca/events",
+      "checked": "2026-12-31T12:23:10.805463-05:00"
     },
     "tmu:https://exploretmu.torontomu.ca/news/14222": {
       "campus": "tmu",
@@ -206,40 +207,48 @@
     },
     "ottawa:https://www.seuo-uosu.com/news": {
       "campus": "ottawa",
-      "url": "https://www.seuo-uosu.com/news"
+      "url": "https://www.seuo-uosu.com/news",
+      "checked": "2026-12-31T12:23:10.805463-05:00"
     },
     "utoronto:https://www.utsu.ca/events/": {
       "campus": "utoronto",
-      "url": "https://www.utsu.ca/events/"
+      "url": "https://www.utsu.ca/events/",
+      "checked": "2026-12-31T12:23:10.805463-05:00"
     },
     "western:https://westernusc.ca/clubs/club-resources/": {
       "campus": "western",
-      "url": "https://westernusc.ca/clubs/club-resources/"
+      "url": "https://westernusc.ca/clubs/club-resources/",
+      "checked": "2026-12-31T12:23:10.805463-05:00"
     },
     "western:https://westernusc.ca/clubs/contact": {
       "campus": "western",
-      "url": "https://westernusc.ca/clubs/contact"
+      "url": "https://westernusc.ca/clubs/contact",
+      "checked": "2026-12-31T12:23:10.805463-05:00"
     },
     "western:https://westernusc.ca/clubs/events/": {
       "campus": "western",
-      "url": "https://westernusc.ca/clubs/events/"
+      "url": "https://westernusc.ca/clubs/events/",
+      "checked": "2026-12-31T12:23:10.805463-05:00"
     },
     "western:https://westernusc.ca/clubs/join-a-club/": {
       "campus": "western",
-      "url": "https://westernusc.ca/clubs/join-a-club/"
+      "url": "https://westernusc.ca/clubs/join-a-club/",
+      "checked": "2026-12-31T12:23:10.805463-05:00"
     },
     "western:https://westernusc.ca/events/": {
       "campus": "western",
-      "url": "https://westernusc.ca/events/"
+      "url": "https://westernusc.ca/events/",
+      "checked": "2026-12-31T12:23:10.805463-05:00"
     },
     "western:https://westernusc.ca/events/our-venues/": {
       "campus": "western",
-      "url": "https://westernusc.ca/events/our-venues/"
+      "url": "https://westernusc.ca/events/our-venues/",
+      "checked": "2026-12-31T12:23:10.805463-05:00"
     },
     "laurier:https://www.yourstudentsunion.ca/news": {
       "campus": "laurier",
       "url": "https://www.yourstudentsunion.ca/news",
-      "checked": "2026-12-29T12:29:09.024354-05:00"
+      "checked": "2026-12-31T12:23:10.805463-05:00"
     },
     "guelph:https://csaonline.ca/calendar/": {
       "campus": "guelph",
@@ -264,22 +273,20 @@
     "carleton:https://admissions.carleton.ca/events": {
       "campus": "carleton",
       "url": "https://admissions.carleton.ca/events",
-      "checked": "2026-12-29T18:46:16.090682-05:00"
+      "checked": "2026-12-31T12:23:10.805463-05:00"
     },
     "carleton:https://admissions.carleton.ca/events/": {
       "campus": "carleton",
       "url": "https://admissions.carleton.ca/events/",
-      "checked": "2026-12-29T18:46:16.090682-05:00"
+      "checked": "2026-12-31T12:23:10.805463-05:00"
     },
     "carleton:https://students.carleton.ca/events/": {
       "campus": "carleton",
-      "url": "https://students.carleton.ca/events/",
-      "checked": "2026-12-29T18:46:16.090682-05:00"
+      "url": "https://students.carleton.ca/events/"
     },
     "carleton:https://students.carleton.ca/news/": {
       "campus": "carleton",
-      "url": "https://students.carleton.ca/news/",
-      "checked": "2026-12-29T18:46:16.090682-05:00"
+      "url": "https://students.carleton.ca/news/"
     },
     "brock:https://www.brockbusu.ca/news/": {
       "campus": "brock",
@@ -1729,6 +1736,6 @@
       "url": "https://wusa.ca/events/tag/wintervibes/month/"
     }
   },
-  "directory_cursor": 16,
+  "directory_cursor": 22,
   "seen_posts": {}
 }
