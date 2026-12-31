@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T12:22:55.747340-05:00",
+ "generated_at": "2026-12-31T18:43:26.045765-05:00",
  "timezone": "America/Toronto",
  "counts": {
   "free_food": 14,
@@ -11,7 +11,7 @@
    "id": "queens_calendar",
    "label": "Queen's Events Calendar",
    "ok": true,
-   "fetched": 50,
+   "fetched": 51,
    "kept": 4,
    "error": "",
    "skipped": "",
@@ -161,11 +161,8 @@
    "skipped": "",
    "notes": [
     "Instagram automatic profile access restricted by robots.txt; public club websites continue",
-    "878 accounts in 21 campuses; 0 profiles and 14 public pages checked",
-    "york: directory restricted",
-    "york: directory restricted",
-    "guelph: directory restricted",
-    "utoronto: HTTPError"
+    "878 accounts in 21 campuses; 0 profiles and 17 public pages checked",
+    "trent: HTTPError"
    ]
   }
  ],

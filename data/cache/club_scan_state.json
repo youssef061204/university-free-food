@@ -282,36 +282,38 @@
     },
     "carleton:https://students.carleton.ca/events/": {
       "campus": "carleton",
-      "url": "https://students.carleton.ca/events/"
+      "url": "https://students.carleton.ca/events/",
+      "checked": "2026-12-31T18:43:40.772109-05:00"
     },
     "carleton:https://students.carleton.ca/news/": {
       "campus": "carleton",
-      "url": "https://students.carleton.ca/news/"
+      "url": "https://students.carleton.ca/news/",
+      "checked": "2026-12-31T18:43:40.772109-05:00"
     },
     "brock:https://www.brockbusu.ca/news/": {
       "campus": "brock",
       "url": "https://www.brockbusu.ca/news/",
-      "checked": "2026-12-29T18:46:16.090682-05:00"
+      "checked": "2026-12-31T18:43:40.772109-05:00"
     },
     "lakehead:https://lusu.ca/events/": {
       "campus": "lakehead",
       "url": "https://lusu.ca/events/",
-      "checked": "2026-12-29T18:46:16.090682-05:00"
+      "checked": "2026-12-31T18:43:40.772109-05:00"
     },
     "laurentian:https://www.sga-age.com/events": {
       "campus": "laurentian",
       "url": "https://www.sga-age.com/events",
-      "checked": "2026-12-29T18:46:16.090682-05:00"
+      "checked": "2026-12-31T18:43:40.772109-05:00"
     },
     "algoma:https://algomau.ca/calendar/": {
       "campus": "algoma",
       "url": "https://algomau.ca/calendar/",
-      "checked": "2026-12-30T01:47:25.326199-05:00"
+      "checked": "2026-12-31T18:43:40.772109-05:00"
     },
     "algoma:https://algomau.ca/news/": {
       "campus": "algoma",
       "url": "https://algomau.ca/news/",
-      "checked": "2026-12-30T01:47:25.326199-05:00"
+      "checked": "2026-12-31T18:43:40.772109-05:00"
     },
     "queens:https://tmaqueens.weebly.com/": {
       "campus": "queens",
@@ -320,11 +322,13 @@
     },
     "waterloo:https://wusa.ca/event/fruit-and-veggie-market-january-20/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/event/fruit-and-veggie-market-january-20/"
+      "url": "https://wusa.ca/event/fruit-and-veggie-market-january-20/",
+      "checked": "2026-12-31T18:43:40.772109-05:00"
     },
     "mcmaster:https://macsites.mcmaster.ca": {
       "campus": "mcmaster",
-      "url": "https://macsites.mcmaster.ca"
+      "url": "https://macsites.mcmaster.ca",
+      "checked": "2026-12-31T18:43:40.772109-05:00"
     },
     "waterloo:https://wusa.ca/events/": {
       "campus": "waterloo",
@@ -473,15 +477,18 @@
     },
     "waterloo:https://wusa.ca/events/tag/skatingwiththestars/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/events/tag/skatingwiththestars/"
+      "url": "https://wusa.ca/events/tag/skatingwiththestars/",
+      "checked": "2026-12-31T18:43:40.772109-05:00"
     },
     "waterloo:https://wusa.ca/events/tag/volunteerawards/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/events/tag/volunteerawards/"
+      "url": "https://wusa.ca/events/tag/volunteerawards/",
+      "checked": "2026-12-31T18:43:40.772109-05:00"
     },
     "waterloo:https://wusa.ca/events/tag/volunteerappreciation/": {
       "campus": "waterloo",
-      "url": "https://wusa.ca/events/tag/volunteerappreciation/"
+      "url": "https://wusa.ca/events/tag/volunteerappreciation/",
+      "checked": "2026-12-31T18:43:40.772109-05:00"
     },
     "waterloo:https://wusa.ca/events/tag/volunteerrecognition/": {
       "campus": "waterloo",
@@ -1734,8 +1741,56 @@
     "waterloo:https://wusa.ca/events/tag/wintervibes/month/": {
       "campus": "waterloo",
       "url": "https://wusa.ca/events/tag/wintervibes/month/"
+    },
+    "waterloo:https://wusa.ca/events/tag/skatingwiththestars/today/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/skatingwiththestars/today/"
+    },
+    "waterloo:https://wusa.ca/events/tag/skatingwiththestars/month/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/skatingwiththestars/month/"
+    },
+    "waterloo:https://wusa.ca/events/tag/skatingwiththestars/photo/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/skatingwiththestars/photo/"
+    },
+    "waterloo:https://wusa.ca/events/tag/skatingwiththestars/list/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/skatingwiththestars/list/"
+    },
+    "waterloo:https://wusa.ca/events/tag/volunteerawards/month/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/volunteerawards/month/"
+    },
+    "waterloo:https://wusa.ca/events/tag/volunteerawards/list/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/volunteerawards/list/"
+    },
+    "waterloo:https://wusa.ca/events/tag/volunteerawards/today/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/volunteerawards/today/"
+    },
+    "waterloo:https://wusa.ca/events/tag/volunteerawards/photo/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/volunteerawards/photo/"
+    },
+    "waterloo:https://wusa.ca/events/tag/volunteerappreciation/today/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/volunteerappreciation/today/"
+    },
+    "waterloo:https://wusa.ca/events/tag/volunteerappreciation/month/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/volunteerappreciation/month/"
+    },
+    "waterloo:https://wusa.ca/events/tag/volunteerappreciation/photo/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/volunteerappreciation/photo/"
+    },
+    "waterloo:https://wusa.ca/events/tag/volunteerappreciation/list/": {
+      "campus": "waterloo",
+      "url": "https://wusa.ca/events/tag/volunteerappreciation/list/"
     }
   },
-  "directory_cursor": 22,
+  "directory_cursor": 28,
   "seen_posts": {}
 }
